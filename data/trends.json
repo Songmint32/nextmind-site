@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T21:53:58Z",
+  "updatedAt": "2026-12-06T03:15:06Z",
   "feeds": [
     {
       "source": "Hacker News",
@@ -28,8 +28,8 @@
     },
     {
       "source": "NASA",
-      "ok": true,
-      "count": 10
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "source": "SpaceNews",
@@ -40,31 +40,31 @@
   "imageCache": {
     "https://www.anthropic.com/news/joint-statement-cryptography": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
     "https://www.lesswrong.com/posts/drj97tmuiwf3e9xya/anthropic-is-not-living-up-to-its-ideals": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
-    "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8": "https://opengraph.githubassets.com/d56e23d470abcdd8daf4f01d75a0b1e6abfb5b078bf445023dfdb45da1b868c7/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-    "https://mistral.ai/products/vibe": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
-    "https://www.int08h.com/post/how-cooked-are-your-keys": "http://localhost:1313/images/prince_tweet.png",
-    "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote": "https://www.eff.org/files/banner_library/icon-2019-privacy.png",
-    "https://github.com/eslint/eslint/discussions/21626": "https://opengraph.githubassets.com/c790166f1689325b63091e4dd1af8c43d9f0b9c161e4b38467171b3726f397bc/eslint/eslint/discussions/21626",
-    "https://consumerrights.wiki/w/google_play_integrity_locks_out_alternative_operating_systems": "https://consumerrights.wiki/images/logo/new_fixed_logo.png",
-    "https://dreamstation.systems/personal/dkimdebian.html": "",
-    "https://journals.sagepub.com/doi/10.1177/10949968261487442": "",
-    "https://github.com/openai/mcpfs": "https://opengraph.githubassets.com/d42852e6b31da5dec757b4a112a633e16f69e48558c61daad90ec03c770dad07/openai/mcpfs",
-    "https://www.vulncheck.com/blog/openemr-under-siege": "https://www.vulncheck.com/_og/s/o_33c2fb1ef5c1b811.png",
-    "https://microsoft.github.io/freehand": "https://microsoft.github.io/FreeHand/social-preview.png",
     "https://toolbox.rss.here.now": "https://here.now/og/proud-hollow-p79v.jpg",
-    "https://kidger.site/thoughts/just-know-stuff": "https://kidger.site/images/avatar2.jpg",
-    "https://blog.ovalerio.net/archives/3359": "",
-    "https://rlvrbook.com": "https://rlvrbook.com/escher/00-corsica-corte.jpg",
-    "https://github.com/microtun/microtun-boot": "https://opengraph.githubassets.com/ae14ab4e41902fd412321a75d68b8248c8d54460c7464faf18b8948e442ecd6f/microtun/microtun-boot",
+    "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory/opengraph-image",
+    "https://www.openbridge.no": "http://static1.squarespace.com/static/6849ac014efe446e56d1407f/t/6887660ae232ea3d9350a3bb/1753703946170/openbridge-1.jpg?format=1500w",
+    "https://tornikeo.com/your-attention-costs-100k": "https://tornikeo.com/assets/media/your-attention-costs-100k/share-card.png",
+    "https://www.int08h.com/post/how-cooked-are-your-keys": "http://localhost:1313/images/prince_tweet.png",
+    "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8": "https://opengraph.githubassets.com/d56e23d470abcdd8daf4f01d75a0b1e6abfb5b078bf445023dfdb45da1b868c7/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
     "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction": "https://classicsofsciencefiction.com/wp-content/uploads/2026/12/flowers-for-algernon.jpg",
+    "https://blog.ovalerio.net/archives/3359": "",
+    "https://mistral.ai/products/vibe": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+    "https://github.com/actionretro/nugget-linux": "https://opengraph.githubassets.com/8dbb41f859c2886487c0e3316fd3a82aa816cab3a3fd5ce9a4217cf160d0bba5/ActionRetro/nugget-linux",
+    "https://dreamstation.systems/personal/dkimdebian.html": "",
     "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601": "https://canada1.discourse-cdn.com/flex036/uploads/crystal_lang/original/1X/be927834732d93e8adea17886cd028dad84dee81.png",
-    "https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme": "",
+    "https://github.com/eslint/eslint/discussions/21626": "https://opengraph.githubassets.com/c790166f1689325b63091e4dd1af8c43d9f0b9c161e4b38467171b3726f397bc/eslint/eslint/discussions/21626",
+    "https://oleksgorpynich.com/blog/claude-drone": "",
+    "https://viva.pressbooks.pub/openmusictheory": "https://viva.pressbooks.pub/app/uploads/sites/12/2021/07/OMT-cover-lower-res-1.png",
+    "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612": "https://www.roboticscenter.ai/assets/og/home.png",
+    "https://www.netmeister.org/blog/curveballs.html": "https://www.netmeister.org/blog/images/curveball.png",
+    "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd": "https://www.nsf.gov/themes/custom/nsf_theme/logo-200x200.png",
+    "https://ghollbeck.github.io/claude-coke-blog": "https://ghollbeck.github.io/claude-coke-blog/assets/social-preview.jpg?v=2",
+    "https://journals.sagepub.com/doi/10.1177/10949968261487442": "",
     "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up": "https://royalsociety.org/-/media/journals/photo-competition/2026/overall-winner-2026.jpg",
-    "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors": "",
-    "https://testflight.apple.com/join/ftkemp6q": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/36/16/56/36165695-fbe5-feaf-d5e9-2310d8740af2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1920x1080ia-80.png",
-    "https://d20bench.com": "https://d20bench.com/images/share.jpg",
-    "https://www.johndcook.com/blog/2026/12/05/dlp-attack": "https://www.johndcook.com/blog/wp-content/uploads/2022/05/twittercard.png",
     "https://arxiv.org/abs/1907.01470": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "https://bebox.run": "https://bebox.run/bebox-dark-512.png",
+    "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key": "https://hazyresearch.stanford.edu/hazy-logo.png",
+    "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&strip=all&crop=0,0,100,100",
     "https://www.theverge.com/tech/1050940/yo-social-app-back": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-05-at-3.52.37-PM.png?quality=90&strip=all&crop=0,0,100,100",
     "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_67633.png?quality=90&strip=all&crop=0,0,100,100",
     "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sy-33_vantor-1152x648.jpg",
@@ -73,6 +73,7 @@
     "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts": "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800",
     "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-04-at-3.13.39-PM.png?resize=1200,902",
     "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687",
+    "https://owlsintowels.org": "https://owlsintowels.org/content/media/d7pEV7y.png",
     "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips": "https://techcrunch.com/wp-content/uploads/2026/10/Pebble-ring.jpg?resize=1200,675",
     "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Charl-Laubscher-Co-founder-and-CEO-Telepathic-Instruments-Credit_-Adam-Katz-Sinding.jpg?quality=90&strip=all&crop=0,0,100,100",
     "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/psornament.jpg?quality=90&strip=all&crop=0,0,100,100",
@@ -81,19 +82,18 @@
     "https://www.theverge.com/entertainment/1050453/solitaire-games-2026": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/solitaireish_Key-Art.png?quality=90&strip=all&crop=0,0,100,100",
     "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/installer-154.jpg?quality=90&strip=all&crop=0,0,100,100",
     "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/vanity-1152x648.jpg",
-    "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg?w=1619&h=992&fit=clip",
     "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-8.48.32-AM.png?resize=1200,796",
-    "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_msss_05091_mrdi_5091MD0018240000402184E01_DXXX.jpg?w=1648&h=1200&fit=clip",
     "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800",
     "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307530.jpg?quality=90&strip=all&crop=0,0,100,100",
     "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/phone-agent-mannequin-1152x648.jpg",
+    "https://willcrichton.net/notes/verus-lean-bitset": "",
     "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun": "https://techcrunch.com/wp-content/uploads/2026/12/yo-logo-phone.jpg?resize=1200,800",
     "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/influencer-la-river-1152x648-1796422261.jpg",
     "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips": "https://techcrunch.com/wp-content/uploads/2026/12/TSMC-Wei-Getty.jpg?resize=1200,788",
     "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308082820-1024x648.jpg",
     "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297239919.jpg?resize=1200,800",
     "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback": "https://techcrunch.com/wp-content/uploads/2026/12/parliament-house-india-GettyImages-1257871032.jpg?w=1024",
+    "https://calebkruse.com/10-projects/sextant": "https://calebkruse.com/10-projects/sextant/assets/og-card.png",
     "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Foundation-Future-Industries-founder-and-robot-with-flags-1152x648.jpg",
     "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march": "https://cdn.arstechnica.net/wp-content/uploads/2021/03/Chrome-Getty-1152x648.jpg",
     "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
@@ -101,11 +101,9 @@
     "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen_Huang_Stanford_2026-04-30_010_cropped.jpg?resize=901,1200",
     "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2304012313-1152x648.jpg",
     "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg",
-    "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg?w=2048",
     "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/xylophone-1152x648.jpg",
+    "https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift": "https://trifectatech.org/trifecta-tech-foundation-share.png",
     "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aniil_f9-1152x648-1796399244.jpg",
-    "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?w=1080",
-    "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions": "https://images-assets.nasa.gov/image/art002e016281/art002e016281~large.jpg?w=1920&h=1440&fit=clip&crop=faces%2Cfocalpoint",
     "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027": "https://cdn.arstechnica.net/wp-content/uploads/2017/10/12308593123_9123082aa1_k-1152x648.jpg",
     "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them": "https://techcrunch.com/wp-content/uploads/2024/12/49688202642_09fd5ccc38_k.jpg?resize=1200,800",
     "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861",
@@ -114,24 +112,16 @@
     "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/charity-1152x648.jpg",
     "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg?resize=1200,600",
     "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit": "https://wp.technologyreview.com/wp-content/uploads/2026/12/Redwires-SabreSat.jpg?resize=1200,600",
-    "https://quantumzeitgeist.com/nasa-prithvi-ai-years-data": "https://quantumzeitgeist.com/wp-content/uploads/years-data-fuels-nasas-prithvi-ai-1200x630.jpg",
     "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus": "https://techcrunch.com/wp-content/uploads/2026/12/Tech-Zity-Vilnius.jpeg?w=1182",
-    "https://www.allthingsdistributed.com/2026/12/continuous-reinvention-volumes-that-fit.html": "https://www.allthingsdistributed.com/images/mttr-v1.jpg",
-    "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Mercury_north_pole_bepicolomboM-CAM_1.jpg?w=1280&h=1280&fit=clip",
-    "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/explosive-intensification-for-hurricane-polo/hurricanepolo_amo_20260923_th.jpg?fit=clip&w=300&h=200",
-    "https://en.wikipedia.org/wiki/asch_conformity_experiments": "",
     "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups": "https://techcrunch.com/wp-content/uploads/2026/12/Cash.jpg?resize=1200,923",
     "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024",
     "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says": "https://techcrunch.com/wp-content/uploads/2026/12/Elizabeth-Warren-Nvidia-hearings.png?resize=1200,731",
     "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NSA_Ops_1_Building-1152x648.jpg",
     "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1230557923-1024x648.jpg",
     "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aitoys-1152x648.webp",
-    "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years": "https://www.nasa.gov/wp-content/uploads/2026/06/nhq202609160002-alt.png?w=1122",
     "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/tombs1-1152x648-1796248048.jpg",
     "https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/news-120326a-lg-1152x648.jpg",
-    "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/major-storm-soaks-southern-california/cawatervapor_gmao_20261202_th.jpg?w=300&h=300&fit=clip",
     "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/adacore-square-logo.png?fit=1020%2C1024&ssl=1",
-    "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2025-c-06242.jpg?w=2048",
     "https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/space-minds-podcast-icon-awarrds-2000-1500.jpg?fit=1024%2C768&ssl=1",
     "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Mastercard-e-Brief-cover.png",
     "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work": "https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2242086687_c42369.jpg",
@@ -157,9 +147,9 @@
       "topics": [
         "AI"
       ],
-      "heat": 167,
-      "hnPoints": 652,
-      "hnComments": 515,
+      "heat": 160,
+      "hnPoints": 946,
+      "hnComments": 681,
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
     },
     {
@@ -171,34 +161,58 @@
       "topics": [
         "AI"
       ],
-      "heat": 153,
-      "hnPoints": 122,
-      "hnComments": 67,
+      "heat": 154,
+      "hnPoints": 309,
+      "hnComments": 207,
       "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg"
     },
     {
-      "id": "6fb3a0fe553a",
-      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "id": "8507463ce734",
+      "title": "RSS Still Works",
       "source": "Hacker News",
-      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-      "publishedAt": "2026-12-05T12:51:07Z",
+      "url": "https://toolbox.rss.here.now/",
+      "publishedAt": "2026-12-05T21:37:19Z",
       "topics": [],
-      "heat": 153,
-      "hnPoints": 478,
-      "hnComments": 245,
-      "image": "https://opengraph.githubassets.com/d56e23d470abcdd8daf4f01d75a0b1e6abfb5b078bf445023dfdb45da1b868c7/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8"
+      "heat": 151,
+      "hnPoints": 264,
+      "hnComments": 90,
+      "image": "https://here.now/og/proud-hollow-p79v.jpg"
     },
     {
-      "id": "5e0b8e738453",
-      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "id": "25ccf90f4c6e",
+      "title": "The bitter lesson for agent memory",
       "source": "Hacker News",
-      "url": "https://mistral.ai/products/vibe/",
-      "publishedAt": "2026-12-05T15:38:36Z",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "publishedAt": "2026-12-06T00:06:28Z",
       "topics": [],
-      "heat": 149,
-      "hnPoints": 244,
-      "hnComments": 94,
-      "image": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp"
+      "heat": 148,
+      "hnPoints": 142,
+      "hnComments": 45,
+      "image": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory/opengraph-image"
+    },
+    {
+      "id": "a80877ee8529",
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "source": "Hacker News",
+      "url": "https://www.openbridge.no",
+      "publishedAt": "2026-12-05T21:31:51Z",
+      "topics": [],
+      "heat": 146,
+      "hnPoints": 214,
+      "hnComments": 37,
+      "image": "http://static1.squarespace.com/static/6849ac014efe446e56d1407f/t/6887660ae232ea3d9350a3bb/1753703946170/openbridge-1.jpg?format=1500w"
+    },
+    {
+      "id": "3b87dde72459",
+      "title": "Your Attention Costs $100k",
+      "source": "Hacker News",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "publishedAt": "2026-12-05T10:41:53Z",
+      "topics": [],
+      "heat": 146,
+      "hnPoints": 1068,
+      "hnComments": 451,
+      "image": "https://tornikeo.com/assets/media/your-attention-costs-100k/share-card.png"
     },
     {
       "id": "c77199a95d04",
@@ -207,48 +221,69 @@
       "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
       "publishedAt": "2026-12-05T17:37:21Z",
       "topics": [],
-      "heat": 146,
-      "hnPoints": 122,
-      "hnComments": 66,
+      "heat": 143,
+      "hnPoints": 239,
+      "hnComments": 123,
       "image": "http://localhost:1313/images/prince_tweet.png"
     },
     {
-      "id": "fe22f5ee66ee",
-      "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
+      "id": "6fb3a0fe553a",
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
       "source": "Hacker News",
-      "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
-      "publishedAt": "2026-12-05T17:09:04Z",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "publishedAt": "2026-12-05T12:51:07Z",
       "topics": [],
-      "heat": 145,
-      "hnPoints": 158,
-      "hnComments": 31,
-      "image": "https://www.eff.org/files/banner_library/icon-2019-privacy.png"
+      "heat": 143,
+      "hnPoints": 567,
+      "hnComments": 290,
+      "image": "https://opengraph.githubassets.com/d56e23d470abcdd8daf4f01d75a0b1e6abfb5b078bf445023dfdb45da1b868c7/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8"
     },
     {
-      "id": "0ff6fe705a29",
-      "title": "Why not rewrite ESLint in Rust?",
+      "id": "692c35510f8c",
+      "title": "Science fiction for people who hate science fiction",
       "source": "Hacker News",
-      "url": "https://github.com/eslint/eslint/discussions/21626",
-      "publishedAt": "2026-12-05T13:19:55Z",
+      "url": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
+      "publishedAt": "2026-12-05T21:10:19Z",
       "topics": [],
-      "heat": 145,
-      "hnPoints": 194,
-      "hnComments": 193,
-      "image": "https://opengraph.githubassets.com/c790166f1689325b63091e4dd1af8c43d9f0b9c161e4b38467171b3726f397bc/eslint/eslint/discussions/21626"
+      "heat": 142,
+      "hnPoints": 79,
+      "hnComments": 127,
+      "image": "https://classicsofsciencefiction.com/wp-content/uploads/2026/12/flowers-for-algernon.jpg"
     },
     {
-      "id": "db1626340300",
-      "title": "Google Play Integrity locks out alternative operating systems",
+      "id": "0be79c41bea7",
+      "title": "The need for at least a third mobile OS option",
       "source": "Hacker News",
-      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-      "publishedAt": "2026-12-05T06:44:19Z",
-      "topics": [
-        "Apps"
-      ],
-      "heat": 145,
-      "hnPoints": 748,
-      "hnComments": 373,
-      "image": "https://consumerrights.wiki/images/logo/new_fixed_logo.png"
+      "url": "https://blog.ovalerio.net/archives/3359",
+      "publishedAt": "2026-12-05T19:30:07Z",
+      "topics": [],
+      "heat": 142,
+      "hnPoints": 146,
+      "hnComments": 103
+    },
+    {
+      "id": "5e0b8e738453",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "source": "Hacker News",
+      "url": "https://mistral.ai/products/vibe/",
+      "publishedAt": "2026-12-05T15:38:36Z",
+      "topics": [],
+      "heat": 142,
+      "hnPoints": 343,
+      "hnComments": 119,
+      "image": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp"
+    },
+    {
+      "id": "c01a82268aae",
+      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "source": "Hacker News",
+      "url": "https://github.com/ActionRetro/nugget-linux",
+      "publishedAt": "2026-12-06T00:37:45Z",
+      "topics": [],
+      "heat": 139,
+      "hnPoints": 64,
+      "hnComments": 16,
+      "image": "https://opengraph.githubassets.com/8dbb41f859c2886487c0e3316fd3a82aa816cab3a3fd5ce9a4217cf160d0bba5/ActionRetro/nugget-linux"
     },
     {
       "id": "063580fd709b",
@@ -257,9 +292,108 @@
       "url": "https://dreamstation.systems/personal/dkimdebian.html",
       "publishedAt": "2026-12-05T19:12:56Z",
       "topics": [],
-      "heat": 144,
-      "hnPoints": 107,
-      "hnComments": 21
+      "heat": 139,
+      "hnPoints": 182,
+      "hnComments": 31
+    },
+    {
+      "id": "409f49288762",
+      "title": "I'm Archiving the GTK Bindings",
+      "source": "Hacker News",
+      "url": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
+      "publishedAt": "2026-12-05T21:14:57Z",
+      "topics": [],
+      "heat": 137,
+      "hnPoints": 68,
+      "hnComments": 44,
+      "image": "https://canada1.discourse-cdn.com/flex036/uploads/crystal_lang/original/1X/be927834732d93e8adea17886cd028dad84dee81.png"
+    },
+    {
+      "id": "0ff6fe705a29",
+      "title": "Why not rewrite ESLint in Rust?",
+      "source": "Hacker News",
+      "url": "https://github.com/eslint/eslint/discussions/21626",
+      "publishedAt": "2026-12-05T13:19:55Z",
+      "topics": [],
+      "heat": 137,
+      "hnPoints": 243,
+      "hnComments": 219,
+      "image": "https://opengraph.githubassets.com/c790166f1689325b63091e4dd1af8c43d9f0b9c161e4b38467171b3726f397bc/eslint/eslint/discussions/21626"
+    },
+    {
+      "id": "4067f4c7924d",
+      "title": "I gave Claude a $100 drone and some instructions",
+      "source": "Hacker News",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "publishedAt": "2026-12-05T23:13:03Z",
+      "topics": [
+        "AI"
+      ],
+      "heat": 133,
+      "hnPoints": 51,
+      "hnComments": 11
+    },
+    {
+      "id": "302e7a56d79d",
+      "title": "Open Music Theory",
+      "source": "Hacker News",
+      "url": "https://viva.pressbooks.pub/openmusictheory/",
+      "publishedAt": "2026-12-06T02:03:12Z",
+      "topics": [],
+      "heat": 132,
+      "hnPoints": 25,
+      "hnComments": 7,
+      "image": "https://viva.pressbooks.pub/app/uploads/sites/12/2021/07/OMT-cover-lower-res-1.png"
+    },
+    {
+      "id": "5e3cffba6b3a",
+      "title": "“I know better than you”: Evaluating silent instruction overrides",
+      "source": "Hacker News",
+      "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+      "publishedAt": "2026-12-05T22:28:18Z",
+      "topics": [],
+      "heat": 132,
+      "hnPoints": 37,
+      "hnComments": 24,
+      "image": "https://www.roboticscenter.ai/assets/og/home.png"
+    },
+    {
+      "id": "06856221bb15",
+      "title": "Secret Elliptic Curveballs",
+      "source": "Hacker News",
+      "url": "https://www.netmeister.org/blog/curveballs.html",
+      "publishedAt": "2026-12-05T23:29:00Z",
+      "topics": [],
+      "heat": 130,
+      "hnPoints": 41,
+      "hnComments": 7,
+      "image": "https://www.netmeister.org/blog/images/curveball.png"
+    },
+    {
+      "id": "85a5e8232f73",
+      "title": "NSF – Accelerated Bachelor's to PhD (AccelPhD)",
+      "source": "Hacker News",
+      "url": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd",
+      "publishedAt": "2026-12-06T02:29:31Z",
+      "topics": [],
+      "heat": 128,
+      "hnPoints": 13,
+      "hnComments": 8,
+      "image": "https://www.nsf.gov/themes/custom/nsf_theme/logo-200x200.png"
+    },
+    {
+      "id": "9c5bc6e00716",
+      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "source": "Hacker News",
+      "url": "https://ghollbeck.github.io/claude-coke-blog/",
+      "publishedAt": "2026-12-06T00:06:27Z",
+      "topics": [
+        "AI"
+      ],
+      "heat": 127,
+      "hnPoints": 19,
+      "hnComments": 10,
+      "image": "https://ghollbeck.github.io/claude-coke-blog/assets/social-preview.jpg?v=2"
     },
     {
       "id": "efc461748eb8",
@@ -270,145 +404,9 @@
       "topics": [
         "AI"
       ],
-      "heat": 135,
-      "hnPoints": 88,
-      "hnComments": 36
-    },
-    {
-      "id": "fde640dfb22c",
-      "title": "OpenAI mcpfs: MCP Filesystem Tools",
-      "source": "Hacker News",
-      "url": "https://github.com/openai/mcpfs",
-      "publishedAt": "2026-12-05T13:06:08Z",
-      "topics": [
-        "AI"
-      ],
-      "heat": 135,
-      "hnPoints": 102,
-      "hnComments": 51,
-      "image": "https://opengraph.githubassets.com/d42852e6b31da5dec757b4a112a633e16f69e48558c61daad90ec03c770dad07/openai/mcpfs"
-    },
-    {
-      "id": "4b60ea51a865",
-      "title": "OpenEMR Electronic Health Record Platform Under Siege",
-      "source": "Hacker News",
-      "url": "https://www.vulncheck.com/blog/openemr-under-siege",
-      "publishedAt": "2026-12-05T12:37:21Z",
-      "topics": [],
-      "heat": 133,
-      "hnPoints": 114,
-      "hnComments": 38,
-      "image": "https://www.vulncheck.com/_og/s/o_33c2fb1ef5c1b811.png"
-    },
-    {
-      "id": "4b00b8c024b1",
-      "title": "FreeHand",
-      "source": "Hacker News",
-      "url": "https://microsoft.github.io/FreeHand/",
-      "publishedAt": "2026-12-05T05:29:40Z",
-      "topics": [],
-      "heat": 133,
-      "hnPoints": 345,
-      "hnComments": 160,
-      "image": "https://microsoft.github.io/FreeHand/social-preview.png"
-    },
-    {
-      "id": "8507463ce734",
-      "title": "RSS Still Works",
-      "source": "Hacker News",
-      "url": "https://toolbox.rss.here.now/",
-      "publishedAt": "2026-12-05T21:37:19Z",
-      "topics": [],
-      "heat": 132,
-      "hnPoints": 27,
-      "hnComments": 3,
-      "image": "https://here.now/og/proud-hollow-p79v.jpg"
-    },
-    {
-      "id": "7c08f69e9a61",
-      "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-      "source": "Hacker News",
-      "url": "https://kidger.site/thoughts/just-know-stuff/",
-      "publishedAt": "2026-12-05T13:36:57Z",
-      "topics": [
-        "AI"
-      ],
-      "heat": 130,
-      "hnPoints": 75,
-      "hnComments": 25,
-      "image": "https://kidger.site/images/avatar2.jpg"
-    },
-    {
-      "id": "0be79c41bea7",
-      "title": "The need for at least a third mobile OS option",
-      "source": "Hacker News",
-      "url": "https://blog.ovalerio.net/archives/3359",
-      "publishedAt": "2026-12-05T19:30:07Z",
-      "topics": [],
-      "heat": 129,
-      "hnPoints": 20,
-      "hnComments": 10
-    },
-    {
-      "id": "5e2a303b4eca",
-      "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
-      "source": "Hacker News",
-      "url": "https://rlvrbook.com/",
-      "publishedAt": "2026-12-05T14:18:04Z",
-      "topics": [],
-      "heat": 129,
-      "hnPoints": 95,
-      "hnComments": 8,
-      "image": "https://rlvrbook.com/escher/00-corsica-corte.jpg"
-    },
-    {
-      "id": "97932e8d3a49",
-      "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
-      "source": "Hacker News",
-      "url": "https://github.com/microtun/microtun-boot",
-      "publishedAt": "2026-12-05T12:50:49Z",
-      "topics": [
-        "Science"
-      ],
-      "heat": 129,
-      "hnPoints": 75,
-      "hnComments": 24,
-      "image": "https://opengraph.githubassets.com/ae14ab4e41902fd412321a75d68b8248c8d54460c7464faf18b8948e442ecd6f/microtun/microtun-boot"
-    },
-    {
-      "id": "692c35510f8c",
-      "title": "Science Fiction for People Who Hate Science Fiction",
-      "source": "Hacker News",
-      "url": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
-      "publishedAt": "2026-12-05T21:10:19Z",
-      "topics": [],
-      "heat": 128,
-      "hnPoints": 12,
-      "hnComments": 9,
-      "image": "https://classicsofsciencefiction.com/wp-content/uploads/2026/12/flowers-for-algernon.jpg"
-    },
-    {
-      "id": "409f49288762",
-      "title": "I'm Archiving the GTK Bindings",
-      "source": "Hacker News",
-      "url": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
-      "publishedAt": "2026-12-05T21:14:57Z",
-      "topics": [],
-      "heat": 124,
-      "hnPoints": 12,
-      "hnComments": 2,
-      "image": "https://canada1.discourse-cdn.com/flex036/uploads/crystal_lang/original/1X/be927834732d93e8adea17886cd028dad84dee81.png"
-    },
-    {
-      "id": "490e1485cd02",
-      "title": "A growing number of heists target cargoes of kit for data centres",
-      "source": "Hacker News",
-      "url": "https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme",
-      "publishedAt": "2026-12-05T13:46:02Z",
-      "topics": [],
-      "heat": 123,
-      "hnPoints": 51,
-      "hnComments": 7
+      "heat": 127,
+      "hnPoints": 124,
+      "hnComments": 49
     },
     {
       "id": "2ca7a3af6694",
@@ -417,61 +415,10 @@
       "url": "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/",
       "publishedAt": "2026-12-05T21:37:08Z",
       "topics": [],
-      "heat": 115,
-      "hnPoints": 6,
-      "hnComments": 0,
+      "heat": 126,
+      "hnPoints": 57,
+      "hnComments": 3,
       "image": "https://royalsociety.org/-/media/journals/photo-competition/2026/overall-winner-2026.jpg"
-    },
-    {
-      "id": "94cee7c0585c",
-      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-      "source": "Hacker News",
-      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-      "publishedAt": "2026-12-05T21:20:56Z",
-      "topics": [
-        "AI"
-      ],
-      "heat": 115,
-      "hnPoints": 7,
-      "hnComments": 0
-    },
-    {
-      "id": "f48dc6ce2944",
-      "title": "Want to test a nice Calendar for iOS en macOS? DailyCal",
-      "source": "Hacker News",
-      "url": "https://testflight.apple.com/join/ftKEMP6Q",
-      "publishedAt": "2026-12-05T21:35:39Z",
-      "topics": [
-        "Apps"
-      ],
-      "heat": 114,
-      "hnPoints": 5,
-      "hnComments": 0,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/36/16/56/36165695-fbe5-feaf-d5e9-2310d8740af2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1920x1080ia-80.png"
-    },
-    {
-      "id": "3e80c0b11fdd",
-      "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
-      "source": "Hacker News",
-      "url": "https://d20bench.com",
-      "publishedAt": "2026-12-05T21:38:56Z",
-      "topics": [],
-      "heat": 112,
-      "hnPoints": 4,
-      "hnComments": 0,
-      "image": "https://d20bench.com/images/share.jpg"
-    },
-    {
-      "id": "b659c06b5e1f",
-      "title": "Cryptography rumors are getting more specific",
-      "source": "Hacker News",
-      "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
-      "publishedAt": "2026-12-05T20:59:58Z",
-      "topics": [],
-      "heat": 109,
-      "hnPoints": 3,
-      "hnComments": 0,
-      "image": "https://www.johndcook.com/blog/wp-content/uploads/2022/05/twittercard.png"
     },
     {
       "id": "830a3bc4de5f",
@@ -480,10 +427,48 @@
       "url": "https://arxiv.org/abs/1907.01470",
       "publishedAt": "2026-12-05T20:52:00Z",
       "topics": [],
-      "heat": 109,
-      "hnPoints": 3,
-      "hnComments": 0,
+      "heat": 125,
+      "hnPoints": 39,
+      "hnComments": 8,
       "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "id": "4b3ea65cce90",
+      "title": "Show HN: Bebox – back end in a box, inside a single process",
+      "source": "Hacker News",
+      "url": "https://bebox.run",
+      "publishedAt": "2026-12-06T02:25:51Z",
+      "topics": [],
+      "heat": 119,
+      "hnPoints": 8,
+      "hnComments": 1,
+      "image": "https://bebox.run/bebox-dark-512.png"
+    },
+    {
+      "id": "58b91e16b675",
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "source": "Hacker News",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "publishedAt": "2026-12-06T02:30:00Z",
+      "topics": [
+        "AI"
+      ],
+      "heat": 111,
+      "hnPoints": 4,
+      "hnComments": 0,
+      "image": "https://hazyresearch.stanford.edu/hazy-logo.png"
+    },
+    {
+      "id": "f9c8f6bb2c9b",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "publishedAt": "2026-12-05T22:46:47Z",
+      "topics": [
+        "Space"
+      ],
+      "heat": 91,
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "id": "69cd96645768",
@@ -494,7 +479,7 @@
       "topics": [
         "Apps"
       ],
-      "heat": 98,
+      "heat": 87,
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-05-at-3.52.37-PM.png?quality=90&strip=all&crop=0,0,100,100"
     },
     {
@@ -504,7 +489,7 @@
       "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
       "publishedAt": "2026-12-05T20:33:04Z",
       "topics": [],
-      "heat": 97,
+      "heat": 86,
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_67633.png?quality=90&strip=all&crop=0,0,100,100"
     },
     {
@@ -516,7 +501,7 @@
       "topics": [
         "Space"
       ],
-      "heat": 97,
+      "heat": 86,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sy-33_vantor-1152x648.jpg"
     },
     {
@@ -528,7 +513,7 @@
       "topics": [
         "AI"
       ],
-      "heat": 97,
+      "heat": 86,
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686"
     },
     {
@@ -540,7 +525,7 @@
       "topics": [
         "AI"
       ],
-      "heat": 96,
+      "heat": 85,
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
@@ -552,7 +537,7 @@
       "topics": [
         "AI"
       ],
-      "heat": 94,
+      "heat": 82,
       "image": "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800"
     },
     {
@@ -562,7 +547,7 @@
       "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
       "publishedAt": "2026-12-05T17:00:00Z",
       "topics": [],
-      "heat": 90,
+      "heat": 79,
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-04-at-3.13.39-PM.png?resize=1200,902"
     },
     {
@@ -572,8 +557,20 @@
       "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
       "publishedAt": "2026-12-05T16:45:11Z",
       "topics": [],
-      "heat": 89,
+      "heat": 78,
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687"
+    },
+    {
+      "id": "2da3420f72a5",
+      "title": "Owls in Towels",
+      "source": "Hacker News",
+      "url": "https://owlsintowels.org/",
+      "publishedAt": "2026-12-04T14:55:21Z",
+      "topics": [],
+      "heat": 78,
+      "hnPoints": 182,
+      "hnComments": 19,
+      "image": "https://owlsintowels.org/content/media/d7pEV7y.png"
     },
     {
       "id": "027e6e5bb2a6",
@@ -584,7 +581,7 @@
       "topics": [
         "AI"
       ],
-      "heat": 88,
+      "heat": 77,
       "image": "https://techcrunch.com/wp-content/uploads/2026/10/Pebble-ring.jpg?resize=1200,675"
     },
     {
@@ -594,7 +591,7 @@
       "url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
       "publishedAt": "2026-12-05T16:00:00Z",
       "topics": [],
-      "heat": 88,
+      "heat": 77,
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Charl-Laubscher-Co-founder-and-CEO-Telepathic-Instruments-Credit_-Adam-Katz-Sinding.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
@@ -604,7 +601,7 @@
       "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
       "publishedAt": "2026-12-05T15:58:00Z",
       "topics": [],
-      "heat": 88,
+      "heat": 76,
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/psornament.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
@@ -616,7 +613,7 @@
       "topics": [
         "Apps"
       ],
-      "heat": 86,
+      "heat": 75,
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/iphone-duo-GettyImages-2303814147.jpg?w=1024"
     },
     {
@@ -626,7 +623,7 @@
       "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
       "publishedAt": "2026-12-05T15:00:00Z",
       "topics": [],
-      "heat": 86,
+      "heat": 74,
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
@@ -636,7 +633,7 @@
       "url": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
       "publishedAt": "2026-12-05T13:00:00Z",
       "topics": [],
-      "heat": 81,
+      "heat": 70,
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/solitaireish_Key-Art.png?quality=90&strip=all&crop=0,0,100,100"
     },
     {
@@ -646,7 +643,7 @@
       "url": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
       "publishedAt": "2026-12-05T13:00:00Z",
       "topics": [],
-      "heat": 81,
+      "heat": 70,
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/installer-154.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
@@ -656,18 +653,8 @@
       "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
       "publishedAt": "2026-12-05T12:00:40Z",
       "topics": [],
-      "heat": 79,
+      "heat": 68,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/vanity-1152x648.jpg"
-    },
-    {
-      "id": "7a4c916dabbf",
-      "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
-      "publishedAt": "2026-12-05T05:05:00Z",
-      "topics": [],
-      "heat": 65,
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg?w=1619&h=992&fit=clip"
     },
     {
       "id": "1df613d9bd9b",
@@ -678,18 +665,8 @@
       "topics": [
         "Chips"
       ],
-      "heat": 57,
+      "heat": 46,
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-8.48.32-AM.png?resize=1200,796"
-    },
-    {
-      "id": "6e4e14ac68e3",
-      "title": "Sols 5091-5096: The Little Camera That Could",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
-      "publishedAt": "2026-12-05T00:20:06Z",
-      "topics": [],
-      "heat": 55,
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_msss_05091_mrdi_5091MD0018240000402184E01_DXXX.jpg?w=1648&h=1200&fit=clip"
     },
     {
       "id": "c41741ad761b",
@@ -700,7 +677,7 @@
       "topics": [
         "AI"
       ],
-      "heat": 55,
+      "heat": 44,
       "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800"
     },
     {
@@ -712,20 +689,8 @@
       "topics": [
         "AI"
       ],
-      "heat": 53,
+      "heat": 42,
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "558c594cb6d2",
-      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
-      "publishedAt": "2026-12-04T22:57:28Z",
-      "topics": [
-        "Chips"
-      ],
-      "heat": 52,
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307530.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "id": "a2c3dadb72db",
@@ -734,8 +699,19 @@
       "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
       "publishedAt": "2026-12-04T22:52:03Z",
       "topics": [],
-      "heat": 52,
+      "heat": 41,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/phone-agent-mannequin-1152x648.jpg"
+    },
+    {
+      "id": "a59f148a3c5c",
+      "title": "Proof-oriented programming in Verus vs. Lean",
+      "source": "Hacker News",
+      "url": "https://willcrichton.net/notes/verus-lean-bitset/",
+      "publishedAt": "2026-12-03T09:42:09Z",
+      "topics": [],
+      "heat": 41,
+      "hnPoints": 46,
+      "hnComments": 13
     },
     {
       "id": "cc8be51ea572",
@@ -744,7 +720,7 @@
       "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
       "publishedAt": "2026-12-04T22:22:13Z",
       "topics": [],
-      "heat": 51,
+      "heat": 40,
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/yo-logo-phone.jpg?resize=1200,800"
     },
     {
@@ -754,7 +730,7 @@
       "url": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
       "publishedAt": "2026-12-04T22:14:15Z",
       "topics": [],
-      "heat": 51,
+      "heat": 40,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/influencer-la-river-1152x648-1796422261.jpg"
     },
     {
@@ -766,7 +742,7 @@
       "topics": [
         "Chips"
       ],
-      "heat": 50,
+      "heat": 39,
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/TSMC-Wei-Getty.jpg?resize=1200,788"
     },
     {
@@ -776,7 +752,7 @@
       "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
       "publishedAt": "2026-12-04T21:12:07Z",
       "topics": [],
-      "heat": 49,
+      "heat": 37,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308082820-1024x648.jpg"
     },
     {
@@ -788,7 +764,7 @@
       "topics": [
         "AI"
       ],
-      "heat": 48,
+      "heat": 37,
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297239919.jpg?resize=1200,800"
     },
     {
@@ -798,8 +774,20 @@
       "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
       "publishedAt": "2026-12-04T20:51:06Z",
       "topics": [],
-      "heat": 48,
+      "heat": 37,
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/parliament-house-india-GettyImages-1257871032.jpg?w=1024"
+    },
+    {
+      "id": "06dd73f9ec1c",
+      "title": "Celestial Navigation",
+      "source": "Hacker News",
+      "url": "https://calebkruse.com/10-projects/sextant/",
+      "publishedAt": "2026-12-01T23:39:10Z",
+      "topics": [],
+      "heat": 37,
+      "hnPoints": 50,
+      "hnComments": 3,
+      "image": "https://calebkruse.com/10-projects/sextant/assets/og-card.png"
     },
     {
       "id": "75242ab176a8",
@@ -808,7 +796,7 @@
       "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
       "publishedAt": "2026-12-04T20:37:49Z",
       "topics": [],
-      "heat": 47,
+      "heat": 36,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Foundation-Future-Industries-founder-and-robot-with-flags-1152x648.jpg"
     },
     {
@@ -818,7 +806,7 @@
       "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
       "publishedAt": "2026-12-04T20:09:20Z",
       "topics": [],
-      "heat": 46,
+      "heat": 35,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2021/03/Chrome-Getty-1152x648.jpg"
     },
     {
@@ -830,7 +818,7 @@
       "topics": [
         "AI"
       ],
-      "heat": 46,
+      "heat": 34,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg"
     },
     {
@@ -840,7 +828,7 @@
       "url": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
       "publishedAt": "2026-12-04T19:39:23Z",
       "topics": [],
-      "heat": 45,
+      "heat": 34,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/GettyImages-2289379931-1152x648.jpg"
     },
     {
@@ -852,7 +840,7 @@
       "topics": [
         "Chips"
       ],
-      "heat": 44,
+      "heat": 33,
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen_Huang_Stanford_2026-04-30_010_cropped.jpg?resize=901,1200"
     },
     {
@@ -864,7 +852,7 @@
       "topics": [
         "Space"
       ],
-      "heat": 43,
+      "heat": 32,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2304012313-1152x648.jpg"
     },
     {
@@ -874,20 +862,8 @@
       "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
       "publishedAt": "2026-12-04T17:37:42Z",
       "topics": [],
-      "heat": 41,
+      "heat": 30,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg"
-    },
-    {
-      "id": "57a8680203c7",
-      "title": "Artemis III Crew Inspects Orion",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
-      "publishedAt": "2026-12-04T17:19:39Z",
-      "topics": [
-        "Space"
-      ],
-      "heat": 40,
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg?w=2048"
     },
     {
       "id": "aa906aa85967",
@@ -896,8 +872,20 @@
       "url": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/",
       "publishedAt": "2026-12-04T17:10:18Z",
       "topics": [],
-      "heat": 40,
+      "heat": 29,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/xylophone-1152x648.jpg"
+    },
+    {
+      "id": "452f169c2540",
+      "title": "Implementing 128-bit atomics in Cranelift",
+      "source": "Hacker News",
+      "url": "https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift/",
+      "publishedAt": "2026-12-02T20:22:47Z",
+      "topics": [],
+      "heat": 28,
+      "hnPoints": 23,
+      "hnComments": 1,
+      "image": "https://trifectatech.org/trifecta-tech-foundation-share.png"
     },
     {
       "id": "d6b94a3fa94c",
@@ -908,32 +896,8 @@
       "topics": [
         "Space"
       ],
-      "heat": 38,
+      "heat": 27,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aniil_f9-1152x648-1796399244.jpg"
-    },
-    {
-      "id": "d31dbbb5678c",
-      "title": "NASA, Italy to Provide Update on Moon Base Plans",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
-      "publishedAt": "2026-12-04T15:22:27Z",
-      "topics": [
-        "Space"
-      ],
-      "heat": 36,
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?w=1080"
-    },
-    {
-      "id": "4e17128a2754",
-      "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
-      "publishedAt": "2026-12-04T15:01:22Z",
-      "topics": [
-        "Space"
-      ],
-      "heat": 36,
-      "image": "https://images-assets.nasa.gov/image/art002e016281/art002e016281~large.jpg?w=1920&h=1440&fit=clip&crop=faces%2Cfocalpoint"
     },
     {
       "id": "fef75f0950aa",
@@ -944,7 +908,7 @@
       "topics": [
         "Science"
       ],
-      "heat": 36,
+      "heat": 24,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2017/10/12308593123_9123082aa1_k-1152x648.jpg"
     },
     {
@@ -954,7 +918,7 @@
       "url": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
       "publishedAt": "2026-12-04T14:29:53Z",
       "topics": [],
-      "heat": 35,
+      "heat": 23,
       "image": "https://techcrunch.com/wp-content/uploads/2024/12/49688202642_09fd5ccc38_k.jpg?resize=1200,800"
     },
     {
@@ -964,7 +928,7 @@
       "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
       "publishedAt": "2026-12-04T14:14:01Z",
       "topics": [],
-      "heat": 34,
+      "heat": 23,
       "image": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861"
     },
     {
@@ -976,7 +940,7 @@
       "topics": [
         "AI"
       ],
-      "heat": 32,
+      "heat": 21,
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/04/FD3C0ADB-581A-4E96-8A81-E339F9F312B5.jpg?w=840"
     },
     {
@@ -988,7 +952,7 @@
       "topics": [
         "AI"
       ],
-      "heat": 31,
+      "heat": 20,
       "image": "https://techcrunch.com/wp-content/uploads/2026/10/ai-agent-bots-GettyImages-2243729307.jpg?resize=1200,800"
     },
     {
@@ -998,7 +962,7 @@
       "url": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/",
       "publishedAt": "2026-12-04T12:00:10Z",
       "topics": [],
-      "heat": 29,
+      "heat": 18,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/charity-1152x648.jpg"
     },
     {
@@ -1010,7 +974,7 @@
       "topics": [
         "AI"
       ],
-      "heat": 25,
+      "heat": 14,
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg?resize=1200,600"
     },
     {
@@ -1020,23 +984,8 @@
       "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
       "publishedAt": "2026-12-04T10:00:00Z",
       "topics": [],
-      "heat": 25,
+      "heat": 14,
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/Redwires-SabreSat.jpg?resize=1200,600"
-    },
-    {
-      "id": "0242d8aaa6cc",
-      "title": "13 Years' Data Fuels NASA's Prithvi AI Model",
-      "source": "Hacker News",
-      "url": "https://quantumzeitgeist.com/nasa-prithvi-ai-years-data/",
-      "publishedAt": "2026-12-02T20:40:43Z",
-      "topics": [
-        "AI",
-        "Space"
-      ],
-      "heat": 25,
-      "hnPoints": 15,
-      "hnComments": 1,
-      "image": "https://quantumzeitgeist.com/wp-content/uploads/years-data-fuels-nasas-prithvi-ai-1200x630.jpg"
     },
     {
       "id": "9f49eb815d72",
@@ -1045,51 +994,8 @@
       "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
       "publishedAt": "2026-12-04T08:50:43Z",
       "topics": [],
-      "heat": 23,
+      "heat": 12,
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Tech-Zity-Vilnius.jpeg?w=1182"
-    },
-    {
-      "id": "c0c4f2661b13",
-      "title": "Continuous reinvention: Volumes that fit",
-      "source": "Hacker News",
-      "url": "https://www.allthingsdistributed.com/2026/12/continuous-reinvention-volumes-that-fit.html",
-      "publishedAt": "2026-12-03T16:35:16Z",
-      "topics": [],
-      "heat": 19,
-      "hnPoints": 10,
-      "hnComments": 0,
-      "image": "https://www.allthingsdistributed.com/images/mttr-v1.jpg"
-    },
-    {
-      "id": "af09f735f401",
-      "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
-      "publishedAt": "2026-12-04T05:05:00Z",
-      "topics": [],
-      "heat": 15,
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Mercury_north_pole_bepicolomboM-CAM_1.jpg?w=1280&h=1280&fit=clip"
-    },
-    {
-      "id": "6a9ceb5de542",
-      "title": "Major Storm Soaks Southern California",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
-      "publishedAt": "2026-12-04T05:01:00Z",
-      "topics": [],
-      "heat": 15,
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/explosive-intensification-for-hurricane-polo/hurricanepolo_amo_20260923_th.jpg?fit=clip&w=300&h=200"
-    },
-    {
-      "id": "26ec50daf677",
-      "title": "The Asch Confirmity Experiments",
-      "source": "Hacker News",
-      "url": "https://en.wikipedia.org/wiki/Asch_conformity_experiments",
-      "publishedAt": "2026-12-02T14:23:40Z",
-      "topics": [],
-      "heat": 14,
-      "hnPoints": 5,
-      "hnComments": 0
     },
     {
       "id": "b75540e1ccf4",
@@ -1098,7 +1004,7 @@
       "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
       "publishedAt": "2026-12-04T00:38:56Z",
       "topics": [],
-      "heat": 6,
+      "heat": 0,
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Cash.jpg?resize=1200,923"
     },
     {
@@ -1110,7 +1016,7 @@
       "topics": [
         "Chips"
       ],
-      "heat": 6,
+      "heat": 0,
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024"
     },
     {
@@ -1120,7 +1026,7 @@
       "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
       "publishedAt": "2026-12-04T00:14:12Z",
       "topics": [],
-      "heat": 5,
+      "heat": 0,
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Elizabeth-Warren-Nvidia-hearings.png?resize=1200,731"
     },
     {
@@ -1132,7 +1038,7 @@
       "topics": [
         "Science"
       ],
-      "heat": 2,
+      "heat": 0,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NSA_Ops_1_Building-1152x648.jpg"
     },
     {
@@ -1142,7 +1048,7 @@
       "url": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
       "publishedAt": "2026-12-03T22:27:30Z",
       "topics": [],
-      "heat": 1,
+      "heat": 0,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1230557923-1024x648.jpg"
     },
     {
@@ -1156,18 +1062,6 @@
       ],
       "heat": 0,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aitoys-1152x648.webp"
-    },
-    {
-      "id": "bfdf4d8f591b",
-      "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
-      "publishedAt": "2026-12-03T21:14:28Z",
-      "topics": [
-        "Space"
-      ],
-      "heat": 0,
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/06/nhq202609160002-alt.png?w=1122"
     },
     {
       "id": "509f41794792",
@@ -1190,16 +1084,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/news-120326a-lg-1152x648.jpg"
     },
     {
-      "id": "8813b437d445",
-      "title": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/",
-      "publishedAt": "2026-12-03T19:27:00Z",
-      "topics": [],
-      "heat": 0,
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/major-storm-soaks-southern-california/cawatervapor_gmao_20261202_th.jpg?w=300&h=300&fit=clip"
-    },
-    {
       "id": "a1ce4b889d4a",
       "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
       "source": "SpaceNews",
@@ -1210,18 +1094,6 @@
       ],
       "heat": 0,
       "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/adacore-square-logo.png?fit=1020%2C1024&ssl=1"
-    },
-    {
-      "id": "7aba415199d5",
-      "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
-      "publishedAt": "2026-12-03T18:00:00Z",
-      "topics": [
-        "Space"
-      ],
-      "heat": 0,
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2025-c-06242.jpg?w=2048"
     },
     {
       "id": "a7224c75d6f9",
