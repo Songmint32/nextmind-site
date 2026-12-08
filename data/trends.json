@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T05:00:30Z",
+  "updatedAt": "2026-12-08T18:23:08Z",
   "feeds": [
     {
       "source": "Hacker News",
@@ -28,112 +28,325 @@
     },
     {
       "source": "NASA",
-      "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 10
     },
     {
       "source": "SpaceNews",
       "ok": true,
-      "count": 11
+      "count": 12
     }
   ],
   "imageCache": {
+    "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844": "https://global.discourse-cdn.com/hashicorp/original/1X/154331ed085112b536f7a0c4c5355c17a57e53c1.png",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png",
+    "https://www.lesswrong.com/posts/g4frpj6s9joahskwk/donald-knuth-near-the-end": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
+    "https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice": "https://blog.documentfoundation.org/wp-content/uploads/2026/12/downloads-202611-1024x678.png",
+    "https://news.ycombinator.com/item?id=50805617": "",
+    "https://news.ycombinator.com/item?id=50808749": "",
+    "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en": "https://staticfiles.warthunder.com/upload/image/0_2026/12_December/Forum/forum_2aad712fc9d8ccdfd9b483820f66c4ed.jpg",
+    "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance": "https://substackcdn.com/image/fetch/$s_!qnOz!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F26e9b47b-600c-49b2-baef-ce5c8d618484_1920x1280.webp",
+    "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/og.png?v=18f25958540ef033",
+    "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html": "https://static.independent.co.uk/2022/06/15/10/73cbd869df485f14a3008306033f3efeY29udGVudHNlYXJjaGFwaSwxNjU1MzcwNDAy-2.65716230.jpg?width=1200&height=800&crop=1200:800",
+    "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html": "https://static.ffx.io/images/$zoom_0.4997%2C$multiply_2%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_16/t_crop_custom/c_scale%2Cw_1200%2Cq_88%2Cf_auto/e609b02763aa2c5e37be8776af712a54ae7c251b6186a73d7b1b03a110abf06d",
+    "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations": "https://images.inkl.com/s3/article/lead_image/24147750/jensen-huang-senate-hearing-nvidia-china-chip-exports.png",
+    "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria/cover.jpg",
+    "https://superspl.at/scene/5a0f9818": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/5a0f9818/v1/xl.webp",
+    "https://openrouter.ai/state-of-ai/2026": "https://openrouter.ai/images/data/state-of-ai-2026/card-launch.png",
+    "https://twitter.com/__alpoge__/status/2130080183470411888": "https://pbs.twimg.com/profile_images/1824948681877155840/VqVHY3gF_400x400.jpg",
+    "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716": "",
     "https://www.openwall.com/lists/oss-security/2026/12/07/3": "",
     "https://news.ycombinator.com/item?id=50798828": "",
-    "https://news.ycombinator.com/item?id=50797973": "",
-    "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally": "https://techcrunch.com/wp-content/uploads/2026/11/allstate-GettyImages-2291452807-Medium-1.jpeg?w=640",
-    "https://fig.blue/posts/they-are-vibecoding-in-the-field": "",
-    "https://cohere.com/blog/transcribe-2": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/37b39b4dbc602a7cf4db2d5034439fec63629787-3840x2160.png?rect=0,72,3840,2016&w=1200&h=630&q=80&fit=crop&auto=format",
-    "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets": "https://orca.security/wp-content/uploads/2026/05/orca-blog-rapid-response-linux-kernel-etc-shadow.jpg?resize=808,480",
-    "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap": "https://platform.vox.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24561118/GettyImages_1363616490.jpg?quality=90&strip=all&crop=0%2C47.643979057592%2C100%2C52.356020942408&w=1200",
-    "https://defyallchallenges.com": "https://defyallchallenges.com/og.jpg",
-    "https://news.ycombinator.com/item?id=50796504": "",
-    "https://davidbessis.substack.com/p/beyond-the-theorem-economy": "",
-    "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives": "https://blog.yossarian.net/assets/me.jpg",
-    "https://github.com/frickhazard/typescript-riemann-hypothesis": "https://opengraph.githubassets.com/5c5c25093b0f163b774895353eb6122c595e3ad1b2525a836d6aab7d83861bf6/FrickHazard/typescript-riemann-hypothesis",
-    "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017": "",
-    "https://zhoujingyu.com/nedo": "https://zhoujingyu.com/_astro/teaser.Crl0aK6m_Z2npFLh.jpeg",
-    "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps": "https://www.jakobmaier.at/blob/media/esp32-lora/IMG_5834.webp",
-    "https://mrbruh.com/zoom": "",
-    "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms": "",
-    "https://postbirdapp.com": "https://postbirdapp.com/assets/og-image.png",
-    "https://blog.coredump.cx/p/lets-make-a-theremin": "https://substackcdn.com/image/fetch/$s_!KGQM!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.4947:0.5907:2.02!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1e78b4f6-2055-4218-888f-ebeb4e653199_2500x2171.jpeg",
-    "https://www.sidewalkarchive.com": "https://www.sidewalkarchive.com/media/share/site.jpg?v=c2225c6e",
-    "https://getfrostbyte.dev/?via=hn": "https://getfrostbyte.dev/images/marketing/promo-project-tracker.jpg",
-    "https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously": "",
+    "https://www.oceanergy.com/kite-gas-fuel-ship": "",
+    "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost": "https://blog.github.com/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/header.png",
+    "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can": "https://substackcdn.com/image/fetch/$s_!_NKP!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc899bc4a-6a02-482e-a966-59fc276ba5d4_1795x1205.jpeg",
+    "https://neatread.net/the-dangerous-idea-that-we-can-just-replace-someone-if-they-are-not-up-to-the-expectation": "https://neatread.net/img/1f2f27ec-1cde-4bfc-bc66-8d5530e57127",
+    "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gta6.png?quality=90&strip=all&crop=0,0,100,100",
+    "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic": "https://techcrunch.com/wp-content/uploads/2026/12/duo-01-timeline.jpg?resize=1200,733",
+    "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&strip=all&crop=0,0,100,100",
+    "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth": "https://techcrunch.com/wp-content/uploads/2026/12/Cora.jpeg?resize=1200,675",
+    "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal": "https://techcrunch.com/wp-content/uploads/2026/12/mottu-motorcycle.jpg?resize=1200,800",
+    "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lincoln-SUVs-for-sale-1152x648.jpg",
+    "https://arstechnica.com/culture/2026/12/a-tale-of-two-production-designs-ramayana-and-whalefall": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/designTOP-ALT-1152x648.jpg",
+    "https://www.nasa.gov/image-article/webbs-near-infrared-view-highlights-heavyweight-stars": "https://www.nasa.gov/wp-content/uploads/2026/12/55689088597-268d47a2b4-o.jpg?w=2048",
+    "https://www.theverge.com/entertainment/1052061/amazon-kai-cenat-twitch-prime-video-deal": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2216626198.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-19": "https://cdn.arstechnica.net/wp-content/uploads/2017/01/charity.jpg",
+    "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Nano-Banana-3-1152x648.png",
+    "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed": "https://techcrunch.com/wp-content/uploads/2015/11/nyc_-_new_york_county_supreme_courthouse.jpg?resize=1200,801",
+    "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Styles_-Shawna-X-.png?quality=90&strip=all&crop=0,0,100,100",
+    "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers": "https://techcrunch.com/wp-content/uploads/2026/12/pdf-page-002-image-01.jpeg?resize=1200,680",
+    "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world": "https://wp.technologyreview.com/wp-content/uploads/2026/12/vega_neural-map.png?resize=1200,600",
+    "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26807-curiositys-panorama-of-mishe-mokwa-butte.jpg?w=2048",
+    "https://arstechnica.com/science/2026/12/toba-supervolcano-has-fuel-for-eruptions-but-not-as-big-as-its-past-ones": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1149741066-1152x648.jpg",
+    "https://www.theverge.com/gadgets/1051670/apple-watch-series-12-magic-mouse-usb-c-deal-sale": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/applewatchseries12deals.png?quality=90&strip=all&crop=0,0,100,100",
+    "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem": "https://techcrunch.com/wp-content/uploads/2026/12/Formal-founder-Mokhtar-Bacha.png?resize=1200,818",
+    "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/White-CPL-Logo-2000-x-2000-px.png?fit=1024%2C1024&ssl=1",
+    "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675",
+    "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives": "https://techcrunch.com/wp-content/uploads/2026/12/dinner-family-cooking-together-desktop-CqjF9EZ0.webp?resize=1200,593",
+    "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future": "",
+    "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024",
+    "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us": "https://techcrunch.com/wp-content/uploads/2026/02/roblox-header.jpg?resize=1200,800",
+    "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2198481572.jpg?resize=1200,800",
+    "https://arstechnica.com/cars/2026/12/automakers-say-ev-demand-is-weak-but-are-they-making-enough-to-find-out": "https://cdn.arstechnica.net/wp-content/uploads/2021/02/2021-Ford-Mustang-Mach-E-5-1152x648.jpg",
+    "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices": "https://techcrunch.com/wp-content/uploads/2024/06/teamviewer-cyberattack-breach-remote.jpg?resize=1200,802",
+    "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
+    "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/amazonbot1.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "https://arstechnica.com/gadgets/2026/12/unistellar-envision-review-smart-binoculars-at-a-stupid-price": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Envision-header-1152x648.jpg",
+    "https://arstechnica.com/cars/2026/12/after-efficiency-and-performance-lucids-new-platform-focuses-on-cost": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/LM261203_DSGNTechDay-2-1152x648.jpg",
+    "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/STK146_Roblox_New.jpg.webp?quality=90&strip=all&crop=0,0,100,100",
+    "https://www.theverge.com/tech/1051859/life360-apple-watch-app-launch": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/life360-apple-watch.png?quality=90&strip=all&crop=0,0,100,100",
+    "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million": "https://techcrunch.com/wp-content/uploads/2026/12/ChatGPT-Flow-3.png?resize=1200,677",
+    "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/PACKAGE-HUB.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication": "https://wp.technologyreview.com/wp-content/uploads/2024/04/Users_Glass-thumb.jpg?w=840",
+    "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream": "https://wp.technologyreview.com/wp-content/uploads/2026/12/tamagochi.png?w=840",
+    "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Carina_Roman_2000.jpg?w=1280&h=796&fit=clip",
+    "https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/flooding-along-the-saint-johns-river/floridaflood_vir_20251122.jpg",
     "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/2000x1244-1152x648-1796695395.jpg",
-    "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/blt54cb90d1b34c7f80-11391_WEB_SEC05_NOBG_35c3c3.webp?quality=90&strip=all&crop=0,0,100,100",
-    "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/Acer-Predator-Atlas-8-hero.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa-roman-first-images-carina-featured.png?quality=90&strip=all&crop=0,0,100,100",
     "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries": "https://techcrunch.com/wp-content/uploads/2022/08/GettyImages-1232015093.jpg?resize=1200,800",
+    "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed": "https://www.nasa.gov/wp-content/uploads/2026/12/acd26-0161-022.jpg?w=2048",
     "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-97702476-1152x648-1796680783.jpg",
     "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2289752682-1024x648.jpg",
-    "https://www.theverge.com/gadgets/1021241/best-fitness-wellness-gifts-2026": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_FITNESS.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally": "https://techcrunch.com/wp-content/uploads/2026/11/allstate-GettyImages-2291452807-Medium-1.jpeg?w=640",
     "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/cellular-tower-1152x648-1796672423.jpg",
-    "https://www.theverge.com/gadgets/1023471/best-gifts-under-50-2026": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_UNDER-50.jpg?quality=90&strip=all&crop=0,0,100,100",
     "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2192215566.jpg?resize=1200,800",
-    "https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268783_Fitbit_edge_AKrales_0052.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268832_Amazon_Echo_Time_JTuohy_0016.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope": "https://www.nasa.gov/wp-content/uploads/2026/12/roman-first-7.jpg?w=2048",
+    "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M912197P56F57W76FA1F75HH.jpg?w=1224&h=1280&fit=clip",
+    "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M91239P2E7R443PXVB8R7Y3H.jpg?w=1536&h=1536&fit=clip",
+    "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M8YEM6DKGDVYNZAXYC0F3DBX.jpg?w=1280&h=867&fit=clip",
+    "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M8W9PMW9TZHR30WK044XPPQ3.jpg?w=1536&h=1080&fit=clip",
     "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?resize=1200,600",
-    "https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/kindle-author-notes-jp-amazon-news-261130.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain": "https://techcrunch.com/wp-content/uploads/2024/08/brain-brain.jpg?resize=1200,675",
-    "https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/247361_PS5_Pro_VPavic_182.jpg.webp?quality=90&strip=all&crop=0,0,100,100",
     "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Saronic_Corsair-1152x648.jpg",
-    "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream": "https://techcrunch.com/wp-content/uploads/2026/12/Wing-DoorDash-02.jpg?resize=1200,801",
-    "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street": "https://techcrunch.com/wp-content/uploads/2026/01/blue-origin-new-glenn.jpg?resize=1200,941",
     "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away": "https://wp.technologyreview.com/wp-content/uploads/2026/12/communicators3.jpg?resize=1200,600",
-    "https://www.theverge.com/games/1051347/analogue-dac-retro-gaming-hdmi-to-rgb-bnc-component-composite-s-video": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/chrome_wQH9PcoXd5.jpg?quality=90&strip=all&crop=0,0,100,100",
     "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ck3-1152x648.jpg",
     "https://arstechnica.com/cars/2026/12/f1-in-abu-dhabi-an-unexpectedly-good-race-even-if-the-stakes-were-low": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308393305-1152x648.jpg",
-    "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot": "https://techcrunch.com/wp-content/uploads/2023/10/ransomware-red-Samuil_Levich-getty.jpeg?resize=1200,798",
-    "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content": "https://techcrunch.com/wp-content/uploads/2023/03/reddit-e1708636699632.jpg?resize=1200,800",
-    "https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes": "https://techcrunch.com/wp-content/uploads/2026/12/kindle-author-notes-jp-amazon-news-261130.jpg?resize=1200,675",
-    "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
-    "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations": "https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800",
     "https://arstechnica.com/cars/2026/12/2027-lucid-gravity-gt-s-first-drive-another-1000-hp-electric-suv": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/LM26-452_GravityEPKMY27_MountainTerrace_851A4035_GTS_EXT-1152x648.jpg",
     "https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ArcadeDreamslead-1152x648.png",
-    "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2198481572_7937f4.jpg?resize=1200,800",
-    "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses": "https://techcrunch.com/wp-content/uploads/2026/12/doordash-2297313981.jpg?resize=1200,912",
     "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/tidal-1152x648.jpg",
-    "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack": "https://techcrunch.com/wp-content/uploads/2026/07/JVFacilityOverhead2_29.jpg?resize=1200,668",
-    "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation": "https://techcrunch.com/wp-content/uploads/2026/06/gwynne-shotwell-spacex.jpg?resize=1200,801",
-    "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version": "https://techcrunch.com/wp-content/uploads/2026/10/gettyimages-2295204296-2048x2048-1.jpg?resize=1200,800",
     "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/tesla-in-space-1152x648.jpg",
     "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown": "https://wp.technologyreview.com/wp-content/uploads/2024/06/MIT_Gamification_Badges-thumb.png?w=840",
-    "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety": "https://techcrunch.com/wp-content/uploads/2026/12/QIZ-Founders-Image.jpeg?resize=1200,639",
-    "https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/beyond2-1152x648.jpg",
     "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point": "https://wp.technologyreview.com/wp-content/uploads/2026/12/241107_OAI_ExecPortraits_JakubPachocki_2422.jpg?w=840",
-    "https://github.com/xbox/cli/blob/main/docs/readme.md": "https://opengraph.githubassets.com/5a4132399e2da45c258d4b336f11e01e36d340ea558f63104f25d0141a3e916a/xbox/cli",
-    "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreidue5dx2uycvua7aq6vblypoda4k4p357dyn5uzxmxxmyltcfnvia",
-    "https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/tardigrade_4x3.jpg?h=1fb1330a&itok=j0LAdlPH",
-    "https://www.cbc.ca/lite/story/9.7447059": "",
-    "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866",
-    "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing": "https://techcrunch.com/wp-content/uploads/2026/12/bowen-yang-jensen-huang.jpg?resize=1200,645",
-    "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2286225221.jpg?w=1024",
-    "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/vought4-1152x648-1796576342.jpg",
-    "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/steam.jpeg",
-    "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sy-33_vantor-1152x648.jpg",
-    "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/vanity-1152x648.jpg",
-    "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/phone-agent-mannequin-1152x648.jpg",
-    "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/influencer-la-river-1152x648-1796422261.jpg",
-    "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308082820-1024x648.jpg",
     "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry": "https://wp.technologyreview.com/wp-content/uploads/2026/04/FD3C0ADB-581A-4E96-8A81-E339F9F312B5.jpg?w=840",
     "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg?resize=1200,600",
     "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit": "https://wp.technologyreview.com/wp-content/uploads/2026/12/Redwires-SabreSat.jpg?resize=1200,600",
     "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/adacore-square-logo.png?fit=1020%2C1024&ssl=1",
     "https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/space-minds-podcast-icon-awarrds-2000-1500.jpg?fit=1024%2C768&ssl=1",
-    "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Mastercard-e-Brief-cover.png",
-    "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work": "https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2242086687_c42369.jpg",
-    "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears": "https://wp.technologyreview.com/wp-content/uploads/2026/05/Hatch_2.jpg?w=840",
     "https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/TOLM-Logo-Vertical_Color-square1.png?fit=1024%2C1024&ssl=1",
-    "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-2248716402.jpg?resize=1200,600",
     "https://spacenews.com/basalt-space-why-were-here": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/Basalt_Symbol_Logo_White.png?fit=500%2C597&ssl=1",
     "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/TOLM-Logo-Vertical_Color-square.png?fit=1024%2C1024&ssl=1",
     "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/osom-logo-square.png?fit=1024%2C1024&ssl=1",
-    "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/PROTEUS-Space-blk-large-scaled.png?fit=734%2C1024&ssl=1",
-    "https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/PIC_1_Master_1200x930_OSSIE-1.jpg?fit=1024%2C794&ssl=1"
+    "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/PROTEUS-Space-blk-large-scaled.png?fit=734%2C1024&ssl=1"
   },
   "items": [
+    {
+      "id": "984b97d61b2c",
+      "title": "Security Update Regarding HashiCorp CI Systems",
+      "source": "Hacker News",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "publishedAt": "2026-12-08T12:57:15Z",
+      "topics": [],
+      "heat": 163,
+      "hnPoints": 662,
+      "hnComments": 262,
+      "image": "https://global.discourse-cdn.com/hashicorp/original/1X/154331ed085112b536f7a0c4c5355c17a57e53c1.png"
+    },
+    {
+      "id": "babec62046a1",
+      "title": "Nano Banana 3",
+      "source": "Hacker News",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "publishedAt": "2026-12-08T17:03:55Z",
+      "topics": [],
+      "heat": 162,
+      "hnPoints": 278,
+      "hnComments": 135,
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png"
+    },
+    {
+      "id": "c0db97be5cf3",
+      "title": "Donald Knuth, Near the End",
+      "source": "Hacker News",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "publishedAt": "2026-12-08T14:48:53Z",
+      "topics": [],
+      "heat": 161,
+      "hnPoints": 327,
+      "hnComments": 238,
+      "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi"
+    },
+    {
+      "id": "cf9efddeaa02",
+      "title": "Record number of downloads and donations for LibreOffice",
+      "source": "Hacker News",
+      "url": "https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/",
+      "publishedAt": "2026-12-08T16:11:31Z",
+      "topics": [],
+      "heat": 157,
+      "hnPoints": 258,
+      "hnComments": 68,
+      "image": "https://blog.documentfoundation.org/wp-content/uploads/2026/12/downloads-202611-1024x678.png"
+    },
+    {
+      "id": "fe0f0e23c00a",
+      "title": "Ten years ago I asked HN for help",
+      "source": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50805617",
+      "publishedAt": "2026-12-08T08:17:34Z",
+      "topics": [],
+      "heat": 157,
+      "hnPoints": 1202,
+      "hnComments": 191
+    },
+    {
+      "id": "c76ae3362f17",
+      "title": "Ask HN: I'm Burned Out",
+      "source": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50808749",
+      "publishedAt": "2026-12-08T14:25:02Z",
+      "topics": [],
+      "heat": 155,
+      "hnPoints": 223,
+      "hnComments": 140
+    },
+    {
+      "id": "7a555a4b816e",
+      "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+      "source": "Hacker News",
+      "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
+      "publishedAt": "2026-12-08T12:29:24Z",
+      "topics": [],
+      "heat": 153,
+      "hnPoints": 254,
+      "hnComments": 173,
+      "image": "https://staticfiles.warthunder.com/upload/image/0_2026/12_December/Forum/forum_2aad712fc9d8ccdfd9b483820f66c4ed.jpg"
+    },
+    {
+      "id": "c35d5278e12b",
+      "title": "The EU is sneaking Chat Control mass surveillance through the backdoor",
+      "source": "Hacker News",
+      "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+      "publishedAt": "2026-12-08T16:59:41Z",
+      "topics": [],
+      "heat": 152,
+      "hnPoints": 130,
+      "hnComments": 58,
+      "image": "https://substackcdn.com/image/fetch/$s_!qnOz!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F26e9b47b-600c-49b2-baef-ce5c8d618484_1920x1280.webp"
+    },
+    {
+      "id": "45b6c3574e4b",
+      "title": "Updates to R2 Pricing in 2027",
+      "source": "Hacker News",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
+      "publishedAt": "2026-12-08T15:11:58Z",
+      "topics": [],
+      "heat": 149,
+      "hnPoints": 135,
+      "hnComments": 65,
+      "image": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/og.png?v=18f25958540ef033"
+    },
+    {
+      "id": "d96c261218c3",
+      "title": "Anthropic makes first payment in record £1.1B settlement",
+      "source": "Hacker News",
+      "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+      "publishedAt": "2026-12-08T15:34:23Z",
+      "topics": [
+        "AI"
+      ],
+      "heat": 148,
+      "hnPoints": 99,
+      "hnComments": 70,
+      "image": "https://static.independent.co.uk/2022/06/15/10/73cbd869df485f14a3008306033f3efeY29udGVudHNlYXJjaGFwaSwxNjU1MzcwNDAy-2.65716230.jpg?width=1200&height=800&crop=1200:800"
+    },
+    {
+      "id": "4cf464d1ad9d",
+      "title": "Australia Post hacked, data of 5M customers accessed",
+      "source": "Hacker News",
+      "url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
+      "publishedAt": "2026-12-08T15:15:31Z",
+      "topics": [],
+      "heat": 147,
+      "hnPoints": 109,
+      "hnComments": 51,
+      "image": "https://static.ffx.io/images/$zoom_0.4997%2C$multiply_2%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_16/t_crop_custom/c_scale%2Cw_1200%2Cq_88%2Cf_auto/e609b02763aa2c5e37be8776af712a54ae7c251b6186a73d7b1b03a110abf06d"
+    },
+    {
+      "id": "148b03902e4a",
+      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+      "source": "Hacker News",
+      "url": "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations",
+      "publishedAt": "2026-12-08T18:09:27Z",
+      "topics": [
+        "AI"
+      ],
+      "heat": 143,
+      "hnPoints": 64,
+      "hnComments": 10,
+      "image": "https://images.inkl.com/s3/article/lead_image/24147750/jensen-huang-senate-hearing-nvidia-china-chip-exports.png"
+    },
+    {
+      "id": "650077d09765",
+      "title": "Plasma physics progress towards fusion energy",
+      "source": "Hacker News",
+      "url": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
+      "publishedAt": "2026-12-08T16:04:57Z",
+      "topics": [
+        "Science"
+      ],
+      "heat": 139,
+      "hnPoints": 46,
+      "hnComments": 26,
+      "image": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria/cover.jpg"
+    },
+    {
+      "id": "5913f6a41785",
+      "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+      "source": "Hacker News",
+      "url": "https://superspl.at/scene/5a0f9818",
+      "publishedAt": "2026-12-08T12:47:49Z",
+      "topics": [],
+      "heat": 139,
+      "hnPoints": 125,
+      "hnComments": 21,
+      "image": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/5a0f9818/v1/xl.webp"
+    },
+    {
+      "id": "bb3d53942d34",
+      "title": "State of AI 2026 by OpenRouter",
+      "source": "Hacker News",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "publishedAt": "2026-12-08T17:00:16Z",
+      "topics": [
+        "AI"
+      ],
+      "heat": 138,
+      "hnPoints": 45,
+      "hnComments": 13,
+      "image": "https://openrouter.ai/images/data/state-of-ai-2026/card-launch.png"
+    },
+    {
+      "id": "c30163424069",
+      "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "source": "Hacker News",
+      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+      "publishedAt": "2026-12-07T23:34:06Z",
+      "topics": [],
+      "heat": 138,
+      "hnPoints": 630,
+      "hnComments": 606,
+      "image": "https://pbs.twimg.com/profile_images/1824948681877155840/VqVHY3gF_400x400.jpg"
+    },
+    {
+      "id": "5074b5c36e31",
+      "title": "Frank Miller, Comic Book Titan, Dies at 69",
+      "source": "Hacker News",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
+      "publishedAt": "2026-12-08T17:15:28Z",
+      "topics": [],
+      "heat": 136,
+      "hnPoints": 48,
+      "hnComments": 5
+    },
     {
       "id": "80c9984d9231",
       "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
@@ -141,9 +354,9 @@
       "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
       "publishedAt": "2026-12-07T21:06:26Z",
       "topics": [],
-      "heat": 152,
-      "hnPoints": 492,
-      "hnComments": 116
+      "heat": 129,
+      "hnPoints": 738,
+      "hnComments": 167
     },
     {
       "id": "067366d28532",
@@ -152,259 +365,537 @@
       "url": "https://news.ycombinator.com/item?id=50798828",
       "publishedAt": "2026-12-07T18:46:09Z",
       "topics": [],
-      "heat": 150,
-      "hnPoints": 787,
-      "hnComments": 87
+      "heat": 128,
+      "hnPoints": 1232,
+      "hnComments": 153
     },
     {
-      "id": "86eb71a1d8c1",
-      "title": "Ask HN: Is learning a waste of time?",
+      "id": "3ec86679a916",
+      "title": "Kite Gas/Fuel Ship",
       "source": "Hacker News",
-      "url": "https://news.ycombinator.com/item?id=50797973",
-      "publishedAt": "2026-12-07T17:37:36Z",
-      "topics": [],
-      "heat": 150,
-      "hnPoints": 464,
-      "hnComments": 443
-    },
-    {
-      "id": "81b7bc2ff08e",
-      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
-      "source": "Hacker News",
-      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-      "publishedAt": "2026-12-08T01:43:08Z",
-      "topics": [],
-      "heat": 148,
-      "hnPoints": 119,
-      "hnComments": 55,
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/allstate-GettyImages-2291452807-Medium-1.jpeg?w=640"
-    },
-    {
-      "id": "5dac6f667511",
-      "title": "They are vibecoding in the field",
-      "source": "Hacker News",
-      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-      "publishedAt": "2026-12-07T17:00:54Z",
-      "topics": [],
-      "heat": 147,
-      "hnPoints": 491,
-      "hnComments": 279
-    },
-    {
-      "id": "a309e17eedca",
-      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-      "source": "Hacker News",
-      "url": "https://cohere.com/blog/transcribe-2",
-      "publishedAt": "2026-12-07T19:49:54Z",
-      "topics": [],
-      "heat": 145,
-      "hnPoints": 299,
-      "hnComments": 99,
-      "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/37b39b4dbc602a7cf4db2d5034439fec63629787-3840x2160.png?rect=0,72,3840,2016&w=1200&h=630&q=80&fit=crop&auto=format"
-    },
-    {
-      "id": "70f523d22d62",
-      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
-      "source": "Hacker News",
-      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-      "publishedAt": "2026-12-07T21:20:41Z",
-      "topics": [],
-      "heat": 143,
-      "hnPoints": 203,
-      "hnComments": 59,
-      "image": "https://orca.security/wp-content/uploads/2026/05/orca-blog-rapid-response-linux-kernel-etc-shadow.jpg?resize=808,480"
-    },
-    {
-      "id": "54e6ee77c4ab",
-      "title": "Small acts of kindness matter more than you think (2023)",
-      "source": "Hacker News",
-      "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
-      "publishedAt": "2026-12-07T16:44:34Z",
-      "topics": [],
-      "heat": 142,
-      "hnPoints": 321,
-      "hnComments": 193,
-      "image": "https://platform.vox.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24561118/GettyImages_1363616490.jpg?quality=90&strip=all&crop=0%2C47.643979057592%2C100%2C52.356020942408&w=1200"
-    },
-    {
-      "id": "0f1aacf2f0d9",
-      "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
-      "source": "Hacker News",
-      "url": "https://defyallchallenges.com/",
-      "publishedAt": "2026-12-07T19:11:24Z",
-      "topics": [],
-      "heat": 139,
-      "hnPoints": 225,
-      "hnComments": 54,
-      "image": "https://defyallchallenges.com/og.jpg"
-    },
-    {
-      "id": "d4327896f5ce",
-      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-      "source": "Hacker News",
-      "url": "https://news.ycombinator.com/item?id=50796504",
-      "publishedAt": "2026-12-07T15:39:06Z",
-      "topics": [
-        "AI"
-      ],
-      "heat": 138,
-      "hnPoints": 241,
-      "hnComments": 224
-    },
-    {
-      "id": "188da2fdeac6",
-      "title": "Beyond the Theorem Economy",
-      "source": "Hacker News",
-      "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
-      "publishedAt": "2026-12-07T23:56:19Z",
-      "topics": [],
-      "heat": 136,
-      "hnPoints": 72,
-      "hnComments": 18
-    },
-    {
-      "id": "a145a27b7a1d",
-      "title": "GitHub needs collective moderation primitives",
-      "source": "Hacker News",
-      "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
-      "publishedAt": "2026-12-07T16:54:26Z",
-      "topics": [],
-      "heat": 136,
-      "hnPoints": 195,
-      "hnComments": 103,
-      "image": "https://blog.yossarian.net/assets/me.jpg"
-    },
-    {
-      "id": "c7927a14627c",
-      "title": "Building a theorem prover in pure TypeScript Types and proving Riemann with it",
-      "source": "Hacker News",
-      "url": "https://github.com/FrickHazard/typescript-riemann-hypothesis",
-      "publishedAt": "2026-12-08T00:30:19Z",
-      "topics": [],
-      "heat": 134,
-      "hnPoints": 49,
-      "hnComments": 21,
-      "image": "https://opengraph.githubassets.com/5c5c25093b0f163b774895353eb6122c595e3ad1b2525a836d6aab7d83861bf6/FrickHazard/typescript-riemann-hypothesis"
-    },
-    {
-      "id": "f8744f43e491",
-      "title": "Critical Vulnerability Chain in TeamViewer Clients",
-      "source": "Hacker News",
-      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
-      "publishedAt": "2026-12-07T11:35:17Z",
-      "topics": [],
-      "heat": 134,
-      "hnPoints": 536,
-      "hnComments": 146
-    },
-    {
-      "id": "36b582f52c6c",
-      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
-      "source": "Hacker News",
-      "url": "https://zhoujingyu.com/nedo/",
-      "publishedAt": "2026-12-08T02:03:23Z",
-      "topics": [
-        "AI"
-      ],
-      "heat": 133,
-      "hnPoints": 56,
-      "hnComments": 5,
-      "image": "https://zhoujingyu.com/_astro/teaser.Crl0aK6m_Z2npFLh.jpeg"
-    },
-    {
-      "id": "13c3fc951862",
-      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
-      "source": "Hacker News",
-      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
-      "publishedAt": "2026-12-07T10:46:20Z",
-      "topics": [],
-      "heat": 133,
-      "hnPoints": 526,
-      "hnComments": 173,
-      "image": "https://www.jakobmaier.at/blob/media/esp32-lora/IMG_5834.webp"
-    },
-    {
-      "id": "8727ab5949e2",
-      "title": "Finding a zero-day RCE in Zoom's custom video codec",
-      "source": "Hacker News",
-      "url": "https://mrbruh.com/zoom/",
-      "publishedAt": "2026-12-08T01:32:55Z",
-      "topics": [],
-      "heat": 131,
-      "hnPoints": 68,
-      "hnComments": 2
-    },
-    {
-      "id": "25748569bd8d",
-      "title": "Lawmakers Probe Data Security at ID Verification Firms",
-      "source": "Hacker News",
-      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-      "publishedAt": "2026-12-07T15:19:41Z",
-      "topics": [],
-      "heat": 131,
-      "hnPoints": 192,
-      "hnComments": 72
-    },
-    {
-      "id": "6c305ee01aff",
-      "title": "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
-      "source": "Hacker News",
-      "url": "https://postbirdapp.com/",
-      "publishedAt": "2026-12-08T01:55:52Z",
+      "url": "https://www.oceanergy.com/kite-gas-fuel-ship/",
+      "publishedAt": "2026-12-08T16:33:59Z",
       "topics": [],
       "heat": 127,
-      "hnPoints": 27,
-      "hnComments": 5,
-      "image": "https://postbirdapp.com/assets/og-image.png"
+      "hnPoints": 15,
+      "hnComments": 8
     },
     {
-      "id": "148977bb0fe7",
-      "title": "Let's Make a Theremin",
+      "id": "2f9ccdae5d65",
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
       "source": "Hacker News",
-      "url": "https://blog.coredump.cx/p/lets-make-a-theremin",
-      "publishedAt": "2026-12-07T23:45:13Z",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "publishedAt": "2026-12-08T17:50:55Z",
+      "topics": [],
+      "heat": 126,
+      "hnPoints": 20,
+      "hnComments": 1,
+      "image": "https://blog.github.com/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/header.png"
+    },
+    {
+      "id": "11a77dd5a0e9",
+      "title": "Life has seven secrets but I can only remember one at a time",
+      "source": "Hacker News",
+      "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+      "publishedAt": "2026-12-08T16:36:12Z",
       "topics": [],
       "heat": 124,
-      "hnPoints": 26,
-      "hnComments": 7,
-      "image": "https://substackcdn.com/image/fetch/$s_!KGQM!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.4947:0.5907:2.02!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1e78b4f6-2055-4218-888f-ebeb4e653199_2500x2171.jpeg"
+      "hnPoints": 22,
+      "hnComments": 1,
+      "image": "https://substackcdn.com/image/fetch/$s_!_NKP!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc899bc4a-6a02-482e-a966-59fc276ba5d4_1795x1205.jpeg"
     },
     {
-      "id": "194ba9ffc1c1",
-      "title": "Sidewalk Archive: How has ordinary life changed since the earliest films?",
+      "id": "693b4ebf09a7",
+      "title": "The dangerous idea that we can just replace someone",
       "source": "Hacker News",
-      "url": "https://www.sidewalkarchive.com",
-      "publishedAt": "2026-12-08T00:42:03Z",
+      "url": "https://neatread.net/the-dangerous-idea-that-we-can-just-replace-someone-if-they-are-not-up-to-the-expectation",
+      "publishedAt": "2026-12-08T15:46:47Z",
       "topics": [],
-      "heat": 123,
-      "hnPoints": 23,
-      "hnComments": 4,
-      "image": "https://www.sidewalkarchive.com/media/share/site.jpg?v=c2225c6e"
+      "heat": 117,
+      "hnPoints": 11,
+      "hnComments": 1,
+      "image": "https://neatread.net/img/1f2f27ec-1cde-4bfc-bc66-8d5530e57127"
     },
     {
-      "id": "73ed329b3fd3",
-      "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
-      "source": "Hacker News",
-      "url": "https://getfrostbyte.dev/?via=hn",
-      "publishedAt": "2026-12-07T23:38:36Z",
+      "id": "cb2805b3c93e",
+      "title": "Xbox brings GTA VI to Samsung’s smart TVs, no console required",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
+      "publishedAt": "2026-12-08T18:14:38Z",
+      "topics": [],
+      "heat": 100,
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gta6.png?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "a12d468119e7",
+      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "publishedAt": "2026-12-08T18:04:02Z",
       "topics": [
         "AI"
       ],
-      "heat": 115,
-      "hnPoints": 9,
-      "hnComments": 6,
-      "image": "https://getfrostbyte.dev/images/marketing/promo-project-tracker.jpg"
+      "heat": 99,
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/duo-01-timeline.jpg?resize=1200,733"
     },
     {
-      "id": "93430fa7fde9",
-      "title": "The life and times of \"Colorless green ideas sleep furiously\"",
-      "source": "Hacker News",
-      "url": "https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/",
-      "publishedAt": "2026-12-07T23:50:44Z",
+      "id": "e76e2cccc9cd",
+      "title": "Canva’s new AI agent can design across its entire platform",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+      "publishedAt": "2026-12-08T18:00:00Z",
+      "topics": [
+        "AI"
+      ],
+      "heat": 99,
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "58019c7e2bac",
+      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "publishedAt": "2026-12-08T18:00:00Z",
+      "topics": [
+        "AI"
+      ],
+      "heat": 99,
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Cora.jpeg?resize=1200,675"
+    },
+    {
+      "id": "848b79bbde02",
+      "title": "Uber backs Brazil’s newest unicorn Mottu in $125M deal",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/",
+      "publishedAt": "2026-12-08T18:00:00Z",
       "topics": [],
-      "heat": 114,
-      "hnPoints": 9,
-      "hnComments": 4
+      "heat": 99,
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/mottu-motorcycle.jpg?resize=1200,800"
+    },
+    {
+      "id": "c1dac8410497",
+      "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+      "publishedAt": "2026-12-08T17:53:05Z",
+      "topics": [
+        "AI",
+        "Chips"
+      ],
+      "heat": 99,
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lincoln-SUVs-for-sale-1152x648.jpg"
+    },
+    {
+      "id": "04c39406af2a",
+      "title": "A tale of two production designs: Ramayana and Whalefall",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/culture/2026/12/a-tale-of-two-production-designs-ramayana-and-whalefall/",
+      "publishedAt": "2026-12-08T17:42:47Z",
+      "topics": [],
+      "heat": 99,
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/designTOP-ALT-1152x648.jpg"
+    },
+    {
+      "id": "6555757e38d5",
+      "title": "Webb’s Near-infrared View Highlights Heavyweight Stars",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/image-article/webbs-near-infrared-view-highlights-heavyweight-stars/",
+      "publishedAt": "2026-12-08T17:39:48Z",
+      "topics": [],
+      "heat": 98,
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55689088597-268d47a2b4-o.jpg?w=2048"
+    },
+    {
+      "id": "25479e24b7de",
+      "title": "Kai Cenat signs Amazon deal that spans Twitch and Prime Video",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/entertainment/1052061/amazon-kai-cenat-twitch-prime-video-deal",
+      "publishedAt": "2026-12-08T17:36:25Z",
+      "topics": [],
+      "heat": 98,
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2216626198.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "21eed76082da",
+      "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-19/",
+      "publishedAt": "2026-12-08T17:23:27Z",
+      "topics": [],
+      "heat": 98,
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2017/01/charity.jpg"
+    },
+    {
+      "id": "4e1f3dede36d",
+      "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+      "publishedAt": "2026-12-08T17:14:00Z",
+      "topics": [],
+      "heat": 98,
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Nano-Banana-3-1152x648.png"
+    },
+    {
+      "id": "749c5dc27271",
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "publishedAt": "2026-12-08T17:00:38Z",
+      "topics": [
+        "Chips"
+      ],
+      "heat": 97,
+      "image": "https://techcrunch.com/wp-content/uploads/2015/11/nyc_-_new_york_county_supreme_courthouse.jpg?resize=1200,801"
+    },
+    {
+      "id": "6ba31eae9ec8",
+      "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+      "publishedAt": "2026-12-08T17:00:00Z",
+      "topics": [
+        "AI"
+      ],
+      "heat": 97,
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Styles_-Shawna-X-.png?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "681e416e3d0b",
+      "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "publishedAt": "2026-12-08T17:00:00Z",
+      "topics": [],
+      "heat": 97,
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/pdf-page-002-image-01.jpeg?resize=1200,680"
+    },
+    {
+      "id": "696c49d84603",
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "publishedAt": "2026-12-08T17:00:00Z",
+      "topics": [
+        "AI"
+      ],
+      "heat": 97,
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/vega_neural-map.png?resize=1200,600"
+    },
+    {
+      "id": "c52489eb1a5c",
+      "title": "NASA’s Mars Rovers Close Out Year of Records, New Science",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science/",
+      "publishedAt": "2026-12-08T16:58:13Z",
+      "topics": [
+        "Space"
+      ],
+      "heat": 97,
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26807-curiositys-panorama-of-mishe-mokwa-butte.jpg?w=2048"
+    },
+    {
+      "id": "db1239298683",
+      "title": "Toba supervolcano has fuel for eruptions, but not as big as its past ones",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2026/12/toba-supervolcano-has-fuel-for-eruptions-but-not-as-big-as-its-past-ones/",
+      "publishedAt": "2026-12-08T16:52:35Z",
+      "topics": [],
+      "heat": 97,
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1149741066-1152x648.jpg"
+    },
+    {
+      "id": "fda54ad59b89",
+      "title": "The Apple Watch Series 12 has returned to its lowest price to date",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/gadgets/1051670/apple-watch-series-12-magic-mouse-usb-c-deal-sale",
+      "publishedAt": "2026-12-08T16:43:23Z",
+      "topics": [],
+      "heat": 97,
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/applewatchseries12deals.png?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "968112973c61",
+      "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+      "publishedAt": "2026-12-08T16:41:00Z",
+      "topics": [
+        "AI"
+      ],
+      "heat": 96,
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Formal-founder-Mokhtar-Bacha.png?resize=1200,818"
+    },
+    {
+      "id": "dacb08cae4ba",
+      "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
+      "source": "SpaceNews",
+      "url": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
+      "publishedAt": "2026-12-08T16:09:19Z",
+      "topics": [
+        "Space"
+      ],
+      "heat": 95,
+      "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/White-CPL-Logo-2000-x-2000-px.png?fit=1024%2C1024&ssl=1"
+    },
+    {
+      "id": "168f06d52528",
+      "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+      "publishedAt": "2026-12-08T16:00:00Z",
+      "topics": [],
+      "heat": 95,
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "6caeb31d8eb3",
+      "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+      "publishedAt": "2026-12-08T16:00:00Z",
+      "topics": [
+        "AI"
+      ],
+      "heat": 95,
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675"
+    },
+    {
+      "id": "ce505b072867",
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "publishedAt": "2026-12-08T16:00:00Z",
+      "topics": [
+        "AI"
+      ],
+      "heat": 95,
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/dinner-family-cooking-together-desktop-CqjF9EZ0.webp?resize=1200,593"
+    },
+    {
+      "id": "5cc27c721a51",
+      "title": "Energy Systems for the Future",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/",
+      "publishedAt": "2026-12-08T15:54:39Z",
+      "topics": [],
+      "heat": 95
+    },
+    {
+      "id": "a1a3b4d4bdfb",
+      "title": "Nvidia keeps finding out about chip diversion from journalists",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+      "publishedAt": "2026-12-08T15:47:40Z",
+      "topics": [
+        "Chips"
+      ],
+      "heat": 95,
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024"
+    },
+    {
+      "id": "c315317a87c3",
+      "title": "Roblox brings its AI game creation tool Build to the US",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+      "publishedAt": "2026-12-08T15:41:08Z",
+      "topics": [
+        "AI"
+      ],
+      "heat": 94,
+      "image": "https://techcrunch.com/wp-content/uploads/2026/02/roblox-header.jpg?resize=1200,800"
+    },
+    {
+      "id": "c2bbf368ec9d",
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "publishedAt": "2026-12-08T15:01:22Z",
+      "topics": [],
+      "heat": 93,
+      "image": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2198481572.jpg?resize=1200,800"
+    },
+    {
+      "id": "1d72c0c8de5a",
+      "title": "The EV market isn't getting a fair shake in America",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/cars/2026/12/automakers-say-ev-demand-is-weak-but-are-they-making-enough-to-find-out/",
+      "publishedAt": "2026-12-08T15:00:12Z",
+      "topics": [
+        "EV/Tesla"
+      ],
+      "heat": 93,
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2021/02/2021-Ford-Mustang-Mach-E-5-1152x648.jpg"
+    },
+    {
+      "id": "e756a5095f6a",
+      "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/",
+      "publishedAt": "2026-12-08T14:56:14Z",
+      "topics": [],
+      "heat": 93,
+      "image": "https://techcrunch.com/wp-content/uploads/2024/06/teamviewer-cyberattack-breach-remote.jpg?resize=1200,802"
+    },
+    {
+      "id": "8a585589d4ec",
+      "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "publishedAt": "2026-12-08T14:30:39Z",
+      "topics": [
+        "AI"
+      ],
+      "heat": 92,
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg"
+    },
+    {
+      "id": "ccb35e56def0",
+      "title": "Amazon’s testing delivery robots that will carry packages to your door",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr",
+      "publishedAt": "2026-12-08T14:30:34Z",
+      "topics": [],
+      "heat": 92,
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/amazonbot1.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "a1279854a98d",
+      "title": "Unistellar Envision review: Smart binoculars at a stupid price",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/unistellar-envision-review-smart-binoculars-at-a-stupid-price/",
+      "publishedAt": "2026-12-08T14:12:55Z",
+      "topics": [],
+      "heat": 91,
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Envision-header-1152x648.jpg"
+    },
+    {
+      "id": "a73e5de33512",
+      "title": "After efficiency and performance, Lucid’s new platform focuses on cost",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/cars/2026/12/after-efficiency-and-performance-lucids-new-platform-focuses-on-cost/",
+      "publishedAt": "2026-12-08T14:00:17Z",
+      "topics": [
+        "EV/Tesla"
+      ],
+      "heat": 91,
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/LM261203_DSGNTechDay-2-1152x648.jpg"
+    },
+    {
+      "id": "2d927109a34f",
+      "title": "Roblox’s AI game-making tool is rolling out in the US",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
+      "publishedAt": "2026-12-08T14:00:00Z",
+      "topics": [
+        "AI"
+      ],
+      "heat": 91,
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/STK146_Roblox_New.jpg.webp?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "62a5670e254f",
+      "title": "Life360’s new Apple Watch app tracks kids who don’t have a smartphone",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1051859/life360-apple-watch-app-launch",
+      "publishedAt": "2026-12-08T14:00:00Z",
+      "topics": [],
+      "heat": 91,
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/life360-apple-watch.png?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "6ef683c0e465",
+      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+      "publishedAt": "2026-12-08T14:00:00Z",
+      "topics": [
+        "AI"
+      ],
+      "heat": 91,
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/ChatGPT-Flow-3.png?resize=1200,677"
+    },
+    {
+      "id": "1d57f0c6bde2",
+      "title": "The Verge’s 2026 in review",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+      "publishedAt": "2026-12-08T13:35:49Z",
+      "topics": [],
+      "heat": 90,
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/PACKAGE-HUB.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "409b0036e3fb",
+      "title": "The Download: The retro tech revival and AI’s communication problem",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
+      "publishedAt": "2026-12-08T13:10:00Z",
+      "topics": [
+        "AI"
+      ],
+      "heat": 89,
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2024/04/Users_Glass-thumb.jpg?w=840"
+    },
+    {
+      "id": "550ad61a833b",
+      "title": "The Commodore Callback is the coolest and most functional flip phone",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/the-commodore-callback-is-the-coolest-and-most-functional-flip-phone/",
+      "publishedAt": "2026-12-08T13:00:00Z",
+      "topics": [],
+      "heat": 89
+    },
+    {
+      "id": "0d0d957bf34b",
+      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "publishedAt": "2026-12-08T11:00:00Z",
+      "topics": [
+        "AI"
+      ],
+      "heat": 85
+    },
+    {
+      "id": "5f8c591cf3ee",
+      "title": "Move over lithium-ion. Thermal batteries are heating up.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/move-over-lithium-ion-thermal-batteries-are-heating-up/",
+      "publishedAt": "2026-12-08T11:00:00Z",
+      "topics": [],
+      "heat": 85
+    },
+    {
+      "id": "574c376c3f73",
+      "title": "Why nostalgia and retro tech went mainstream this year",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
+      "publishedAt": "2026-12-08T09:40:15Z",
+      "topics": [],
+      "heat": 82,
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/tamagochi.png?w=840"
+    },
+    {
+      "id": "b2bf1dad44d1",
+      "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
+      "publishedAt": "2026-12-08T08:16:43Z",
+      "topics": [
+        "Space"
+      ],
+      "heat": 79,
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Carina_Roman_2000.jpg?w=1280&h=796&fit=clip"
+    },
+    {
+      "id": "24774dca49e1",
+      "title": "Flooding Along the Saint Johns River",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river/",
+      "publishedAt": "2026-12-08T05:00:00Z",
+      "topics": [],
+      "heat": 72,
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/flooding-along-the-saint-johns-river/floridaflood_vir_20251122.jpg"
     },
     {
       "id": "ebc9280f8e85",
@@ -415,40 +906,8 @@
       "topics": [
         "Space"
       ],
-      "heat": 95,
+      "heat": 67,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/2000x1244-1152x648-1796695395.jpg"
-    },
-    {
-      "id": "2051be29fdeb",
-      "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox",
-      "publishedAt": "2026-12-08T00:40:03Z",
-      "topics": [],
-      "heat": 91,
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/blt54cb90d1b34c7f80-11391_WEB_SEC05_NOBG_35c3c3.webp?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "7d75e0d7e69a",
-      "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike",
-      "publishedAt": "2026-12-07T23:51:17Z",
-      "topics": [],
-      "heat": 89,
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/Acer-Predator-Atlas-8-hero.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "615c88c041f5",
-      "title": "Here are the first photos from NASA’s new Roman Space Telescope",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
-      "publishedAt": "2026-12-07T23:46:01Z",
-      "topics": [
-        "Space"
-      ],
-      "heat": 89,
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa-roman-first-images-carina-featured.png?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "id": "2343c14ddcd1",
@@ -457,8 +916,20 @@
       "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
       "publishedAt": "2026-12-07T23:21:34Z",
       "topics": [],
-      "heat": 88,
+      "heat": 60,
       "image": "https://techcrunch.com/wp-content/uploads/2022/08/GettyImages-1232015093.jpg?resize=1200,800"
+    },
+    {
+      "id": "0f937aca5ffd",
+      "title": "NASA’s Roman Space Telescope First Images Revealed",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+      "publishedAt": "2026-12-07T23:12:16Z",
+      "topics": [
+        "Space"
+      ],
+      "heat": 60,
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/acd26-0161-022.jpg?w=2048"
     },
     {
       "id": "2cdbaf77c735",
@@ -467,7 +938,7 @@
       "url": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/",
       "publishedAt": "2026-12-07T22:30:19Z",
       "topics": [],
-      "heat": 86,
+      "heat": 59,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-97702476-1152x648-1796680783.jpg"
     },
     {
@@ -477,18 +948,18 @@
       "url": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/",
       "publishedAt": "2026-12-07T22:07:54Z",
       "topics": [],
-      "heat": 86,
+      "heat": 58,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2289752682-1024x648.jpg"
     },
     {
-      "id": "2882dcf775b5",
-      "title": "The Verge’s 2026 fitness and wellness gift guide",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/gadgets/1021241/best-fitness-wellness-gifts-2026",
-      "publishedAt": "2026-12-07T22:04:32Z",
+      "id": "81b7bc2ff08e",
+      "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "publishedAt": "2026-12-07T21:52:18Z",
       "topics": [],
-      "heat": 86,
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_FITNESS.jpg?quality=90&strip=all&crop=0,0,100,100"
+      "heat": 57,
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/allstate-GettyImages-2291452807-Medium-1.jpeg?w=640"
     },
     {
       "id": "a51cace636fd",
@@ -497,18 +968,8 @@
       "url": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/",
       "publishedAt": "2026-12-07T21:41:12Z",
       "topics": [],
-      "heat": 85,
+      "heat": 57,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/cellular-tower-1152x648-1796672423.jpg"
-    },
-    {
-      "id": "7f0a590f4bbd",
-      "title": "The Verge’s favorite holiday gifts that cost $50 or less",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/gadgets/1023471/best-gifts-under-50-2026",
-      "publishedAt": "2026-12-07T21:27:55Z",
-      "topics": [],
-      "heat": 84,
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_UNDER-50.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "id": "efa09eb4f9bb",
@@ -520,28 +981,68 @@
         "AI",
         "Chips"
       ],
-      "heat": 84,
+      "heat": 56,
       "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2192215566.jpg?resize=1200,800"
     },
     {
-      "id": "e21c327b9668",
-      "title": "The Fitbit Edge will now automatically turn off its screen when you’re asleep",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update",
-      "publishedAt": "2026-12-07T21:06:34Z",
-      "topics": [],
-      "heat": 84,
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268783_Fitbit_edge_AKrales_0052.jpg?quality=90&strip=all&crop=0,0,100,100"
+      "id": "c88f4a4c35f8",
+      "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "publishedAt": "2026-12-07T20:37:09Z",
+      "topics": [
+        "Space"
+      ],
+      "heat": 55,
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/roman-first-7.jpg?w=2048"
     },
     {
-      "id": "0cfcabea1c64",
-      "title": "Amazon’s Echo Time is back down to its Black Friday price",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale",
-      "publishedAt": "2026-12-07T20:22:14Z",
-      "topics": [],
-      "heat": 82,
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268832_Amazon_Echo_Time_JTuohy_0016.jpg?quality=90&strip=all&crop=0,0,100,100"
+      "id": "f3abb2810c9b",
+      "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
+      "publishedAt": "2026-12-07T20:36:30Z",
+      "topics": [
+        "Space"
+      ],
+      "heat": 55,
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M912197P56F57W76FA1F75HH.jpg?w=1224&h=1280&fit=clip"
+    },
+    {
+      "id": "cbd5b42200d6",
+      "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+      "publishedAt": "2026-12-07T20:36:13Z",
+      "topics": [
+        "Space"
+      ],
+      "heat": 55,
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M91239P2E7R443PXVB8R7Y3H.jpg?w=1536&h=1536&fit=clip"
+    },
+    {
+      "id": "34bc54856222",
+      "title": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
+      "publishedAt": "2026-12-07T20:34:40Z",
+      "topics": [
+        "Space"
+      ],
+      "heat": 55,
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M8YEM6DKGDVYNZAXYC0F3DBX.jpg?w=1280&h=867&fit=clip"
+    },
+    {
+      "id": "627ed34838bf",
+      "title": "In Single New Image, NASA’s Roman Captures Galaxy in Flux",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/",
+      "publishedAt": "2026-12-07T20:32:40Z",
+      "topics": [
+        "Space"
+      ],
+      "heat": 54,
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M8W9PMW9TZHR30WK044XPPQ3.jpg?w=1536&h=1080&fit=clip"
     },
     {
       "id": "8e8c2c00b599",
@@ -552,40 +1053,8 @@
       "topics": [
         "AI"
       ],
-      "heat": 81,
+      "heat": 53,
       "image": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?resize=1200,600"
-    },
-    {
-      "id": "c6efc0618c9c",
-      "title": "Kindle books are getting author commentaries",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries",
-      "publishedAt": "2026-12-07T19:58:19Z",
-      "topics": [],
-      "heat": 81,
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/kindle-author-notes-jp-amazon-news-261130.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "4759b6d8f7a5",
-      "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
-      "publishedAt": "2026-12-07T19:56:22Z",
-      "topics": [
-        "Science"
-      ],
-      "heat": 81,
-      "image": "https://techcrunch.com/wp-content/uploads/2024/08/brain-brain.jpg?resize=1200,675"
-    },
-    {
-      "id": "d74ae2a04c56",
-      "title": "The PlayStation 5 is back in stock",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy",
-      "publishedAt": "2026-12-07T19:04:46Z",
-      "topics": [],
-      "heat": 79,
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/247361_PS5_Pro_VPavic_182.jpg.webp?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "id": "82cdf9a3f722",
@@ -594,28 +1063,8 @@
       "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
       "publishedAt": "2026-12-07T19:02:43Z",
       "topics": [],
-      "heat": 79,
+      "heat": 51,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Saronic_Corsair-1152x648.jpg"
-    },
-    {
-      "id": "99e35b6d881b",
-      "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
-      "publishedAt": "2026-12-07T18:39:09Z",
-      "topics": [],
-      "heat": 78,
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Wing-DoorDash-02.jpg?resize=1200,801"
-    },
-    {
-      "id": "485437bdd2ff",
-      "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
-      "publishedAt": "2026-12-07T18:37:57Z",
-      "topics": [],
-      "heat": 78,
-      "image": "https://techcrunch.com/wp-content/uploads/2026/01/blue-origin-new-glenn.jpg?resize=1200,941"
     },
     {
       "id": "f5e8afd938ec",
@@ -626,18 +1075,8 @@
       "topics": [
         "AI"
       ],
-      "heat": 78,
+      "heat": 50,
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/communicators3.jpg?resize=1200,600"
-    },
-    {
-      "id": "2ac538ac6958",
-      "title": "Analogue’s gorgeous DAC finally puts Game Boy on your CRT",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/games/1051347/analogue-dac-retro-gaming-hdmi-to-rgb-bnc-component-composite-s-video",
-      "publishedAt": "2026-12-07T18:27:31Z",
-      "topics": [],
-      "heat": 78,
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/chrome_wQH9PcoXd5.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "id": "1a185777888c",
@@ -648,7 +1087,7 @@
       "topics": [
         "AI"
       ],
-      "heat": 77,
+      "heat": 49,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ck3-1152x648.jpg"
     },
     {
@@ -658,62 +1097,19 @@
       "url": "https://arstechnica.com/cars/2026/12/f1-in-abu-dhabi-an-unexpectedly-good-race-even-if-the-stakes-were-low/",
       "publishedAt": "2026-12-07T17:17:43Z",
       "topics": [],
-      "heat": 76,
+      "heat": 48,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308393305-1152x648.jpg"
     },
     {
-      "id": "fda8ef71cc94",
-      "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
-      "publishedAt": "2026-12-07T17:00:03Z",
+      "id": "433b159381f6",
+      "title": "Trust no single read: repairing 40-year-old Apple II floppies by majority vote",
+      "source": "Hacker News",
+      "url": "https://norsewanderer.com/blog/BlogDSK7.html",
+      "publishedAt": "2026-12-05T22:10:00Z",
       "topics": [],
-      "heat": 75,
-      "image": "https://techcrunch.com/wp-content/uploads/2023/10/ransomware-red-Samuil_Levich-getty.jpeg?resize=1200,798"
-    },
-    {
-      "id": "2835243cefc3",
-      "title": "Reddit tightens teens’ access to chat, mature content, and more",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/",
-      "publishedAt": "2026-12-07T17:00:00Z",
-      "topics": [],
-      "heat": 75,
-      "image": "https://techcrunch.com/wp-content/uploads/2023/03/reddit-e1708636699632.jpg?resize=1200,800"
-    },
-    {
-      "id": "6343e793567b",
-      "title": "Kindle books are getting their own version of a director’s commentary with ‘Author Notes’",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/",
-      "publishedAt": "2026-12-07T16:46:51Z",
-      "topics": [],
-      "heat": 75,
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/kindle-author-notes-jp-amazon-news-261130.jpg?resize=1200,675"
-    },
-    {
-      "id": "8a585589d4ec",
-      "title": "Ars Live: How to make sure AI benefits society",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-      "publishedAt": "2026-12-07T16:00:39Z",
-      "topics": [
-        "AI"
-      ],
-      "heat": 73,
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg"
-    },
-    {
-      "id": "dde32f4c696f",
-      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-      "publishedAt": "2026-12-07T15:47:33Z",
-      "topics": [
-        "AI"
-      ],
-      "heat": 72,
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800"
+      "heat": 46,
+      "hnPoints": 59,
+      "hnComments": 28
     },
     {
       "id": "25e8f301f2e1",
@@ -724,8 +1120,30 @@
       "topics": [
         "EV/Tesla"
       ],
-      "heat": 71,
+      "heat": 43,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/LM26-452_GravityEPKMY27_MountainTerrace_851A4035_GTS_EXT-1152x648.jpg"
+    },
+    {
+      "id": "e78a8ba06039",
+      "title": "Ladies of the Kasbah, the Story of Ireland's Most Infamous Brothel",
+      "source": "Hacker News",
+      "url": "https://garethstack.wordpress.com/2026/12/05/ladies-of-the-kasbah-the-story-of-irelands-most-infamous-brothel-and-the-women-who-worked-there/",
+      "publishedAt": "2026-12-05T16:35:53Z",
+      "topics": [],
+      "heat": 43,
+      "hnPoints": 61,
+      "hnComments": 10
+    },
+    {
+      "id": "5b3e874b0473",
+      "title": "System Settings and its last mile problem",
+      "source": "Hacker News",
+      "url": "https://unsung.aresluna.org/system-settings-and-its-last-mile-problem/",
+      "publishedAt": "2026-12-02T14:00:16Z",
+      "topics": [],
+      "heat": 43,
+      "hnPoints": 50,
+      "hnComments": 17
     },
     {
       "id": "fd658f10805d",
@@ -734,28 +1152,8 @@
       "url": "https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/",
       "publishedAt": "2026-12-07T14:37:31Z",
       "topics": [],
-      "heat": 70,
+      "heat": 42,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ArcadeDreamslead-1152x648.png"
-    },
-    {
-      "id": "e5f514c50164",
-      "title": "The New York Times is acquiring Letterboxd for $330M",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/",
-      "publishedAt": "2026-12-07T14:35:25Z",
-      "topics": [],
-      "heat": 70,
-      "image": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2198481572_7937f4.jpg?resize=1200,800"
-    },
-    {
-      "id": "88d691279fe4",
-      "title": "DoorDash data breach leaks over 273M users’ addresses",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
-      "publishedAt": "2026-12-07T14:33:53Z",
-      "topics": [],
-      "heat": 70,
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/doordash-2297313981.jpg?resize=1200,912"
     },
     {
       "id": "4c56423b6e98",
@@ -766,41 +1164,19 @@
       "topics": [
         "AI"
       ],
-      "heat": 70,
+      "heat": 42,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/tidal-1152x648.jpg"
     },
     {
-      "id": "5b0e26fca257",
-      "title": "LG’s battery business resumes partial production after cyberattack",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
-      "publishedAt": "2026-12-07T14:18:44Z",
+      "id": "a7371ab4ea3f",
+      "title": "Repurposing dark fiber for high-resolution surveillance of urban wildlife",
+      "source": "Hacker News",
+      "url": "https://www.nature.com/articles/s43247-025-02904-y",
+      "publishedAt": "2026-12-05T23:57:52Z",
       "topics": [],
-      "heat": 69,
-      "image": "https://techcrunch.com/wp-content/uploads/2026/07/JVFacilityOverhead2_29.jpg?resize=1200,668"
-    },
-    {
-      "id": "89b592d2572d",
-      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-      "publishedAt": "2026-12-07T14:09:15Z",
-      "topics": [
-        "Space",
-        "EV/Tesla"
-      ],
-      "heat": 69,
-      "image": "https://techcrunch.com/wp-content/uploads/2026/06/gwynne-shotwell-spacex.jpg?resize=1200,801"
-    },
-    {
-      "id": "9f4d02c55133",
-      "title": "Cohere updates its open source transcription model, launches a nano version",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-      "publishedAt": "2026-12-07T14:00:00Z",
-      "topics": [],
-      "heat": 69,
-      "image": "https://techcrunch.com/wp-content/uploads/2026/10/gettyimages-2295204296-2048x2048-1.jpg?resize=1200,800"
+      "heat": 40,
+      "hnPoints": 52,
+      "hnComments": 7
     },
     {
       "id": "7779eb46a797",
@@ -812,7 +1188,7 @@
         "Space",
         "EV/Tesla"
       ],
-      "heat": 67,
+      "heat": 39,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/tesla-in-space-1152x648.jpg"
     },
     {
@@ -824,28 +1200,19 @@
       "topics": [
         "AI"
       ],
-      "heat": 67,
+      "heat": 39,
       "image": "https://wp.technologyreview.com/wp-content/uploads/2024/06/MIT_Gamification_Badges-thumb.png?w=840"
     },
     {
-      "id": "768d5fffc404",
-      "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
-      "publishedAt": "2026-12-07T13:00:00Z",
+      "id": "e6d53852392e",
+      "title": "Solving the 1B Concurrent Connections (C1B) Problem on My Laptop",
+      "source": "Hacker News",
+      "url": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
+      "publishedAt": "2026-12-04T19:08:07Z",
       "topics": [],
-      "heat": 67,
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/QIZ-Founders-Image.jpeg?resize=1200,639"
-    },
-    {
-      "id": "fcbb0d827970",
-      "title": "It's been a long wait, but here's the Beyond the Spider-Verse trailer",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer/",
-      "publishedAt": "2026-12-07T12:18:49Z",
-      "topics": [],
-      "heat": 65,
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/beyond2-1152x648.jpg"
+      "heat": 36,
+      "hnPoints": 31,
+      "hnComments": 6
     },
     {
       "id": "779e4d3c7eb9",
@@ -856,187 +1223,19 @@
       "topics": [
         "AI"
       ],
-      "heat": 63,
+      "heat": 35,
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/241107_OAI_ExecPortraits_JakubPachocki_2422.jpg?w=840"
     },
     {
-      "id": "ceea520238eb",
-      "title": "Xbox partners CLI",
+      "id": "844ee65d2cf4",
+      "title": "Show HN: FiiO Snowsky Disc player custom firmware",
       "source": "Hacker News",
-      "url": "https://github.com/xbox/cli/blob/main/docs/README.md",
-      "publishedAt": "2026-12-03T12:13:29Z",
+      "url": "https://github.com/olegantonyan/discfw",
+      "publishedAt": "2026-12-05T20:37:56Z",
       "topics": [],
-      "heat": 59,
-      "hnPoints": 181,
-      "hnComments": 81,
-      "image": "https://opengraph.githubassets.com/5a4132399e2da45c258d4b336f11e01e36d340ea558f63104f25d0141a3e916a/xbox/cli"
-    },
-    {
-      "id": "875ef9741d19",
-      "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
-      "source": "Hacker News",
-      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
-      "publishedAt": "2026-12-06T00:55:53Z",
-      "topics": [
-        "AI"
-      ],
-      "heat": 54,
-      "hnPoints": 117,
-      "hnComments": 51,
-      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreidue5dx2uycvua7aq6vblypoda4k4p357dyn5uzxmxxmyltcfnvia"
-    },
-    {
-      "id": "928b5809881e",
-      "title": "Dehydrated tardigrades may be able to survive a millennium on Mars",
-      "source": "Hacker News",
-      "url": "https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars",
-      "publishedAt": "2026-12-04T15:33:24Z",
-      "topics": [
-        "Space"
-      ],
-      "heat": 47,
-      "hnPoints": 72,
-      "hnComments": 24,
-      "image": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/tardigrade_4x3.jpg?h=1fb1330a&itok=j0LAdlPH"
-    },
-    {
-      "id": "016fbac9dadc",
-      "title": "First footage of an anglerfish sucking prey into its toothed maw",
-      "source": "Hacker News",
-      "url": "https://www.cbc.ca/lite/story/9.7447059",
-      "publishedAt": "2026-12-06T01:50:05Z",
-      "topics": [],
-      "heat": 45,
-      "hnPoints": 70,
-      "hnComments": 16
-    },
-    {
-      "id": "7e6dd98f875f",
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "publishedAt": "2026-12-06T21:42:49Z",
-      "topics": [
-        "AI"
-      ],
-      "heat": 35,
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866"
-    },
-    {
-      "id": "0353bd104507",
-      "title": "The trouble with five (2007)",
-      "source": "Hacker News",
-      "url": "https://plus.maths.org/trouble-five",
-      "publishedAt": "2026-12-05T11:17:23Z",
-      "topics": [],
-      "heat": 35,
-      "hnPoints": 36,
-      "hnComments": 4
-    },
-    {
-      "id": "57f715b73365",
-      "title": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
-      "publishedAt": "2026-12-06T21:03:40Z",
-      "topics": [],
-      "heat": 33,
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/bowen-yang-jensen-huang.jpg?resize=1200,645"
-    },
-    {
-      "id": "2a38e38936a2",
-      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-      "publishedAt": "2026-12-06T20:29:22Z",
-      "topics": [
-        "Chips"
-      ],
-      "heat": 32,
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2286225221.jpg?w=1024"
-    },
-    {
-      "id": "36c9ddd8de72",
-      "title": "Real Tracks Are Becoming Too Expensive for Racing Games",
-      "source": "Hacker News",
-      "url": "https://www.thedrive.com/news/real-tracks-are-becoming-too-expensive-for-racing-games",
-      "publishedAt": "2026-12-04T21:40:33Z",
-      "topics": [],
-      "heat": 28,
-      "hnPoints": 13,
-      "hnComments": 5
-    },
-    {
-      "id": "70323966a04f",
-      "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
-      "publishedAt": "2026-12-06T17:29:12Z",
-      "topics": [],
-      "heat": 26,
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/vought4-1152x648-1796576342.jpg"
-    },
-    {
-      "id": "26d20a08ef93",
-      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
-      "publishedAt": "2026-12-06T12:15:42Z",
-      "topics": [],
-      "heat": 15,
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/steam.jpeg"
-    },
-    {
-      "id": "203a76cb981e",
-      "title": "US official: China tested a new kind of space weapon nobody else has",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
-      "publishedAt": "2026-12-05T20:24:32Z",
-      "topics": [
-        "Space"
-      ],
-      "heat": 0,
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sy-33_vantor-1152x648.jpg"
-    },
-    {
-      "id": "4b13a3e49630",
-      "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
-      "publishedAt": "2026-12-05T12:00:40Z",
-      "topics": [],
-      "heat": 0,
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/vanity-1152x648.jpg"
-    },
-    {
-      "id": "a2c3dadb72db",
-      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
-      "publishedAt": "2026-12-04T22:52:03Z",
-      "topics": [],
-      "heat": 0,
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/phone-agent-mannequin-1152x648.jpg"
-    },
-    {
-      "id": "40611cc1cdf3",
-      "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
-      "publishedAt": "2026-12-04T22:14:15Z",
-      "topics": [],
-      "heat": 0,
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/influencer-la-river-1152x648-1796422261.jpg"
-    },
-    {
-      "id": "2c3d9d57f40d",
-      "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
-      "publishedAt": "2026-12-04T21:12:07Z",
-      "topics": [],
-      "heat": 0,
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308082820-1024x648.jpg"
+      "heat": 14,
+      "hnPoints": 5,
+      "hnComments": 0
     },
     {
       "id": "dfaca51bed6c",
@@ -1097,40 +1296,6 @@
       "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/space-minds-podcast-icon-awarrds-2000-1500.jpg?fit=1024%2C768&ssl=1"
     },
     {
-      "id": "1d79f058f214",
-      "title": "Rethinking governance for AI at scale",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-      "publishedAt": "2026-12-03T14:00:00Z",
-      "topics": [
-        "AI"
-      ],
-      "heat": 0,
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Mastercard-e-Brief-cover.png"
-    },
-    {
-      "id": "5bb94bf72327",
-      "title": "Building for two complementary modes of AI work",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-      "publishedAt": "2026-12-03T14:00:00Z",
-      "topics": [
-        "AI"
-      ],
-      "heat": 0,
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2242086687_c42369.jpg"
-    },
-    {
-      "id": "f81dec910ae1",
-      "title": "The Download: A renewables power couple and encryption alarm bells",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
-      "publishedAt": "2026-12-03T13:10:00Z",
-      "topics": [],
-      "heat": 0,
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/05/Hatch_2.jpg?w=840"
-    },
-    {
       "id": "8b92d76989a3",
       "title": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy",
       "source": "SpaceNews",
@@ -1139,16 +1304,6 @@
       "topics": [],
       "heat": 0,
       "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/TOLM-Logo-Vertical_Color-square1.png?fit=1024%2C1024&ssl=1"
-    },
-    {
-      "id": "4734654bbe84",
-      "title": "How renewables can work together for cheaper power",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
-      "publishedAt": "2026-12-02T17:01:00Z",
-      "topics": [],
-      "heat": 0,
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-2248716402.jpg?resize=1200,600"
     },
     {
       "id": "bda92980d792",
@@ -1198,18 +1353,6 @@
       ],
       "heat": 0,
       "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/PROTEUS-Space-blk-large-scaled.png?fit=734%2C1024&ssl=1"
-    },
-    {
-      "id": "87fc55297404",
-      "title": "OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight",
-      "source": "SpaceNews",
-      "url": "https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight/",
-      "publishedAt": "2026-11-30T14:00:00Z",
-      "topics": [
-        "Space"
-      ],
-      "heat": 0,
-      "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/PIC_1_Master_1200x930_OSSIE-1.jpg?fit=1024%2C794&ssl=1"
     }
   ]
 }
