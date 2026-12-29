@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T02:57:11Z",
+  "updatedAt": "2026-12-29T12:31:10Z",
   "feeds": [
     {
       "source": "Hacker News",
@@ -28,8 +28,8 @@
     },
     {
       "source": "NASA",
-      "ok": true,
-      "count": 10
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "source": "SpaceNews",
@@ -38,37 +38,41 @@
     }
   ],
   "imageCache": {
-    "https://de-claude.net": "https://de-claude.net/art/cover.jpg",
-    "https://github.com/layoutxml/umber-finch-check": "https://opengraph.githubassets.com/b38964ec1c73b008789e99ef5768a47f4abb58bb3cde970b3e3bc2855013ff3f/LayoutXML/Umber-Finch-check",
-    "https://lwn.net/ml/all/ay2sbs7ha4yy04_x@devuan": "",
-    "https://twitter.com/centendwiz/status/2137249654743941211": "",
-    "https://edison-land.github.io/fraude/?lang=en": "",
-    "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer": "https://substackcdn.com/image/fetch/$s_!hnek!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9dcc0f43-e1dc-4c39-a4ba-023c3bf7cc59_1354x676.png",
     "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude": "https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png",
-    "https://publicdomainreview.org/features/entering-the-public-domain/2027": "https://pdr-assets.b-cdn.net/features/countdown/2027/2027-opengraph.jpg",
-    "https://github.com/fournarin/claymation": "https://repository-images.githubusercontent.com/1492355998/c19f4932-8d42-43ad-aeaa-0de4e45ad043",
-    "https://lava.security/blog/ansible-galaxy-compromise": "https://www.datocms-assets.com/235501/1798470377-lava-blog-brand_gemini-3-nano-banana-pro-2026-12-28_15-06-06.png?w=1200&h=630&fit=crop&auto=format",
-    "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1": "",
-    "https://www.openssh.org/releasenotes.html": "",
-    "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm": "http://static1.squarespace.com/static/5a01100f692ebe0459a1859f/5a01202be2c48324aeddc117/6b2ffabc29f7a7102129a8d5/1798488052596/simulation-1in7-vs-0in7.gif?format=1500w",
-    "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875": "https://journals.plos.org/plosntds/article/figure/image?id=10.1371/journal.pntd.0014875.g005&size=inline",
-    "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack": "",
-    "https://www.qbasically.com": "https://www.qbasically.com/og.png",
-    "https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg": "https://static.media.ccc.de/media/congress/2026/3515-1d9f0547-13a1-53dc-913c-f0ac0450847f_preview.jpg",
-    "https://github.com/facebookresearch/stem-fission": "https://opengraph.githubassets.com/db21aeb4c8aff6401ac3a6e7ebbcc4bbd0753102c25bc6819d8a61353e507d9a/facebookresearch/stem-fission",
-    "https://max.engineer/miyoo-flip-crpgs": "",
-    "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal": "https://usercontent.events.ccc.de/congress/2026/hub/usercontent/e/fd1d61b9a6b3/e/fd1d61b9a6b3/41cbd86aae841975.webp",
-    "https://inference.coop": "https://inference.coop/inference-card.png",
-    "https://www.yanirnulman.com/humane": "https://www.yanirnulman.com/og/humane.png",
-    "https://www.source.dev/journal/beyond-the-git-bottleneck": "https://cdn.prod.website-files.com/68d1b6747213f7da602977fb/6b2a784783caade38c056002_01-beyond-the-bottleneck.svg",
-    "https://yacht-simulator.up.railway.app": "https://yacht-simulator.up.railway.app/share.jpg",
-    "https://lwn.net/articles/1111617": "",
+    "https://de-claude.net": "https://de-claude.net/art/cover.jpg",
+    "https://www.notebookcheck.net/new-playstation-privacy-policy-lets-sony-train-ai-on-personal-data-with-no-opt-out.1488073.0.html": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/PlayStations-Global-Privacy-Policy-Update-email-notifying-players-of-the-revised-terms.png",
     "https://openuncensored.com": "https://openuncensored.com/opengraph-image?9607a8cd821d50a5",
+    "https://github.com/layoutxml/umber-finch-check": "https://opengraph.githubassets.com/b38964ec1c73b008789e99ef5768a47f4abb58bb3cde970b3e3bc2855013ff3f/LayoutXML/Umber-Finch-check",
+    "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "https://lwn.net/ml/all/ay2sbs7ha4yy04_x@devuan": "",
+    "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer": "https://substackcdn.com/image/fetch/$s_!hnek!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9dcc0f43-e1dc-4c39-a4ba-023c3bf7cc59_1354x676.png",
+    "https://github.com/mrmeee/bumblebee-old-and-abbandoned/issues/123": "https://opengraph.githubassets.com/e3d67c8d31e99c0176820fe5b8f5e8e10fe7e840b3b7218163a66c9446db9d21/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+    "https://www.yanirnulman.com/humane": "https://www.yanirnulman.com/og/humane.png",
+    "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html": "https://docs.gato.txst.edu/779096/w/2000/iHFK-55BSw1T/Figure%2010%20Bullet%20Cluster%20NASA%2011235x4714%2010MB.jpg",
+    "https://publicdomainreview.org/features/entering-the-public-domain/2027": "https://pdr-assets.b-cdn.net/features/countdown/2027/2027-opengraph.jpg",
+    "https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists": "https://i.guim.co.uk/img/media/edf292a6f5f15106124c45a083d811dc8760bace/672_0_4368_3494/master/4368.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=72a2fa0b8cb0575a85fec850c1357ae3",
+    "https://github.com/fournarin/claymation": "https://repository-images.githubusercontent.com/1492355998/c19f4932-8d42-43ad-aeaa-0de4e45ad043",
+    "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity": "https://i0.wp.com/zeldman.com/wp-content/uploads/z-red-1260x675-social-image.png?fit=1200%2C675&quality=57&ssl=1",
+    "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm": "http://static1.squarespace.com/static/5a01100f692ebe0459a1859f/5a01202be2c48324aeddc117/6b2ffabc29f7a7102129a8d5/1798488052596/simulation-1in7-vs-0in7.gif?format=1500w",
+    "https://lava.security/blog/ansible-galaxy-compromise": "https://www.datocms-assets.com/235501/1798470377-lava-blog-brand_gemini-3-nano-banana-pro-2026-12-28_15-06-06.png?w=1200&h=630&fit=crop&auto=format",
+    "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875": "https://journals.plos.org/plosntds/article/figure/image?id=10.1371/journal.pntd.0014875.g005&size=inline",
+    "https://facebookresearch.github.io/deformer": "https://facebookresearch.github.io/DeFormer/media/explainer-poster.jpg",
+    "https://github.com/jacksondam/32silicon": "https://opengraph.githubassets.com/4f58c5c4fe07e1e3c76ae4fee008719e2c5581ac66dd0eca3064745dbe9bf971/JacksonDam/32Silicon",
+    "https://inference.coop": "https://inference.coop/inference-card.png",
+    "https://www.qbasically.com": "https://www.qbasically.com/og.png",
+    "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-movies-2026-1152x648.jpg",
+    "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BEST-MOVIES.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth": "https://wp.technologyreview.com/wp-content/uploads/2026/12/1-PIA26368-Perseverance_Finds_a_Rock_with_Leopard_Spots.jpg?w=840",
+    "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027": "https://wp.technologyreview.com/wp-content/uploads/2026/12/cybersecurity27d.jpg?resize=1200,600",
+    "https://unixism.net/2026/12/espc386-an-esp32-powered-pc-emulator": "https://unixism.net/wp-content/uploads/2026/12/image-2.png",
+    "https://iamtechartist.com/medical-imaging": "https://i0.wp.com/iamtechartist.com/wp-content/uploads/2026/12/medical-imaging-og.jpg?fit=1200%2C630&ssl=1",
+    "https://nemanjatrifunovic.substack.com/p/sinclairs-mysterious-japanese-laptop": "",
+    "https://xorvoid.com/milk_and_cookies.html": "",
     "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch": "https://techcrunch.com/wp-content/uploads/2023/07/yellow-padlock-cyber-rating-getty.jpg?resize=1200,801",
+    "https://github.com/kklemon/gpucc": "https://opengraph.githubassets.com/cc48fb8128307378ca8e7162d6657e7fc79a1fa891427180f4cf591f1a3a9e14/kklemon/gpucc",
     "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
     "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024",
     "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2210570481-1152x648.jpg",
-    "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration": "https://www.nasa.gov/wp-content/uploads/2026/12/hua5pxixmaarj-g.jpg?w=2048",
     "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027": "https://techcrunch.com/wp-content/uploads/2026/12/when-openai-ships-roadmap-disrupt.jpg?resize=1200,800",
     "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year": "https://techcrunch.com/wp-content/uploads/2025/11/Sandbar_stream_ring-feat.jpg?resize=1200,675",
     "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fishlasers-1152x648-1797692179.jpg",
@@ -77,11 +81,11 @@
     "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/cordyceps1-1152x648.jpg",
     "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
     "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23318433/akrales_220309_4977_0182.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/csda/images/image%20(9).png?w=1800&h=1030&fit=clip",
     "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0,0,100,100",
     "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2248538911-1152x648.jpg",
-    "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light": "https://www.nasa.gov/wp-content/uploads/2026/12/55716231374-e720c2fe31-o.jpg?w=2016",
+    "https://xorvoid.com/lockfree_programming_a_mental_model.html": "",
     "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
+    "https://yespress.io/netbsd": "https://yespress.io/api/og/netbsd.png?v=mxxwkcp7",
     "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter": "https://techcrunch.com/wp-content/uploads/2026/03/Form-Energy-iron-air-battery-systems-built-at-Form-Factory-1.jpg?resize=1200,675",
     "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193994834-1152x648.jpg",
     "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LR6B7300.jpeg?quality=90&strip=all&crop=0,0,100,100",
@@ -93,12 +97,7 @@
     "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-RACE.jpg?quality=90&strip=all&crop=0,0,100,100",
     "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer": "https://wp.technologyreview.com/wp-content/uploads/2026/12/jinhwajang_f1.jpg?resize=1200,600",
     "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027": "https://wp.technologyreview.com/wp-content/uploads/2026/12/NHQ20260830_admin_0002origNGRT-launch.jpg?w=840",
-    "https://github.com/thewhiteambit/dos64smp": "https://opengraph.githubassets.com/6bc7245432e46cc0887138043bb6617ccab8d7753a60e2760635bc2bb139896e/TheWhiteAmbit/dos64smp",
-    "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html": "",
-    "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MoonHalo_Mckean_5612.jpg?w=1280&h=1182&fit=clip",
-    "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--four/countdownfour_oli2_20260925.jpg?w=1440&h=1600&fit=clip",
-    "https://xorvoid.com/lockfree_programming_a_mental_model.html": "",
-    "https://hendrvx.bearblog.dev/fingerprinting-the-encoder-part-ii": "https://bearblog.dev/static/og-image.png",
+    "https://github.com/rebios-project/rebios": "https://opengraph.githubassets.com/af9c4cdbdd12daea09c9d6f2afbabba4406ea0bad47df0c23815f412c6fcb471/ReBIOS-Project/ReBIOS",
     "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2309447015.jpg?w=1024",
     "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2149461717.jpg?resize=1200,900",
     "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team": "https://techcrunch.com/wp-content/uploads/2022/11/elizabeth-holmes-sentence-1.jpg?resize=1200,800",
@@ -107,23 +106,16 @@
     "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert": "https://techcrunch.com/wp-content/uploads/2023/10/GettyImages-1310129244.jpg?resize=1200,646",
     "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
     "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
-    "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/yoto1.jpg?quality=90&strip=all&crop=13.6,11.040267362631,68.799993896484,78.639467684466",
-    "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311011656.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg?w=2880&h=3840&fit=clip",
     "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering": "https://techcrunch.com/wp-content/uploads/2023/09/crypto-hack-mixin.jpg?resize=1200,800",
     "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers": "https://techcrunch.com/wp-content/uploads/2024/05/GettyImages-1502799666.jpg?resize=1200,633",
     "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back": "https://techcrunch.com/wp-content/uploads/2026/03/medical-records-2163383907.jpg?resize=1200,859",
-    "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg?w=1920&h=1542&fit=clip",
     "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246315763-1152x648.jpg",
     "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects": "https://wp.technologyreview.com/wp-content/uploads/2026/12/usfws-tagged-black-and-gold-bumble-bee-participates-behavioral-study-thumb.jpg?resize=1200,600",
-    "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&h=627&fit=clip",
     "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/oddballs13-1152x648.jpg",
     "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp.jpeg",
     "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/FM-1_Kindle_Surface_EOY_Feature-1152x648.jpg",
     "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/art2_sm_sep_1-1152x648.jpg",
     "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock": "https://wp.technologyreview.com/wp-content/uploads/2026/12/books.doctorow.jpg?w=840",
-    "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg?w=2048&h=2048&fit=clip",
-    "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_ngc2264.jpg?w=864&h=1282&fit=clip",
     "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/eastwoodTOP-1152x601.jpg",
     "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine": "https://cdn.arstechnica.net/wp-content/uploads/2025/11/spacex-starshield-1152x648-1763068255.jpg",
     "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Sunshield_integration-1-1152x648-1798050765.jpg",
@@ -134,14 +126,25 @@
     "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-618853990.jpg?resize=1200,600",
     "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border": "https://wp.technologyreview.com/wp-content/uploads/2026/12/AP22270725694999.jpg?resize=1200,600",
     "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out": "https://wp.technologyreview.com/wp-content/uploads/2026/12/IMG_8306.jpg?w=840",
-    "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
     "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records": "https://wp.technologyreview.com/wp-content/uploads/2026/09/martincic-2026-supertopic-thumb_d7484f.jpg?w=840",
-    "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars": "https://wp.technologyreview.com/wp-content/uploads/2026/12/DS_C1A8169_Final-thumb.jpg?resize=1200,600",
     "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/1797588719488.jpg?fit=1024%2C575&ssl=1",
-    "https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/sparkwing-airbus-logo-square.png?fit=330%2C330&ssl=1",
-    "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning": "https://wp.technologyreview.com/wp-content/uploads/2025/12/MIT-TR-TR102026-Thumbnail-Centered-1.jpg?w=840"
+    "https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/sparkwing-airbus-logo-square.png?fit=330%2C330&ssl=1"
   },
   "items": [
+    {
+      "id": "02098b1a61cb",
+      "title": "Removing a fraud prevention test from Claude",
+      "source": "Hacker News",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "publishedAt": "2026-12-29T01:18:53Z",
+      "topics": [
+        "AI"
+      ],
+      "heat": 155,
+      "hnPoints": 786,
+      "hnComments": 576,
+      "image": "https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png"
+    },
     {
       "id": "026ab63c0725",
       "title": "Time to DeClaude",
@@ -149,10 +152,36 @@
       "url": "https://de-claude.net/",
       "publishedAt": "2026-12-28T20:36:07Z",
       "topics": [],
-      "heat": 167,
-      "hnPoints": 1304,
-      "hnComments": 289,
+      "heat": 151,
+      "hnPoints": 1813,
+      "hnComments": 430,
       "image": "https://de-claude.net/art/cover.jpg"
+    },
+    {
+      "id": "91579a41c11a",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "source": "Hacker News",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "publishedAt": "2026-12-29T11:37:46Z",
+      "topics": [
+        "AI"
+      ],
+      "heat": 150,
+      "hnPoints": 89,
+      "hnComments": 47,
+      "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/PlayStations-Global-Privacy-Policy-Update-email-notifying-players-of-the-revised-terms.png"
+    },
+    {
+      "id": "58f657657cdd",
+      "title": "OpenRouter for Uncensored Models",
+      "source": "Hacker News",
+      "url": "https://openuncensored.com",
+      "publishedAt": "2026-12-29T01:30:04Z",
+      "topics": [],
+      "heat": 146,
+      "hnPoints": 426,
+      "hnComments": 152,
+      "image": "https://openuncensored.com/opengraph-image?9607a8cd821d50a5"
     },
     {
       "id": "27e24eff4644",
@@ -163,10 +192,24 @@
       "topics": [
         "AI"
       ],
-      "heat": 162,
-      "hnPoints": 733,
-      "hnComments": 258,
+      "heat": 146,
+      "hnPoints": 1009,
+      "hnComments": 339,
       "image": "https://opengraph.githubassets.com/b38964ec1c73b008789e99ef5768a47f4abb58bb3cde970b3e3bc2855013ff3f/LayoutXML/Umber-Finch-check"
+    },
+    {
+      "id": "711573dcb633",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "source": "Hacker News",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "publishedAt": "2026-12-29T11:12:53Z",
+      "topics": [
+        "AI"
+      ],
+      "heat": 144,
+      "hnPoints": 68,
+      "hnComments": 26,
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "id": "24436fcf90eb",
@@ -175,35 +218,9 @@
       "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
       "publishedAt": "2026-12-28T20:16:25Z",
       "topics": [],
-      "heat": 161,
-      "hnPoints": 644,
-      "hnComments": 318
-    },
-    {
-      "id": "b5ded3646b57",
-      "title": "Anthropic is stealing researchers' work and banning their accounts?",
-      "source": "Hacker News",
-      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
-      "publishedAt": "2026-12-28T12:36:17Z",
-      "topics": [
-        "AI"
-      ],
-      "heat": 156,
-      "hnPoints": 1867,
-      "hnComments": 544
-    },
-    {
-      "id": "92c771ae9b48",
-      "title": "Fraude – Anthropic Wall of Shame",
-      "source": "Hacker News",
-      "url": "https://edison-land.github.io/fraude/?lang=en",
-      "publishedAt": "2026-12-28T20:39:57Z",
-      "topics": [
-        "AI"
-      ],
-      "heat": 153,
-      "hnPoints": 424,
-      "hnComments": 87
+      "heat": 144,
+      "hnPoints": 874,
+      "hnComments": 392
     },
     {
       "id": "e2333778a880",
@@ -212,190 +229,22 @@
       "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
       "publishedAt": "2026-12-28T19:51:59Z",
       "topics": [],
-      "heat": 152,
-      "hnPoints": 320,
-      "hnComments": 178,
+      "heat": 141,
+      "hnPoints": 701,
+      "hnComments": 319,
       "image": "https://substackcdn.com/image/fetch/$s_!hnek!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9dcc0f43-e1dc-4c39-a4ba-023c3bf7cc59_1354x676.png"
     },
     {
-      "id": "02098b1a61cb",
-      "title": "Removing a fraud prevention test from Claude",
+      "id": "78a8a6171321",
+      "title": "rm -rf /usr (2011)",
       "source": "Hacker News",
-      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "publishedAt": "2026-12-29T01:18:53Z",
-      "topics": [
-        "AI"
-      ],
-      "heat": 150,
-      "hnPoints": 95,
-      "hnComments": 76,
-      "image": "https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png"
-    },
-    {
-      "id": "d07916855ac0",
-      "title": "What will enter the public domain in 2027?",
-      "source": "Hacker News",
-      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-      "publishedAt": "2026-12-28T19:39:32Z",
-      "topics": [],
-      "heat": 149,
-      "hnPoints": 318,
-      "hnComments": 99,
-      "image": "https://pdr-assets.b-cdn.net/features/countdown/2027/2027-opengraph.jpg"
-    },
-    {
-      "id": "3fc564507c07",
-      "title": "Claymation with Three.js",
-      "source": "Hacker News",
-      "url": "https://github.com/fournarin/claymation",
-      "publishedAt": "2026-12-28T16:52:49Z",
-      "topics": [],
-      "heat": 149,
-      "hnPoints": 646,
-      "hnComments": 106,
-      "image": "https://repository-images.githubusercontent.com/1492355998/c19f4932-8d42-43ad-aeaa-0de4e45ad043"
-    },
-    {
-      "id": "919cf138cf12",
-      "title": "Major breach of Ansible's official registry",
-      "source": "Hacker News",
-      "url": "https://lava.security/blog/ansible-galaxy-compromise",
-      "publishedAt": "2026-12-28T17:00:54Z",
-      "topics": [],
-      "heat": 147,
-      "hnPoints": 458,
-      "hnComments": 103,
-      "image": "https://www.datocms-assets.com/235501/1798470377-lava-blog-brand_gemini-3-nano-banana-pro-2026-12-28_15-06-06.png?w=1200&h=630&fit=crop&auto=format"
-    },
-    {
-      "id": "174b930821be",
-      "title": "US launches airstrikes on Cuba",
-      "source": "Hacker News",
-      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
-      "publishedAt": "2026-12-28T07:39:31Z",
-      "topics": [],
-      "heat": 145,
-      "hnPoints": 920,
-      "hnComments": 2040
-    },
-    {
-      "id": "b3a5f02cf741",
-      "title": "OpenSSH 10.7",
-      "source": "Hacker News",
-      "url": "https://www.openssh.org/releasenotes.html",
-      "publishedAt": "2026-12-28T13:41:43Z",
-      "topics": [],
-      "heat": 142,
-      "hnPoints": 525,
-      "hnComments": 143
-    },
-    {
-      "id": "3222956589fe",
-      "title": "The recovery of the Morris Worm's original source code, after 38 years",
-      "source": "Hacker News",
-      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
-      "publishedAt": "2026-12-28T22:13:22Z",
-      "topics": [],
-      "heat": 141,
-      "hnPoints": 121,
-      "hnComments": 24,
-      "image": "http://static1.squarespace.com/static/5a01100f692ebe0459a1859f/5a01202be2c48324aeddc117/6b2ffabc29f7a7102129a8d5/1798488052596/simulation-1in7-vs-0in7.gif?format=1500w"
-    },
-    {
-      "id": "835039defc0d",
-      "title": "Mosquito biting preferences at a large music festival",
-      "source": "Hacker News",
-      "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
-      "publishedAt": "2026-12-28T19:36:56Z",
-      "topics": [],
-      "heat": 141,
-      "hnPoints": 127,
-      "hnComments": 72,
-      "image": "https://journals.plos.org/plosntds/article/figure/image?id=10.1371/journal.pntd.0014875.g005&size=inline"
-    },
-    {
-      "id": "35799d0e9f4d",
-      "title": "Springer Nature websites offline for days after cyberattack",
-      "source": "Hacker News",
-      "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
-      "publishedAt": "2026-12-29T01:05:50Z",
+      "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+      "publishedAt": "2026-12-29T05:28:12Z",
       "topics": [],
       "heat": 139,
-      "hnPoints": 43,
-      "hnComments": 20
-    },
-    {
-      "id": "503ff49bbf56",
-      "title": "QBasically",
-      "source": "Hacker News",
-      "url": "https://www.qbasically.com/",
-      "publishedAt": "2026-12-28T15:40:59Z",
-      "topics": [],
-      "heat": 138,
-      "hnPoints": 222,
-      "hnComments": 90,
-      "image": "https://www.qbasically.com/og.png"
-    },
-    {
-      "id": "a37c4b687c6d",
-      "title": "The future of electronics is European: A sovereign factory in Hamburg [video]",
-      "source": "Hacker News",
-      "url": "https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg",
-      "publishedAt": "2026-12-29T01:12:08Z",
-      "topics": [],
-      "heat": 135,
-      "hnPoints": 30,
-      "hnComments": 17,
-      "image": "https://static.media.ccc.de/media/congress/2026/3515-1d9f0547-13a1-53dc-913c-f0ac0450847f_preview.jpg"
-    },
-    {
-      "id": "2a48b3e683c2",
-      "title": "Show HN: Stem Fission, a new music source separation model",
-      "source": "Hacker News",
-      "url": "https://github.com/facebookresearch/stem-fission",
-      "publishedAt": "2026-12-28T21:28:47Z",
-      "topics": [],
-      "heat": 135,
-      "hnPoints": 69,
-      "hnComments": 22,
-      "image": "https://opengraph.githubassets.com/db21aeb4c8aff6401ac3a6e7ebbcc4bbd0753102c25bc6819d8a61353e507d9a/facebookresearch/stem-fission"
-    },
-    {
-      "id": "00f43aeed659",
-      "title": "Old cRPGs on a Cheap Plastic Handheld",
-      "source": "Hacker News",
-      "url": "https://max.engineer/miyoo-flip-crpgs",
-      "publishedAt": "2026-12-28T19:48:43Z",
-      "topics": [],
-      "heat": 135,
-      "hnPoints": 98,
-      "hnComments": 29
-    },
-    {
-      "id": "e95d5dcc5302",
-      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
-      "source": "Hacker News",
-      "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
-      "publishedAt": "2026-12-28T13:07:00Z",
-      "topics": [
-        "Space"
-      ],
-      "heat": 133,
-      "hnPoints": 287,
-      "hnComments": 67,
-      "image": "https://usercontent.events.ccc.de/congress/2026/hub/usercontent/e/fd1d61b9a6b3/e/fd1d61b9a6b3/41cbd86aae841975.webp"
-    },
-    {
-      "id": "267c4f2224bb",
-      "title": "Inference Cooperative",
-      "source": "Hacker News",
-      "url": "https://inference.coop/",
-      "publishedAt": "2026-12-29T00:18:46Z",
-      "topics": [],
-      "heat": 132,
-      "hnPoints": 39,
-      "hnComments": 6,
-      "image": "https://inference.coop/inference-card.png"
+      "hnPoints": 110,
+      "hnComments": 48,
+      "image": "https://opengraph.githubassets.com/e3d67c8d31e99c0176820fe5b8f5e8e10fe7e840b3b7218163a66c9446db9d21/MrMEEE/bumblebee-Old-and-abbandoned/issues/123"
     },
     {
       "id": "3d2199d80106",
@@ -404,57 +253,244 @@
       "url": "https://www.yanirnulman.com/humane",
       "publishedAt": "2026-12-29T01:13:50Z",
       "topics": [],
-      "heat": 129,
-      "hnPoints": 25,
-      "hnComments": 4,
+      "heat": 139,
+      "hnPoints": 258,
+      "hnComments": 93,
       "image": "https://www.yanirnulman.com/og/humane.png"
     },
     {
-      "id": "f0143b45719d",
-      "title": "Beyond the Git bottleneck: scaling Git on any server",
+      "id": "ae13f8f54bb8",
+      "title": "Those times the US military tried to shoot down the planet Venus",
       "source": "Hacker News",
-      "url": "https://www.source.dev/journal/beyond-the-git-bottleneck",
-      "publishedAt": "2026-12-28T20:36:38Z",
+      "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+      "publishedAt": "2026-12-29T10:54:19Z",
       "topics": [],
-      "heat": 129,
-      "hnPoints": 57,
-      "hnComments": 11,
-      "image": "https://cdn.prod.website-files.com/68d1b6747213f7da602977fb/6b2a784783caade38c056002_01-beyond-the-bottleneck.svg"
+      "heat": 136,
+      "hnPoints": 62,
+      "hnComments": 4,
+      "image": "https://docs.gato.txst.edu/779096/w/2000/iHFK-55BSw1T/Figure%2010%20Bullet%20Cluster%20NASA%2011235x4714%2010MB.jpg"
     },
     {
-      "id": "3be982f7a329",
-      "title": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises",
+      "id": "d07916855ac0",
+      "title": "What will enter the public domain in 2027?",
       "source": "Hacker News",
-      "url": "https://yacht-simulator.up.railway.app",
-      "publishedAt": "2026-12-28T20:35:37Z",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "publishedAt": "2026-12-28T19:39:32Z",
       "topics": [],
-      "heat": 129,
-      "hnPoints": 60,
-      "hnComments": 10,
-      "image": "https://yacht-simulator.up.railway.app/share.jpg"
+      "heat": 135,
+      "hnPoints": 496,
+      "hnComments": 170,
+      "image": "https://pdr-assets.b-cdn.net/features/countdown/2027/2027-opengraph.jpg"
     },
     {
-      "id": "728c081a0f13",
-      "title": "Progress in the slow removal of high memory",
+      "id": "a671312055e4",
+      "title": "Weight-loss drugs could slow ageing process, say scientists",
       "source": "Hacker News",
-      "url": "https://lwn.net/Articles/1111617/",
-      "publishedAt": "2026-12-28T23:09:32Z",
+      "url": "https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists",
+      "publishedAt": "2026-12-29T10:28:33Z",
+      "topics": [
+        "Science"
+      ],
+      "heat": 133,
+      "hnPoints": 25,
+      "hnComments": 16,
+      "image": "https://i.guim.co.uk/img/media/edf292a6f5f15106124c45a083d811dc8760bace/672_0_4368_3494/master/4368.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=72a2fa0b8cb0575a85fec850c1357ae3"
+    },
+    {
+      "id": "3fc564507c07",
+      "title": "Claymation with Three.js",
+      "source": "Hacker News",
+      "url": "https://github.com/fournarin/claymation",
+      "publishedAt": "2026-12-28T16:52:49Z",
+      "topics": [],
+      "heat": 133,
+      "hnPoints": 881,
+      "hnComments": 148,
+      "image": "https://repository-images.githubusercontent.com/1492355998/c19f4932-8d42-43ad-aeaa-0de4e45ad043"
+    },
+    {
+      "id": "c02e31c0ce0a",
+      "title": "Gratitude in the Time of Private Equity",
+      "source": "Hacker News",
+      "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
+      "publishedAt": "2026-12-29T03:48:08Z",
+      "topics": [],
+      "heat": 132,
+      "hnPoints": 100,
+      "hnComments": 28,
+      "image": "https://i0.wp.com/zeldman.com/wp-content/uploads/z-red-1260x675-social-image.png?fit=1200%2C675&quality=57&ssl=1"
+    },
+    {
+      "id": "3222956589fe",
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "source": "Hacker News",
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "publishedAt": "2026-12-28T22:13:22Z",
+      "topics": [],
+      "heat": 131,
+      "hnPoints": 260,
+      "hnComments": 51,
+      "image": "http://static1.squarespace.com/static/5a01100f692ebe0459a1859f/5a01202be2c48324aeddc117/6b2ffabc29f7a7102129a8d5/1798488052596/simulation-1in7-vs-0in7.gif?format=1500w"
+    },
+    {
+      "id": "919cf138cf12",
+      "title": "Major breach of Ansible's official registry",
+      "source": "Hacker News",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "publishedAt": "2026-12-28T17:00:54Z",
+      "topics": [],
+      "heat": 131,
+      "hnPoints": 598,
+      "hnComments": 163,
+      "image": "https://www.datocms-assets.com/235501/1798470377-lava-blog-brand_gemini-3-nano-banana-pro-2026-12-28_15-06-06.png?w=1200&h=630&fit=crop&auto=format"
+    },
+    {
+      "id": "835039defc0d",
+      "title": "Mosquito biting preferences at a large music festival",
+      "source": "Hacker News",
+      "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
+      "publishedAt": "2026-12-28T19:36:56Z",
+      "topics": [],
+      "heat": 127,
+      "hnPoints": 214,
+      "hnComments": 116,
+      "image": "https://journals.plos.org/plosntds/article/figure/image?id=10.1371/journal.pntd.0014875.g005&size=inline"
+    },
+    {
+      "id": "f4346817bd5c",
+      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "source": "Hacker News",
+      "url": "https://facebookresearch.github.io/DeFormer/",
+      "publishedAt": "2026-12-29T02:34:20Z",
+      "topics": [],
+      "heat": 124,
+      "hnPoints": 58,
+      "hnComments": 18,
+      "image": "https://facebookresearch.github.io/DeFormer/media/explainer-poster.jpg"
+    },
+    {
+      "id": "aa4ba3dcc3fb",
+      "title": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta",
+      "source": "Hacker News",
+      "url": "https://github.com/JacksonDam/32Silicon",
+      "publishedAt": "2026-12-29T05:21:30Z",
+      "topics": [
+        "Apps"
+      ],
+      "heat": 123,
+      "hnPoints": 39,
+      "hnComments": 8,
+      "image": "https://opengraph.githubassets.com/4f58c5c4fe07e1e3c76ae4fee008719e2c5581ac66dd0eca3064745dbe9bf971/JacksonDam/32Silicon"
+    },
+    {
+      "id": "267c4f2224bb",
+      "title": "Inference Cooperative",
+      "source": "Hacker News",
+      "url": "https://inference.coop/",
+      "publishedAt": "2026-12-29T00:18:46Z",
       "topics": [],
       "heat": 123,
-      "hnPoints": 31,
-      "hnComments": 1
+      "hnPoints": 105,
+      "hnComments": 15,
+      "image": "https://inference.coop/inference-card.png"
     },
     {
-      "id": "58f657657cdd",
-      "title": "OpenRouter for Uncensored Models",
+      "id": "503ff49bbf56",
+      "title": "QBasically",
       "source": "Hacker News",
-      "url": "https://openuncensored.com",
-      "publishedAt": "2026-12-29T01:30:04Z",
+      "url": "https://www.qbasically.com/",
+      "publishedAt": "2026-12-28T15:40:59Z",
       "topics": [],
-      "heat": 114,
-      "hnPoints": 7,
-      "hnComments": 0,
-      "image": "https://openuncensored.com/opengraph-image?9607a8cd821d50a5"
+      "heat": 120,
+      "hnPoints": 279,
+      "hnComments": 101,
+      "image": "https://www.qbasically.com/og.png"
+    },
+    {
+      "id": "308fcb4e4538",
+      "title": "Film Technica: Our top picks for the best films of 2026",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
+      "publishedAt": "2026-12-29T12:00:15Z",
+      "topics": [],
+      "heat": 99,
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-movies-2026-1152x648.jpg"
+    },
+    {
+      "id": "be538502a6f0",
+      "title": "The movies we couldn’t stop talking about in 2026",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
+      "publishedAt": "2026-12-29T12:00:00Z",
+      "topics": [],
+      "heat": 99,
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BEST-MOVIES.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "8f214d8fd17c",
+      "title": "How will we know when we’ve found life beyond Earth?",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+      "publishedAt": "2026-12-29T10:00:00Z",
+      "topics": [],
+      "heat": 95,
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/1-PIA26368-Perseverance_Finds_a_Rock_with_Leopard_Spots.jpg?w=840"
+    },
+    {
+      "id": "dac9882bf1ba",
+      "title": "Four predictions for cybersecurity in 2027",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+      "publishedAt": "2026-12-29T10:00:00Z",
+      "topics": [],
+      "heat": 95,
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/cybersecurity27d.jpg?resize=1200,600"
+    },
+    {
+      "id": "359943aba1c5",
+      "title": "ESPC386: An ESP32-Powered PC Emulator",
+      "source": "Hacker News",
+      "url": "https://unixism.net/2026/12/espc386-an-esp32-powered-pc-emulator/",
+      "publishedAt": "2026-12-28T13:47:54Z",
+      "topics": [],
+      "heat": 92,
+      "hnPoints": 42,
+      "hnComments": 10,
+      "image": "https://unixism.net/wp-content/uploads/2026/12/image-2.png"
+    },
+    {
+      "id": "8722d42a1232",
+      "title": "Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",
+      "source": "Hacker News",
+      "url": "https://iamtechartist.com/medical-imaging/",
+      "publishedAt": "2026-12-28T10:18:12Z",
+      "topics": [],
+      "heat": 88,
+      "hnPoints": 49,
+      "hnComments": 15,
+      "image": "https://i0.wp.com/iamtechartist.com/wp-content/uploads/2026/12/medical-imaging-og.jpg?fit=1200%2C630&ssl=1"
+    },
+    {
+      "id": "0b48d2eba35a",
+      "title": "Sinclair's Mysterious Japanese Laptop",
+      "source": "Hacker News",
+      "url": "https://nemanjatrifunovic.substack.com/p/sinclairs-mysterious-japanese-laptop",
+      "publishedAt": "2026-12-28T12:41:24Z",
+      "topics": [],
+      "heat": 85,
+      "hnPoints": 34,
+      "hnComments": 4
+    },
+    {
+      "id": "bb31715a959f",
+      "title": "Milk and Cookies: An Abstract Algebra",
+      "source": "Hacker News",
+      "url": "https://xorvoid.com/milk_and_cookies.html",
+      "publishedAt": "2026-12-28T09:13:51Z",
+      "topics": [],
+      "heat": 81,
+      "hnPoints": 54,
+      "hnComments": 3
     },
     {
       "id": "c9f18b4d6afc",
@@ -465,8 +501,22 @@
       "topics": [
         "AI"
       ],
-      "heat": 91,
+      "heat": 71,
       "image": "https://techcrunch.com/wp-content/uploads/2023/07/yellow-padlock-cyber-rating-getty.jpg?resize=1200,801"
+    },
+    {
+      "id": "3cd06eb94c9c",
+      "title": "Show HN: gpucc – An experimental fully GPU-based C compiler",
+      "source": "Hacker News",
+      "url": "https://github.com/kklemon/gpucc",
+      "publishedAt": "2026-12-27T22:56:12Z",
+      "topics": [
+        "Chips"
+      ],
+      "heat": 71,
+      "hnPoints": 78,
+      "hnComments": 33,
+      "image": "https://opengraph.githubassets.com/cc48fb8128307378ca8e7162d6657e7fc79a1fa891427180f4cf591f1a3a9e14/kklemon/gpucc"
     },
     {
       "id": "0b23b08d87a7",
@@ -477,7 +527,7 @@
       "topics": [
         "AI"
       ],
-      "heat": 89,
+      "heat": 69,
       "image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800"
     },
     {
@@ -487,7 +537,7 @@
       "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
       "publishedAt": "2026-12-28T21:24:37Z",
       "topics": [],
-      "heat": 88,
+      "heat": 69,
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024"
     },
     {
@@ -497,20 +547,8 @@
       "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
       "publishedAt": "2026-12-28T21:06:04Z",
       "topics": [],
-      "heat": 88,
+      "heat": 68,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2210570481-1152x648.jpg"
-    },
-    {
-      "id": "2cc2989901b9",
-      "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
-      "publishedAt": "2026-12-28T20:58:44Z",
-      "topics": [
-        "Space"
-      ],
-      "heat": 88,
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/hua5pxixmaarj-g.jpg?w=2048"
     },
     {
       "id": "85c63f7564c7",
@@ -521,7 +559,7 @@
       "topics": [
         "AI"
       ],
-      "heat": 87,
+      "heat": 67,
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/when-openai-ships-roadmap-disrupt.jpg?resize=1200,800"
     },
     {
@@ -531,7 +569,7 @@
       "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
       "publishedAt": "2026-12-28T19:41:10Z",
       "topics": [],
-      "heat": 85,
+      "heat": 65,
       "image": "https://techcrunch.com/wp-content/uploads/2025/11/Sandbar_stream_ring-feat.jpg?resize=1200,675"
     },
     {
@@ -543,7 +581,7 @@
       "topics": [
         "Science"
       ],
-      "heat": 85,
+      "heat": 65,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fishlasers-1152x648-1797692179.jpg"
     },
     {
@@ -555,7 +593,7 @@
       "topics": [
         "AI"
       ],
-      "heat": 84,
+      "heat": 64,
       "image": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2218237573-e1748973248871.jpg?resize=1200,1035"
     },
     {
@@ -565,7 +603,7 @@
       "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
       "publishedAt": "2026-12-28T17:16:06Z",
       "topics": [],
-      "heat": 80,
+      "heat": 60,
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/applewatchseries12deals.webp?quality=90&strip=all&crop=0,0,100,100"
     },
     {
@@ -575,7 +613,7 @@
       "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
       "publishedAt": "2026-12-28T17:05:07Z",
       "topics": [],
-      "heat": 79,
+      "heat": 60,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/cordyceps1-1152x648.jpg"
     },
     {
@@ -585,7 +623,7 @@
       "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
       "publishedAt": "2026-12-28T16:00:00Z",
       "topics": [],
-      "heat": 77,
+      "heat": 57,
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600"
     },
     {
@@ -595,20 +633,8 @@
       "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
       "publishedAt": "2026-12-28T15:46:39Z",
       "topics": [],
-      "heat": 77,
+      "heat": 57,
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23318433/akrales_220309_4977_0182.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "cef15e19a685",
-      "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
-      "publishedAt": "2026-12-28T15:25:51Z",
-      "topics": [
-        "Space"
-      ],
-      "heat": 76,
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/csda/images/image%20(9).png?w=1800&h=1030&fit=clip"
     },
     {
       "id": "15b7a4e9afca",
@@ -619,7 +645,7 @@
       "topics": [
         "AI"
       ],
-      "heat": 76,
+      "heat": 56,
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
@@ -631,20 +657,19 @@
       "topics": [
         "Science"
       ],
-      "heat": 76,
+      "heat": 56,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2248538911-1152x648.jpg"
     },
     {
-      "id": "8d750b266973",
-      "title": "Webb Telescope Brings Hidden Stars to Light",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
-      "publishedAt": "2026-12-28T15:13:01Z",
-      "topics": [
-        "Space"
-      ],
-      "heat": 76,
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55716231374-e720c2fe31-o.jpg?w=2016"
+      "id": "dd9f3da5a0ee",
+      "title": "Lockfree Programming: A Mental Model",
+      "source": "Hacker News",
+      "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+      "publishedAt": "2026-12-27T02:22:32Z",
+      "topics": [],
+      "heat": 56,
+      "hnPoints": 166,
+      "hnComments": 42
     },
     {
       "id": "66a5ce85d38f",
@@ -653,8 +678,20 @@
       "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
       "publishedAt": "2026-12-28T15:00:00Z",
       "topics": [],
-      "heat": 75,
+      "heat": 55,
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600"
+    },
+    {
+      "id": "0427592db5de",
+      "title": "NetBSD: The operating system that refuses to retire",
+      "source": "Hacker News",
+      "url": "https://yespress.io/netbsd",
+      "publishedAt": "2026-12-27T08:02:30Z",
+      "topics": [],
+      "heat": 54,
+      "hnPoints": 110,
+      "hnComments": 61,
+      "image": "https://yespress.io/api/og/netbsd.png?v=mxxwkcp7"
     },
     {
       "id": "99ff331b792d",
@@ -663,7 +700,7 @@
       "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
       "publishedAt": "2026-12-28T14:04:00Z",
       "topics": [],
-      "heat": 73,
+      "heat": 53,
       "image": "https://techcrunch.com/wp-content/uploads/2026/03/Form-Energy-iron-air-battery-systems-built-at-Form-Factory-1.jpg?resize=1200,675"
     },
     {
@@ -673,7 +710,7 @@
       "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
       "publishedAt": "2026-12-28T14:00:34Z",
       "topics": [],
-      "heat": 73,
+      "heat": 53,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193994834-1152x648.jpg"
     },
     {
@@ -683,7 +720,7 @@
       "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
       "publishedAt": "2026-12-28T14:00:00Z",
       "topics": [],
-      "heat": 73,
+      "heat": 53,
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LR6B7300.jpeg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
@@ -695,7 +732,7 @@
       "topics": [
         "AI"
       ],
-      "heat": 71,
+      "heat": 51,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg"
     },
     {
@@ -707,7 +744,7 @@
       "topics": [
         "AI"
       ],
-      "heat": 71,
+      "heat": 51,
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK_414_AI_CHATBOT_R2_CVirginia_C.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
@@ -719,7 +756,7 @@
       "topics": [
         "AI"
       ],
-      "heat": 70,
+      "heat": 50,
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
@@ -729,7 +766,7 @@
       "url": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
       "publishedAt": "2026-12-28T12:00:05Z",
       "topics": [],
-      "heat": 69,
+      "heat": 49,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-tv-2026-1152x648.jpg"
     },
     {
@@ -741,7 +778,7 @@
       "topics": [
         "Apps"
       ],
-      "heat": 69,
+      "heat": 49,
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/google-pixel-tag-7.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
@@ -753,7 +790,7 @@
       "topics": [
         "AI"
       ],
-      "heat": 69,
+      "heat": 49,
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-RACE.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
@@ -763,7 +800,7 @@
       "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
       "publishedAt": "2026-12-28T10:00:00Z",
       "topics": [],
-      "heat": 65,
+      "heat": 45,
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/jinhwajang_f1.jpg?resize=1200,600"
     },
     {
@@ -775,76 +812,20 @@
       "topics": [
         "Space"
       ],
-      "heat": 65,
+      "heat": 45,
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/NHQ20260830_admin_0002origNGRT-launch.jpg?w=840"
     },
     {
-      "id": "8dd10177c3af",
-      "title": "DOS64SMP – x86-64 DOS Extender",
+      "id": "a4376b3a2226",
+      "title": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
       "source": "Hacker News",
-      "url": "https://github.com/TheWhiteAmbit/dos64smp",
-      "publishedAt": "2026-12-27T21:19:58Z",
+      "url": "https://github.com/ReBIOS-Project/ReBIOS",
+      "publishedAt": "2026-12-25T06:22:06Z",
       "topics": [],
-      "heat": 64,
-      "hnPoints": 24,
-      "hnComments": 0,
-      "image": "https://opengraph.githubassets.com/6bc7245432e46cc0887138043bb6617ccab8d7753a60e2760635bc2bb139896e/TheWhiteAmbit/dos64smp"
-    },
-    {
-      "id": "722f6b356190",
-      "title": "A new A.I. find in a 1968 photo from space: The flash of a nuclear test",
-      "source": "Hacker News",
-      "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
-      "publishedAt": "2026-12-24T12:23:51Z",
-      "topics": [
-        "Space"
-      ],
-      "heat": 63,
-      "hnPoints": 258,
-      "hnComments": 95
-    },
-    {
-      "id": "d884a8a05f27",
-      "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
-      "publishedAt": "2026-12-28T05:05:00Z",
-      "topics": [],
-      "heat": 54,
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MoonHalo_Mckean_5612.jpg?w=1280&h=1182&fit=clip"
-    },
-    {
-      "id": "908b42877351",
-      "title": "Counting Down to 2027: Four",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
-      "publishedAt": "2026-12-28T05:01:00Z",
-      "topics": [],
-      "heat": 54,
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--four/countdownfour_oli2_20260925.jpg?w=1440&h=1600&fit=clip"
-    },
-    {
-      "id": "dd9f3da5a0ee",
-      "title": "Lockfree Programming: A Mental Model",
-      "source": "Hacker News",
-      "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
-      "publishedAt": "2026-12-27T02:22:32Z",
-      "topics": [],
-      "heat": 43,
-      "hnPoints": 65,
-      "hnComments": 11
-    },
-    {
-      "id": "d80e8477772f",
-      "title": "Fingerprinting the Encoder – Part II",
-      "source": "Hacker News",
-      "url": "https://hendrvx.bearblog.dev/fingerprinting-the-encoder-part-ii/",
-      "publishedAt": "2026-12-27T12:39:33Z",
-      "topics": [],
-      "heat": 41,
-      "hnPoints": 13,
-      "hnComments": 0,
-      "image": "https://bearblog.dev/static/og-image.png"
+      "heat": 25,
+      "hnPoints": 16,
+      "hnComments": 1,
+      "image": "https://opengraph.githubassets.com/af9c4cdbdd12daea09c9d6f2afbabba4406ea0bad47df0c23815f412c6fcb471/ReBIOS-Project/ReBIOS"
     },
     {
       "id": "d8e8d9067c21",
@@ -855,7 +836,7 @@
       "topics": [
         "Chips"
       ],
-      "heat": 40,
+      "heat": 20,
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2309447015.jpg?w=1024"
     },
     {
@@ -867,7 +848,7 @@
       "topics": [
         "Apps"
       ],
-      "heat": 40,
+      "heat": 20,
       "image": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2149461717.jpg?resize=1200,900"
     },
     {
@@ -877,7 +858,7 @@
       "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
       "publishedAt": "2026-12-27T20:46:37Z",
       "topics": [],
-      "heat": 37,
+      "heat": 17,
       "image": "https://techcrunch.com/wp-content/uploads/2022/11/elizabeth-holmes-sentence-1.jpg?resize=1200,800"
     },
     {
@@ -889,7 +870,7 @@
       "topics": [
         "AI"
       ],
-      "heat": 35,
+      "heat": 15,
       "image": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823"
     },
     {
@@ -899,7 +880,7 @@
       "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
       "publishedAt": "2026-12-27T17:18:49Z",
       "topics": [],
-      "heat": 30,
+      "heat": 10,
       "image": "https://techcrunch.com/wp-content/uploads/2019/01/GettyImages-960174266.jpg?resize=1200,800"
     },
     {
@@ -909,7 +890,7 @@
       "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
       "publishedAt": "2026-12-27T17:00:00Z",
       "topics": [],
-      "heat": 29,
+      "heat": 9,
       "image": "https://techcrunch.com/wp-content/uploads/2023/10/GettyImages-1310129244.jpg?resize=1200,646"
     },
     {
@@ -919,7 +900,7 @@
       "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
       "publishedAt": "2026-12-27T16:00:00Z",
       "topics": [],
-      "heat": 27,
+      "heat": 7,
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600"
     },
     {
@@ -929,38 +910,8 @@
       "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
       "publishedAt": "2026-12-27T15:00:00Z",
       "topics": [],
-      "heat": 25,
+      "heat": 5,
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600"
-    },
-    {
-      "id": "7c3859b2ebca",
-      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
-      "publishedAt": "2026-12-27T14:00:00Z",
-      "topics": [],
-      "heat": 23,
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/yoto1.jpg?quality=90&strip=all&crop=13.6,11.040267362631,68.799993896484,78.639467684466"
-    },
-    {
-      "id": "13d97235e446",
-      "title": "How China’s EVs became an existential threat to the US",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
-      "publishedAt": "2026-12-27T12:00:00Z",
-      "topics": [],
-      "heat": 19,
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311011656.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "8c6606237366",
-      "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
-      "publishedAt": "2026-12-27T05:05:00Z",
-      "topics": [],
-      "heat": 4,
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg?w=2880&h=3840&fit=clip"
     },
     {
       "id": "91b43cc492d4",
@@ -997,16 +948,6 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/03/medical-records-2163383907.jpg?resize=1200,859"
     },
     {
-      "id": "e3bedd877d4f",
-      "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
-      "publishedAt": "2026-12-26T05:05:00Z",
-      "topics": [],
-      "heat": 0,
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg?w=1920&h=1542&fit=clip"
-    },
-    {
       "id": "ddbaaa2beeb1",
       "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
       "source": "Ars Technica",
@@ -1025,16 +966,6 @@
       "topics": [],
       "heat": 0,
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/usfws-tagged-black-and-gold-bumble-bee-participates-behavioral-study-thumb.jpg?resize=1200,600"
-    },
-    {
-      "id": "ecdd60f1d56f",
-      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
-      "publishedAt": "2026-12-25T05:05:00Z",
-      "topics": [],
-      "heat": 0,
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&h=627&fit=clip"
     },
     {
       "id": "ec902d212964",
@@ -1091,28 +1022,6 @@
       ],
       "heat": 0,
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/books.doctorow.jpg?w=840"
-    },
-    {
-      "id": "9b8d615d4f78",
-      "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
-      "publishedAt": "2026-12-24T10:00:00Z",
-      "topics": [
-        "Space"
-      ],
-      "heat": 0,
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg?w=2048&h=2048&fit=clip"
-    },
-    {
-      "id": "5428b8e8a521",
-      "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
-      "publishedAt": "2026-12-24T05:05:00Z",
-      "topics": [],
-      "heat": 0,
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_ngc2264.jpg?w=864&h=1282&fit=clip"
     },
     {
       "id": "9830eb0cf982",
@@ -1223,18 +1132,6 @@
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/IMG_8306.jpg?w=840"
     },
     {
-      "id": "00c6b5b8fed3",
-      "title": "US AI regulations, from principles to (a lack of) actions",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-      "publishedAt": "2026-12-23T16:01:07Z",
-      "topics": [
-        "AI"
-      ],
-      "heat": 0,
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg"
-    },
-    {
       "id": "5bac738f3d43",
       "title": "The Download: Science’s existential AI crisis and the right to know",
       "source": "MIT Technology Review",
@@ -1245,16 +1142,6 @@
       ],
       "heat": 0,
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/09/martincic-2026-supertopic-thumb_d7484f.jpg?w=840"
-    },
-    {
-      "id": "4e1cb7dcb16d",
-      "title": "This astrophysicist’s techniques could reveal the very first stars",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
-      "publishedAt": "2026-12-23T10:00:00Z",
-      "topics": [],
-      "heat": 0,
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/DS_C1A8169_Final-thumb.jpg?resize=1200,600"
     },
     {
       "id": "830ea4796872",
@@ -1277,19 +1164,6 @@
       "topics": [],
       "heat": 0,
       "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/sparkwing-airbus-logo-square.png?fit=330%2C330&ssl=1"
-    },
-    {
-      "id": "f55410deacac",
-      "title": "The Download: The year’s worst tech and biology’s AI reckoning",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
-      "publishedAt": "2026-12-22T13:10:00Z",
-      "topics": [
-        "AI",
-        "Science"
-      ],
-      "heat": 0,
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2025/12/MIT-TR-TR102026-Thumbnail-Centered-1.jpg?w=840"
     }
   ]
 }
