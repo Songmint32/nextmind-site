@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2027-01-02T06:09:43Z",
+  "updatedAt": "2027-01-02T13:42:26Z",
   "feeds": [
     {
       "source": "Hacker News",
       "ok": true,
-      "count": 29
+      "count": 30
     },
     {
       "source": "The Verge",
@@ -38,53 +38,55 @@
     }
   ],
   "imageCache": {
+    "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1": "https://github.githubassets.com/assets/gist-og-image-54fd7dc0713e.png",
+    "https://data.pewdiepie.com": "",
     "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html": "",
-    "https://www.petervijeh.com/projects/iran-strike": "https://petervijeh.com/projects/iran-strike/opengraph-image?d155b26a763be5c5",
-    "https://microsoft.github.io/trellis.3": "",
-    "https://simonwillison.net/2027/jan/1/2026-in-llms": "https://static.simonwillison.net/static/2027/imagination-class-models.webp",
-    "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply": "https://codemanship.wordpress.com/wp-content/uploads/2026/08/screenshot-2026-06-05-074629.png",
-    "https://news.ycombinator.com/item?id=51150413": "",
+    "https://font.subf.dev/?v=8": "https://font.subf.dev/og-image.png",
     "https://ghost.hack.build": "https://ghost.hack.build/view/pictures/front/title.webp",
-    "https://news.ycombinator.com/item?id=51146328": "",
+    "https://simonwillison.net/2027/jan/1/2026-in-llms": "https://static.simonwillison.net/static/2027/imagination-class-models.webp",
+    "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era": "",
+    "https://42-decks.vercel.app": "https://42-decks.vercel.app/preview.jpg",
+    "https://microsoft.github.io/trellis.3": "",
+    "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply": "https://codemanship.wordpress.com/wp-content/uploads/2026/08/screenshot-2026-06-05-074629.png",
     "https://news.ycombinator.com/item?id=51147014": "",
-    "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102": "https://www.quantamagazine.org/wp-content/uploads/2026/10/Qualia-Muon-Fussion-cr.Oleg-Borodin-Social.jpg",
+    "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf": "",
+    "https://spacexsi.com/legal/terms-of-service": "https://spacexsi.com/legal/terms-of-service/opengraph-image-18vxtw.png?opengraph-image.437xi4qkm2opz.png?dpl=171e1e6575cae28df62033340afe0efecea57dd8",
+    "https://arxiv.org/abs/2612.49265": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
     "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader": "https://blog.archive.org/wp-content/uploads/2026/12/Screenshot-2026-12-31-at-10.59.35-AM.png",
     "https://timjansen.id/p/feed/post/21": "",
-    "https://arxiv.org/abs/2612.49265": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-    "https://openaudible.org": "",
-    "https://www.lesswrong.com/posts/3ypwxujy8wjmrtrgo/newer-claude-seems-more-willing-to-implement-user-tracking": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/3YpwxujY8wJmrtRgo/jjvjcbu7lxqijlyzmlkc",
-    "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c": "https://fredric-cover.me/content/images/size/w1200/2026/12/CvsRust.jpeg",
+    "https://doi.org/10.1001/jamanetworkopen.2026.50838": "",
     "https://news.ycombinator.com/item?id=51149801": "",
-    "https://weirdstuff.com": "",
-    "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf": "",
-    "https://etbe.coker.com.au/2027/01/01/6k-monitors": "",
+    "https://www.comaps.app/news/2026-12-27/release-2026.12.27-release-notes": "https://www.comaps.app/images/sections/map-s-3.webp",
     "https://ooopsie.dev": "https://ooopsie.dev/preview.png",
     "https://news.ycombinator.com/item?id=51144935": "",
-    "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace": "https://static.media.ccc.de/media/congress/2026/2663-c441969b-a2cf-5dca-943e-acc8c7b527b6_preview.jpg",
     "https://river.ai/river-1-base": "https://river.ai/assets/river-1-base-og.jpg?v=4",
     "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/iss072e574593_DonPetit4096.jpg?w=4096&h=2731&fit=clip",
     "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0,0,100,100",
+    "https://github.com/vim/vim/security/advisories/ghsa-f7c2-f595-5frh": "https://opengraph.githubassets.com/3efb154bb709c7abd69877e933fbe4a9699cecaafcaeddef08724adc633a5005/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
     "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1287697251-1152x648.jpg",
+    "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts": "",
     "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Google-Pixel-11-Pro-review-photos-5.jpg?quality=90&strip=all&crop=0,0,100,100",
     "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms": "https://techcrunch.com/wp-content/uploads/2024/06/social-media-icons.jpg?resize=1200,798",
     "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2189065780-1152x648.jpg",
     "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them": "https://techcrunch.com/wp-content/uploads/2018/02/tc-backlight-e1689786273147.png?w=1200",
     "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0,0,100,100",
     "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/codequeensTOP-1152x648.jpg",
+    "https://journals.sagepub.com/doi/epub/10.1177/0265407518761225": "",
+    "https://suvirbhargav.github.io/claymaid": "",
     "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2": "https://cdn.arstechnica.net/wp-content/uploads/2027/01/ahsoka-1152x648-1798811831.jpg",
     "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-517727286.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "https://beala.substack.com/p/my-250-kilowatt-home-radar-system": "https://substackcdn.com/image/fetch/$s_!-rEO!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd98d0086-8188-4e87-946e-b02a517ea07c_1443x1044.png",
     "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0,0,100,100",
     "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268918_CES_2027_art_SHaddad.png?quality=90&strip=all&crop=0,0,100,100",
     "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-523669038-1152x648.jpg",
     "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg",
-    "https://github.com/vim/vim/security/advisories/ghsa-f7c2-f595-5frh": "https://opengraph.githubassets.com/3efb154bb709c7abd69877e933fbe4a9699cecaafcaeddef08724adc633a5005/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+    "https://www.wnycstudios.org/podcasts/anthropocene-reviewed/episodes/anthropocene-reviewed-auld-lang-syne": "https://media.wnyc.org/i/1200/900/l/80/2019/12/anthropocene-reviewed-auld-lang-syne.jpg",
     "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/atlas1.jpg?w=2900&h=1813&fit=clip",
     "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/2027-and-still-counting/newyears2027_amo_vir_iss_oli_20260306.jpg?w=1440&h=600&fit=clip",
-    "https://suvirbhargav.github.io/claymaid": "",
+    "https://techiavellian.com/fonts-can-do-what": "https://techiavellian.com/fonts-can-do-what/i-am-software.png",
     "https://www.nasa.gov/news-release/nasa": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?w=1080",
+    "https://hellojomp.com/sdf": "https://hellojomp.com/og/sdf.jpg",
     "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027": "https://techcrunch.com/wp-content/uploads/2026/05/american-airlines-airbus.jpg?resize=1200,800",
-    "https://engelsbergideas.com/essays/the-art-of-spying": "https://engelsbergideas.com/wp-content/uploads/2026/11/spying-art.jpg",
-    "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts": "",
     "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-1194975129.jpg?resize=1200,900",
     "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311456333.jpg?quality=90&strip=all&crop=0,0,100,100",
     "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it": "https://techcrunch.com/wp-content/uploads/2019/12/GettyImages-95927766-1.jpg?resize=1200,797",
@@ -129,73 +131,50 @@
   },
   "items": [
     {
+      "id": "020ae5a193fc",
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "source": "Hacker News",
+      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "publishedAt": "2027-01-02T05:49:21Z",
+      "topics": [],
+      "heat": 153,
+      "hnPoints": 443,
+      "hnComments": 164,
+      "image": "https://github.githubassets.com/assets/gist-og-image-54fd7dc0713e.png"
+    },
+    {
+      "id": "6fd90c67f113",
+      "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+      "source": "Hacker News",
+      "url": "https://data.pewdiepie.com/",
+      "publishedAt": "2027-01-02T11:58:16Z",
+      "topics": [],
+      "heat": 151,
+      "hnPoints": 107,
+      "hnComments": 81
+    },
+    {
       "id": "abbfb570ef66",
       "title": "Stewart Brand has died",
       "source": "Hacker News",
       "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
       "publishedAt": "2027-01-02T02:42:33Z",
       "topics": [],
-      "heat": 154,
-      "hnPoints": 302,
-      "hnComments": 50
-    },
-    {
-      "id": "064c146d85dc",
-      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
-      "source": "Hacker News",
-      "url": "https://www.petervijeh.com/projects/iran-strike",
-      "publishedAt": "2027-01-02T01:59:26Z",
-      "topics": [],
-      "heat": 153,
-      "hnPoints": 213,
-      "hnComments": 118,
-      "image": "https://petervijeh.com/projects/iran-strike/opengraph-image?d155b26a763be5c5"
-    },
-    {
-      "id": "4ee2570d3dbc",
-      "title": "TRELLIS.3",
-      "source": "Hacker News",
-      "url": "https://microsoft.github.io/TRELLIS.3/",
-      "publishedAt": "2027-01-01T17:06:58Z",
-      "topics": [],
       "heat": 148,
-      "hnPoints": 755,
-      "hnComments": 243
+      "hnPoints": 650,
+      "hnComments": 118
     },
     {
-      "id": "5a4fb524d60e",
-      "title": "2026 in LLMs: The year of tools in a loop",
+      "id": "431fd69332d5",
+      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
       "source": "Hacker News",
-      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
-      "publishedAt": "2027-01-02T01:14:47Z",
+      "url": "https://font.subf.dev/?v=8",
+      "publishedAt": "2027-01-02T08:15:53Z",
       "topics": [],
-      "heat": 147,
-      "hnPoints": 150,
-      "hnComments": 72,
-      "image": "https://static.simonwillison.net/static/2027/imagination-class-models.webp"
-    },
-    {
-      "id": "8430610fe0ae",
-      "title": "What if the bottleneck is software demand, not supply?",
-      "source": "Hacker News",
-      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
-      "publishedAt": "2027-01-01T15:43:02Z",
-      "topics": [],
-      "heat": 145,
-      "hnPoints": 547,
-      "hnComments": 492,
-      "image": "https://codemanship.wordpress.com/wp-content/uploads/2026/08/screenshot-2026-06-05-074629.png"
-    },
-    {
-      "id": "cf0de158900a",
-      "title": "Tell HN: Travis CI shutting down by July 2027",
-      "source": "Hacker News",
-      "url": "https://news.ycombinator.com/item?id=51150413",
-      "publishedAt": "2027-01-01T18:48:35Z",
-      "topics": [],
-      "heat": 142,
-      "hnPoints": 368,
-      "hnComments": 95
+      "heat": 143,
+      "hnPoints": 141,
+      "hnComments": 43,
+      "image": "https://font.subf.dev/og-image.png"
     },
     {
       "id": "62f44b8fb6c2",
@@ -205,22 +184,69 @@
       "publishedAt": "2027-01-02T04:13:42Z",
       "topics": [],
       "heat": 141,
-      "hnPoints": 63,
-      "hnComments": 16,
+      "hnPoints": 232,
+      "hnComments": 79,
       "image": "https://ghost.hack.build/view/pictures/front/title.webp"
     },
     {
-      "id": "a4b09ac8ea2b",
-      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "id": "5a4fb524d60e",
+      "title": "2026 in LLMs: The year of tools in a loop",
       "source": "Hacker News",
-      "url": "https://news.ycombinator.com/item?id=51146328",
-      "publishedAt": "2027-01-01T13:04:49Z",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "publishedAt": "2027-01-02T01:14:47Z",
+      "topics": [],
+      "heat": 141,
+      "hnPoints": 330,
+      "hnComments": 165,
+      "image": "https://static.simonwillison.net/static/2027/imagination-class-models.webp"
+    },
+    {
+      "id": "d35dfff3e1d2",
+      "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
+      "source": "Hacker News",
+      "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/",
+      "publishedAt": "2027-01-02T11:48:35Z",
       "topics": [
         "AI"
       ],
-      "heat": 141,
-      "hnPoints": 485,
-      "hnComments": 983
+      "heat": 137,
+      "hnPoints": 32,
+      "hnComments": 23
+    },
+    {
+      "id": "2ebb9650eaf5",
+      "title": "3D cutaway of the USS Enterprise (NCC-1701-D)",
+      "source": "Hacker News",
+      "url": "https://42-decks.vercel.app/",
+      "publishedAt": "2027-01-02T12:08:03Z",
+      "topics": [],
+      "heat": 136,
+      "hnPoints": 34,
+      "hnComments": 13,
+      "image": "https://42-decks.vercel.app/preview.jpg"
+    },
+    {
+      "id": "4ee2570d3dbc",
+      "title": "TRELLIS.3",
+      "source": "Hacker News",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "publishedAt": "2027-01-01T17:06:58Z",
+      "topics": [],
+      "heat": 133,
+      "hnPoints": 832,
+      "hnComments": 257
+    },
+    {
+      "id": "8430610fe0ae",
+      "title": "What if the bottleneck is software demand, not supply?",
+      "source": "Hacker News",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "publishedAt": "2027-01-01T15:43:02Z",
+      "topics": [],
+      "heat": 131,
+      "hnPoints": 647,
+      "hnComments": 553,
+      "image": "https://codemanship.wordpress.com/wp-content/uploads/2026/08/screenshot-2026-06-05-074629.png"
     },
     {
       "id": "0cd76b46ab14",
@@ -231,21 +257,46 @@
       "topics": [
         "AI"
       ],
-      "heat": 140,
-      "hnPoints": 441,
-      "hnComments": 406
+      "heat": 128,
+      "hnPoints": 626,
+      "hnComments": 545
     },
     {
-      "id": "110bf3bba476",
-      "title": "Is there anything left in the dream of cold fusion?",
+      "id": "91c4c80043ba",
+      "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
       "source": "Hacker News",
-      "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
-      "publishedAt": "2027-01-01T22:25:11Z",
+      "url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+      "publishedAt": "2027-01-02T04:43:15Z",
       "topics": [],
-      "heat": 139,
-      "hnPoints": 83,
-      "hnComments": 137,
-      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/10/Qualia-Muon-Fussion-cr.Oleg-Borodin-Social.jpg"
+      "heat": 127,
+      "hnPoints": 56,
+      "hnComments": 28
+    },
+    {
+      "id": "51ae959e4bf7",
+      "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+      "source": "Hacker News",
+      "url": "https://spacexsi.com/legal/terms-of-service",
+      "publishedAt": "2027-01-01T21:44:14Z",
+      "topics": [],
+      "heat": 127,
+      "hnPoints": 258,
+      "hnComments": 50,
+      "image": "https://spacexsi.com/legal/terms-of-service/opengraph-image-18vxtw.png?opengraph-image.437xi4qkm2opz.png?dpl=171e1e6575cae28df62033340afe0efecea57dd8"
+    },
+    {
+      "id": "16424d3f7c68",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "source": "Hacker News",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "publishedAt": "2027-01-01T20:54:03Z",
+      "topics": [
+        "AI"
+      ],
+      "heat": 125,
+      "hnPoints": 266,
+      "hnComments": 49,
+      "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
     },
     {
       "id": "72ae3dd8e13c",
@@ -254,9 +305,9 @@
       "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
       "publishedAt": "2027-01-01T20:14:16Z",
       "topics": [],
-      "heat": 139,
-      "hnPoints": 202,
-      "hnComments": 67,
+      "heat": 125,
+      "hnPoints": 238,
+      "hnComments": 75,
       "image": "https://blog.archive.org/wp-content/uploads/2026/12/Screenshot-2026-12-31-at-10.59.35-AM.png"
     },
     {
@@ -268,60 +319,20 @@
       "topics": [
         "AI"
       ],
-      "heat": 138,
-      "hnPoints": 345,
-      "hnComments": 210
+      "heat": 125,
+      "hnPoints": 420,
+      "hnComments": 247
     },
     {
-      "id": "16424d3f7c68",
-      "title": "Detecting speech without AI in just 18 KiB of C",
+      "id": "f7bf4470b735",
+      "title": "Semaglutide linked to 5 kg weight loss but no increase in daily steps",
       "source": "Hacker News",
-      "url": "https://arxiv.org/abs/2612.49265",
-      "publishedAt": "2027-01-01T20:54:03Z",
-      "topics": [
-        "AI"
-      ],
-      "heat": 137,
-      "hnPoints": 195,
-      "hnComments": 32,
-      "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "id": "de9dfa89373a",
-      "title": "OpenAudible has been discontinued",
-      "source": "Hacker News",
-      "url": "https://openaudible.org/",
-      "publishedAt": "2027-01-02T00:52:42Z",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2026.50838",
+      "publishedAt": "2027-01-02T13:12:43Z",
       "topics": [],
-      "heat": 136,
-      "hnPoints": 63,
-      "hnComments": 31
-    },
-    {
-      "id": "42c8dea4ee7e",
-      "title": "Newer Claude seems more willing to implement user tracking",
-      "source": "Hacker News",
-      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-      "publishedAt": "2027-01-01T16:38:30Z",
-      "topics": [
-        "AI"
-      ],
-      "heat": 136,
-      "hnPoints": 286,
-      "hnComments": 104,
-      "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/3YpwxujY8wJmrtRgo/jjvjcbu7lxqijlyzmlkc"
-    },
-    {
-      "id": "99474f6758c5",
-      "title": "Outperforming Rust's HashMap with 300 Lines of C",
-      "source": "Hacker News",
-      "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
-      "publishedAt": "2027-01-01T23:40:58Z",
-      "topics": [],
-      "heat": 133,
-      "hnPoints": 59,
-      "hnComments": 28,
-      "image": "https://fredric-cover.me/content/images/size/w1200/2026/12/CvsRust.jpeg"
+      "heat": 122,
+      "hnPoints": 8,
+      "hnComments": 3
     },
     {
       "id": "f86a6e97c1d1",
@@ -330,42 +341,21 @@
       "url": "https://news.ycombinator.com/item?id=51149801",
       "publishedAt": "2027-01-01T18:06:48Z",
       "topics": [],
-      "heat": 132,
-      "hnPoints": 105,
-      "hnComments": 158
+      "heat": 121,
+      "hnPoints": 152,
+      "hnComments": 212
     },
     {
-      "id": "e99064fda1a1",
-      "title": "Weirdstuff Warehouse Reopens",
+      "id": "c564a9035473",
+      "title": "CoMaps release 2026.12.27 – Indoor maps",
       "source": "Hacker News",
-      "url": "https://weirdstuff.com/",
-      "publishedAt": "2027-01-01T22:17:40Z",
+      "url": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/",
+      "publishedAt": "2027-01-02T13:29:44Z",
       "topics": [],
-      "heat": 130,
-      "hnPoints": 67,
-      "hnComments": 22
-    },
-    {
-      "id": "91c4c80043ba",
-      "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
-      "source": "Hacker News",
-      "url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
-      "publishedAt": "2027-01-02T04:43:15Z",
-      "topics": [],
-      "heat": 127,
-      "hnPoints": 17,
-      "hnComments": 4
-    },
-    {
-      "id": "f598543cdb3d",
-      "title": "6K Monitors",
-      "source": "Hacker News",
-      "url": "https://etbe.coker.com.au/2027/01/01/6k-monitors/",
-      "publishedAt": "2027-01-01T16:26:24Z",
-      "topics": [],
-      "heat": 127,
-      "hnPoints": 91,
-      "hnComments": 120
+      "heat": 116,
+      "hnPoints": 7,
+      "hnComments": 0,
+      "image": "https://www.comaps.app/images/sections/map-s-3.webp"
     },
     {
       "id": "73250d03df4e",
@@ -374,9 +364,9 @@
       "url": "https://ooopsie.dev/",
       "publishedAt": "2027-01-01T13:29:19Z",
       "topics": [],
-      "heat": 126,
-      "hnPoints": 206,
-      "hnComments": 100,
+      "heat": 113,
+      "hnPoints": 262,
+      "hnComments": 110,
       "image": "https://ooopsie.dev/preview.png"
     },
     {
@@ -386,21 +376,9 @@
       "url": "https://news.ycombinator.com/item?id=51144935",
       "publishedAt": "2027-01-01T10:08:26Z",
       "topics": [],
-      "heat": 121,
-      "hnPoints": 134,
-      "hnComments": 312
-    },
-    {
-      "id": "d40d7167de36",
-      "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
-      "source": "Hacker News",
-      "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
-      "publishedAt": "2027-01-01T16:58:18Z",
-      "topics": [],
-      "heat": 116,
-      "hnPoints": 76,
-      "hnComments": 7,
-      "image": "https://static.media.ccc.de/media/congress/2026/2663-c441969b-a2cf-5dca-943e-acc8c7b527b6_preview.jpg"
+      "heat": 110,
+      "hnPoints": 212,
+      "hnComments": 472
     },
     {
       "id": "90f724a692a3",
@@ -409,9 +387,9 @@
       "url": "https://river.ai/river-1-base",
       "publishedAt": "2026-12-31T18:35:42Z",
       "topics": [],
-      "heat": 104,
-      "hnPoints": 1095,
-      "hnComments": 266,
+      "heat": 89,
+      "hnPoints": 1130,
+      "hnComments": 270,
       "image": "https://river.ai/assets/river-1-base-og.jpg?v=4"
     },
     {
@@ -423,7 +401,7 @@
       "topics": [
         "Space"
       ],
-      "heat": 98,
+      "heat": 82,
       "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/iss072e574593_DonPetit4096.jpg?w=4096&h=2731&fit=clip"
     },
     {
@@ -433,8 +411,20 @@
       "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
       "publishedAt": "2027-01-01T21:08:31Z",
       "topics": [],
-      "heat": 81,
+      "heat": 65,
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "146bbe70bcbe",
+      "title": "Vim flaw allows Linux, macOS command execution when opening files",
+      "source": "Hacker News",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "publishedAt": "2026-12-28T19:09:21Z",
+      "topics": [],
+      "heat": 63,
+      "hnPoints": 294,
+      "hnComments": 78,
+      "image": "https://opengraph.githubassets.com/3efb154bb709c7abd69877e933fbe4a9699cecaafcaeddef08724adc633a5005/vim/vim/security/advisories/GHSA-f7c2-f595-5frh"
     },
     {
       "id": "1fdbdad86271",
@@ -445,8 +435,19 @@
       "topics": [
         "Science"
       ],
-      "heat": 77,
+      "heat": 61,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1287697251-1152x648.jpg"
+    },
+    {
+      "id": "63f7ef84b6e7",
+      "title": "3D printing: How we print our own server parts",
+      "source": "Hacker News",
+      "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
+      "publishedAt": "2026-12-30T18:55:50Z",
+      "topics": [],
+      "heat": 60,
+      "hnPoints": 194,
+      "hnComments": 89
     },
     {
       "id": "4db02d5414d5",
@@ -455,7 +456,7 @@
       "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
       "publishedAt": "2027-01-01T18:03:32Z",
       "topics": [],
-      "heat": 75,
+      "heat": 59,
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Google-Pixel-11-Pro-review-photos-5.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
@@ -465,7 +466,7 @@
       "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
       "publishedAt": "2027-01-01T18:00:00Z",
       "topics": [],
-      "heat": 75,
+      "heat": 59,
       "image": "https://techcrunch.com/wp-content/uploads/2024/06/social-media-icons.jpg?resize=1200,798"
     },
     {
@@ -475,7 +476,7 @@
       "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
       "publishedAt": "2027-01-01T17:01:02Z",
       "topics": [],
-      "heat": 73,
+      "heat": 57,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2189065780-1152x648.jpg"
     },
     {
@@ -485,7 +486,7 @@
       "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
       "publishedAt": "2027-01-01T17:00:00Z",
       "topics": [],
-      "heat": 73,
+      "heat": 57,
       "image": "https://techcrunch.com/wp-content/uploads/2018/02/tc-backlight-e1689786273147.png?w=1200"
     },
     {
@@ -497,7 +498,7 @@
       "topics": [
         "AI"
       ],
-      "heat": 72,
+      "heat": 57,
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
@@ -507,8 +508,30 @@
       "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
       "publishedAt": "2027-01-01T16:21:15Z",
       "topics": [],
-      "heat": 71,
+      "heat": 56,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/codequeensTOP-1152x648.jpg"
+    },
+    {
+      "id": "310b61b84b5d",
+      "title": "How many hours does it take to make a friend?",
+      "source": "Hacker News",
+      "url": "https://journals.sagepub.com/doi/epub/10.1177/0265407518761225",
+      "publishedAt": "2026-12-31T09:24:37Z",
+      "topics": [],
+      "heat": 52,
+      "hnPoints": 95,
+      "hnComments": 49
+    },
+    {
+      "id": "d858c54ec4a3",
+      "title": "Turn your Mermaid architecture into claymotion",
+      "source": "Hacker News",
+      "url": "https://suvirbhargav.github.io/claymaid/",
+      "publishedAt": "2026-12-31T08:43:21Z",
+      "topics": [],
+      "heat": 52,
+      "hnPoints": 165,
+      "hnComments": 16
     },
     {
       "id": "afafe1689a9a",
@@ -517,7 +540,7 @@
       "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
       "publishedAt": "2027-01-01T14:11:07Z",
       "topics": [],
-      "heat": 67,
+      "heat": 51,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2027/01/ahsoka-1152x648-1798811831.jpg"
     },
     {
@@ -527,8 +550,20 @@
       "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
       "publishedAt": "2027-01-01T14:00:00Z",
       "topics": [],
-      "heat": 66,
+      "heat": 51,
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-517727286.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "47a4e9d14489",
+      "title": "My 250-kilowatt home radar system",
+      "source": "Hacker News",
+      "url": "https://beala.substack.com/p/my-250-kilowatt-home-radar-system",
+      "publishedAt": "2026-12-30T23:56:19Z",
+      "topics": [],
+      "heat": 50,
+      "hnPoints": 125,
+      "hnComments": 15,
+      "image": "https://substackcdn.com/image/fetch/$s_!-rEO!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd98d0086-8188-4e87-946e-b02a517ea07c_1443x1044.png"
     },
     {
       "id": "c6fd94d5401c",
@@ -537,7 +572,7 @@
       "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
       "publishedAt": "2027-01-01T13:00:00Z",
       "topics": [],
-      "heat": 64,
+      "heat": 49,
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
@@ -547,7 +582,7 @@
       "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
       "publishedAt": "2027-01-01T13:00:00Z",
       "topics": [],
-      "heat": 64,
+      "heat": 49,
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268918_CES_2027_art_SHaddad.png?quality=90&strip=all&crop=0,0,100,100"
     },
     {
@@ -557,7 +592,7 @@
       "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
       "publishedAt": "2027-01-01T13:00:00Z",
       "topics": [],
-      "heat": 64,
+      "heat": 49,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-523669038-1152x648.jpg"
     },
     {
@@ -569,20 +604,20 @@
       "topics": [
         "AI"
       ],
-      "heat": 62,
+      "heat": 46,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg"
     },
     {
-      "id": "146bbe70bcbe",
-      "title": "Vim flaw allows Linux, macOS command execution when opening files",
+      "id": "ce42b4e7b2b9",
+      "title": "The Anthropocene Reviewed: Auld Lang Syne (2019) [audio]",
       "source": "Hacker News",
-      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
-      "publishedAt": "2026-12-28T19:09:21Z",
+      "url": "https://www.wnycstudios.org/podcasts/anthropocene-reviewed/episodes/anthropocene-reviewed-auld-lang-syne",
+      "publishedAt": "2026-12-31T19:22:03Z",
       "topics": [],
-      "heat": 58,
-      "hnPoints": 199,
-      "hnComments": 52,
-      "image": "https://opengraph.githubassets.com/3efb154bb709c7abd69877e933fbe4a9699cecaafcaeddef08724adc633a5005/vim/vim/security/advisories/GHSA-f7c2-f595-5frh"
+      "heat": 36,
+      "hnPoints": 11,
+      "hnComments": 2,
+      "image": "https://media.wnyc.org/i/1200/900/l/80/2019/12/anthropocene-reviewed-auld-lang-syne.jpg"
     },
     {
       "id": "b9ec3b092276",
@@ -591,7 +626,7 @@
       "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
       "publishedAt": "2027-01-01T05:05:00Z",
       "topics": [],
-      "heat": 48,
+      "heat": 32,
       "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/atlas1.jpg?w=2900&h=1813&fit=clip"
     },
     {
@@ -601,19 +636,20 @@
       "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
       "publishedAt": "2027-01-01T05:00:00Z",
       "topics": [],
-      "heat": 48,
+      "heat": 32,
       "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/2027-and-still-counting/newyears2027_amo_vir_iss_oli_20260306.jpg?w=1440&h=600&fit=clip"
     },
     {
-      "id": "d858c54ec4a3",
-      "title": "Turn your Mermaid architecture into claymotion",
+      "id": "f0f2f594f4ef",
+      "title": "Fonts Can Do What?",
       "source": "Hacker News",
-      "url": "https://suvirbhargav.github.io/claymaid/",
-      "publishedAt": "2026-12-31T08:43:21Z",
+      "url": "https://techiavellian.com/fonts-can-do-what",
+      "publishedAt": "2026-12-30T16:18:18Z",
       "topics": [],
-      "heat": 48,
-      "hnPoints": 72,
-      "hnComments": 7
+      "heat": 32,
+      "hnPoints": 37,
+      "hnComments": 1,
+      "image": "https://techiavellian.com/fonts-can-do-what/i-am-software.png"
     },
     {
       "id": "7e364ede8f6b",
@@ -624,8 +660,20 @@
       "topics": [
         "Space"
       ],
-      "heat": 43,
+      "heat": 28,
       "image": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?w=1080"
+    },
+    {
+      "id": "2fc37436f23d",
+      "title": "Show HN: Japanese Bug Fights but it's just a signed distance field",
+      "source": "Hacker News",
+      "url": "https://hellojomp.com/sdf/",
+      "publishedAt": "2026-12-30T15:30:57Z",
+      "topics": [],
+      "heat": 24,
+      "hnPoints": 11,
+      "hnComments": 2,
+      "image": "https://hellojomp.com/og/sdf.jpg"
     },
     {
       "id": "c57326451c25",
@@ -634,31 +682,8 @@
       "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
       "publishedAt": "2027-01-01T00:27:13Z",
       "topics": [],
-      "heat": 38,
+      "heat": 22,
       "image": "https://techcrunch.com/wp-content/uploads/2026/05/american-airlines-airbus.jpg?resize=1200,800"
-    },
-    {
-      "id": "06cb454de862",
-      "title": "The Art of Spying",
-      "source": "Hacker News",
-      "url": "https://engelsbergideas.com/essays/the-art-of-spying/",
-      "publishedAt": "2026-12-31T10:40:51Z",
-      "topics": [],
-      "heat": 38,
-      "hnPoints": 34,
-      "hnComments": 0,
-      "image": "https://engelsbergideas.com/wp-content/uploads/2026/11/spying-art.jpg"
-    },
-    {
-      "id": "63f7ef84b6e7",
-      "title": "3D printing: How we print our own server parts",
-      "source": "Hacker News",
-      "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
-      "publishedAt": "2026-12-30T18:55:50Z",
-      "topics": [],
-      "heat": 33,
-      "hnPoints": 23,
-      "hnComments": 6
     },
     {
       "id": "c0d9030908fd",
@@ -669,7 +694,7 @@
       "topics": [
         "AI"
       ],
-      "heat": 28,
+      "heat": 12,
       "image": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-1194975129.jpg?resize=1200,900"
     },
     {
@@ -679,7 +704,7 @@
       "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
       "publishedAt": "2026-12-31T19:24:54Z",
       "topics": [],
-      "heat": 28,
+      "heat": 12,
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311456333.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
@@ -691,7 +716,7 @@
       "topics": [
         "AI"
       ],
-      "heat": 26,
+      "heat": 10,
       "image": "https://techcrunch.com/wp-content/uploads/2019/12/GettyImages-95927766-1.jpg?resize=1200,797"
     },
     {
@@ -701,7 +726,7 @@
       "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
       "publishedAt": "2026-12-31T18:13:23Z",
       "topics": [],
-      "heat": 25,
+      "heat": 9,
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Holmes-at-prison.jpg?w=1024"
     },
     {
@@ -713,7 +738,7 @@
       "topics": [
         "Space"
       ],
-      "heat": 23,
+      "heat": 7,
       "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar-system/skywatching/2027/january/Quadrantid%20fireball_New%20Mexico_20200103_Mike%20Lewinski%20via%20Flickr_CC%20BY.jpg?w=2048&h=2048&fit=clip"
     },
     {
@@ -723,7 +748,7 @@
       "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
       "publishedAt": "2026-12-31T16:10:00Z",
       "topics": [],
-      "heat": 21,
+      "heat": 5,
       "image": "https://techcrunch.com/wp-content/uploads/2022/12/GettyImages-1092180978.jpg?resize=1200,850"
     },
     {
@@ -733,7 +758,7 @@
       "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
       "publishedAt": "2026-12-31T16:00:00Z",
       "topics": [],
-      "heat": 20,
+      "heat": 5,
       "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-1158546750-e1738235238998.jpg?resize=1200,801"
     },
     {
@@ -745,7 +770,7 @@
       "topics": [
         "Space"
       ],
-      "heat": 20,
+      "heat": 4,
       "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261228-admin-0011orig.jpg?w=1365"
     },
     {
@@ -755,7 +780,7 @@
       "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
       "publishedAt": "2026-12-31T13:00:55Z",
       "topics": [],
-      "heat": 14,
+      "heat": 0,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1486128235-1152x648.jpg"
     },
     {
@@ -765,7 +790,7 @@
       "url": "https://www.theverge.com/tech/1063368/art-2026-best",
       "publishedAt": "2026-12-31T13:00:00Z",
       "topics": [],
-      "heat": 14,
+      "heat": 0,
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ART.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
@@ -775,7 +800,7 @@
       "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
       "publishedAt": "2026-12-31T12:00:03Z",
       "topics": [],
-      "heat": 12,
+      "heat": 0,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-cars-2026-1152x648.jpg"
     },
     {
@@ -785,7 +810,7 @@
       "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
       "publishedAt": "2026-12-31T12:00:00Z",
       "topics": [],
-      "heat": 12,
+      "heat": 0,
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
@@ -795,7 +820,7 @@
       "url": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
       "publishedAt": "2026-12-31T12:00:00Z",
       "topics": [],
-      "heat": 12,
+      "heat": 0,
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/mercedes-amg-gt-63-4-door-coupe-manufaktur-sunny-lime-magno-european-model-shown-22.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
